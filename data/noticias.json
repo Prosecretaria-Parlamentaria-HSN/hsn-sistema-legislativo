@@ -1,5 +1,12 @@
 [
  {
+  "id": 24673,
+  "url": "https://www.senado.gob.ar/prensa/24673/noticias",
+  "fecha": "2026-11-28",
+  "titulo": "POR EL DÍA DE LA PROVINCIALIZACIÓN DE SANTA CRUZ EL CONGRESO SE VISTE DE AZUL",
+  "comisiones": []
+ },
+ {
   "id": 24672,
   "url": "https://www.senado.gob.ar/prensa/24672/noticias",
   "fecha": "2026-11-27",
@@ -630,13 +637,6 @@
   "url": "https://www.senado.gob.ar/prensa/24479/noticias",
   "fecha": "2026-10-09",
   "titulo": "EL SENADO RECONOCIÓ A JÓVENES ARGENTINOS SUBCAMPEONES MUNDIALES DE ROBOCUP 2026",
-  "comisiones": []
- },
- {
-  "id": 24478,
-  "url": "https://www.senado.gob.ar/prensa/24478/noticias",
-  "fecha": "2026-10-08",
-  "titulo": "EL CONGRESO SE ILUMINÓ DE AZUL EN HOMENAJE A CÉSAR MILSTEIN Y POR LA AUTONOMÍA DE TUCUMÁN Y SALTA",
   "comisiones": []
  }
 ]
