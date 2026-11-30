@@ -1,0 +1,253 @@
+{
+ "titulo": "Sesiones extraordinarias · Diciembre 2026",
+ "subtitulo": "Temario de la convocatoria del Poder Ejecutivo Nacional al Honorable Congreso de la Nación: asuntos incluidos, expedientes y estado de trámite.",
+ "estado_al": "30/11/2026",
+ "fuente": {
+  "txt": "Decreto DECTO-2026-1433-APN-PTE y Anexo IF-2026-114935146-APN-JGM (27-11-2026) · Mensaje MEN-2026-318-APN-PTE",
+  "url": "https://drive.google.com/file/d/16_T5LUIWMwAoPOgsXsna9C-Mo7zWMf2E/view?usp=sharing"
+ },
+ "nota": "La ubicación y el avance de cada asunto provienen de la Prosecretaría Parlamentaria; las Órdenes del Día y las fichas del Senado se contrastaron con el Sistema Legislativo HSN. Los asuntos 4 y 7 todavía no tienen ficha en HCDN (en proceso de carga y comunicación pendiente, respectivamente).",
+ "pasos": {
+  "dip": [
+   "Ingreso",
+   "Comisiones",
+   "Orden del día",
+   "Media sanción (Diputados)",
+   "Senado"
+  ],
+  "rev": [
+   "Media sanción (Diputados)",
+   "Ingreso al Senado",
+   "Comisiones",
+   "Orden del día",
+   "Sanción"
+  ],
+  "sen": [
+   "Ingreso",
+   "Comisiones",
+   "Media sanción (Senado)",
+   "Enviado a Diputados",
+   "Sanción"
+  ]
+ },
+ "grupos": {
+  "dip": {
+   "nombre": "En Diputados (HCDN)",
+   "color": "#1B5EA2"
+  },
+  "sen": {
+   "nombre": "En el Senado (HSN)",
+   "color": "#2E75B6"
+  },
+  "pen": {
+   "nombre": "Sin ingresar (a enviar por el PEN)",
+   "color": "#B26A00"
+  },
+  "plg": {
+   "nombre": "Pliegos (Acuerdos del Senado)",
+   "color": "#7A8CA3"
+  }
+ },
+ "temas": [
+  {
+   "n": 1,
+   "titulo": "Proyecto de Ley de Defensa de la Soberanía Nacional",
+   "mensaje": "Msje. PEN 275/26",
+   "expedientes": [
+    "10-PE-2026 (Diputados)"
+   ],
+   "grupo": "dip",
+   "camara": "Diputados",
+   "estado": "En Diputados · con OD",
+   "pasos": "dip",
+   "etapa": 2,
+   "od": {
+    "txt": "OD 514/26 (HCDN)",
+    "url": "https://www.hcdn.gob.ar/_ext/www3.hcdn.gob.ar/dependencias/dcomisiones/periodo-144/144-514.pdf"
+   },
+   "obs": "Cámara de origen: Diputados. Tiene la Orden del Día 514/26 en Diputados."
+  },
+  {
+   "n": 2,
+   "titulo": "Proyecto de Ley de Presupuesto General de la Administración Nacional para el Ejercicio 2027",
+   "mensaje": "Msje. JGM 43/26",
+   "expedientes": [
+    "13-JGM-2026 (Diputados)",
+    "CD 23/26 (Senado)",
+    "PE 305/26 (Senado)"
+   ],
+   "grupo": "sen",
+   "camara": "Senado (en revisión)",
+   "estado": "Con media sanción · en el Senado",
+   "pasos": "rev",
+   "etapa": 1,
+   "link": "https://drive.google.com/file/d/1BJJDbYMBhr-c99lqHVUJbDDsmCJcbUmZ/view?usp=sharing",
+   "link_txt": "Texto de la media sanción",
+   "obs": "Sancionado por Diputados el 26-11-2026 (OD 661) y comunicado al Senado, donde ingresó el 27-11-2026 como CD 23/26. El mensaje del Poder Ejecutivo Nacional había ingresado como PE 305/26. Giro: Presupuesto y Hacienda.",
+   "exp_hsn": [
+    "CD-23/26",
+    "PE-305/26"
+   ]
+  },
+  {
+   "n": 3,
+   "titulo": "Proyecto de Ley de Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias (“Súper RIGI”)",
+   "mensaje": "Msje. PEN 181/26",
+   "expedientes": [
+    "CD 6-2026 (Senado)"
+   ],
+   "grupo": "sen",
+   "camara": "Senado (en revisión)",
+   "estado": "Con media sanción · con OD",
+   "pasos": "rev",
+   "etapa": 3,
+   "link": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/6.26/CD/PL",
+   "od": {
+    "txt": "OD 530/26",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/51877/downloadOrdenDia"
+   },
+   "obs": "Media sanción de Diputados; ingresó al Senado el 26-06-2026 (DAE 52/2026). Giro: Presupuesto y Hacienda, Economía Nacional e Inversión y Legislación General. Tiene Orden del Día 530/26.",
+   "exp_hsn": [
+    "CD-6/26"
+   ],
+   "od_hsn": 530
+  },
+  {
+   "n": 4,
+   "titulo": "Proyecto de Ley de Reforma Electoral Integral",
+   "mensaje": "Msje. PEN 110/26",
+   "expedientes": [
+    "CD-0108",
+    "0083-S-2026"
+   ],
+   "grupo": "dip",
+   "camara": "Diputados (revisora)",
+   "estado": "Con media sanción · en Diputados",
+   "pasos": "sen",
+   "etapa": 3,
+   "link": "https://www.senado.gob.ar/parlamentario/parlamentaria/117725/Sanci%C3%B3n%20HSN%20-%20/descargarPdfParla",
+   "link_txt": "Texto de la media sanción",
+   "obs": "Sancionado por el Senado y enviado a Diputados. En proceso de carga en HCDN, todavía sin ficha."
+  },
+  {
+   "n": 5,
+   "titulo": "Proyecto de Ley de Régimen de Cabotaje, Marina Mercante y Admisión Temporaria",
+   "mensaje": "",
+   "expedientes": [
+    "CD-96/26",
+    "0072-S-2026"
+   ],
+   "grupo": "dip",
+   "camara": "Diputados (revisora)",
+   "estado": "Con media sanción · en Diputados",
+   "pasos": "sen",
+   "etapa": 3,
+   "link": "https://www.hcdn.gob.ar/proyectos/buscador/?proyecto=pap-295596",
+   "link_txt": "Ver en HCDN",
+   "extra": [
+    {
+     "txt": "CD 96/26 (HCDN)",
+     "url": "https://www.hcdn.gob.ar/_ext/rest.hcdn.gob.ar/web/tramites-parlamentarios/render/adjunto/6b06de99562ac.pdf"
+    }
+   ],
+   "obs": "Sancionado por el Senado y recibido en Diputados (CD 96/26). Giro: Intereses Marítimos, Transporte y Presupuesto y Hacienda."
+  },
+  {
+   "n": 6,
+   "titulo": "Proyecto de Ley que establece un marco regulatorio para la elaboración, almacenaje, comercialización, mezcla y autoconsumo de biocombustibles",
+   "mensaje": "",
+   "expedientes": [
+    "CD-0076",
+    "0058-S-2026"
+   ],
+   "grupo": "dip",
+   "camara": "Diputados (revisora)",
+   "estado": "Con media sanción · en Diputados",
+   "pasos": "sen",
+   "etapa": 3,
+   "link": "https://www.senado.gob.ar/parlamentario/parlamentaria/117016/Sanci%C3%B3n%20HSN%20-%20/descargarPdfParla",
+   "link_txt": "Texto de la media sanción",
+   "extra": [
+    {
+     "txt": "CD 76/26 (HCDN)",
+     "url": "https://www.hcdn.gob.ar/_ext/rest.hcdn.gob.ar/web/tramites-parlamentarios/render/adjunto/6ab54c920e2a0.pdf"
+    }
+   ],
+   "obs": "Sancionado por el Senado y enviado a Diputados. Giro: Energía y Combustibles, Presupuesto y Hacienda y Agricultura y Ganadería."
+  },
+  {
+   "n": 7,
+   "titulo": "Proyecto de Ley de Combate Contra el Juego Ilegal",
+   "mensaje": "",
+   "expedientes": [
+    "2044-S-26 (Senado)"
+   ],
+   "grupo": "dip",
+   "camara": "Diputados (revisora)",
+   "estado": "Con media sanción · comunicación pendiente",
+   "pasos": "sen",
+   "etapa": 2,
+   "link": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2044.26/S/PL",
+   "obs": "Sancionado por el Senado; la comunicación a Diputados está pendiente. El HSN lo mostraba al 30-11-2026 todavía con giro a comisiones y sin OD (autora Patricia Bullrich, ingreso 25-11-2026).",
+   "exp_hsn": [
+    "S-2044/26"
+   ]
+  },
+  {
+   "n": 8,
+   "titulo": "Proyecto de Ley de Hojarasca",
+   "mensaje": "Msje. PEN 21/26",
+   "expedientes": [
+    "1-CD-26 (Senado)"
+   ],
+   "grupo": "sen",
+   "camara": "Senado (en revisión)",
+   "estado": "Con media sanción · con OD",
+   "pasos": "rev",
+   "etapa": 3,
+   "link": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1.26/CD/PL",
+   "od": {
+    "txt": "OD 135/26",
+    "url": "https://www.senado.gob.ar/parlamentario/parlamentaria/51414/downloadOrdenDia"
+   },
+   "obs": "Media sanción de Diputados; ingresó al Senado el 21-05-2026 (DAE 38/2026). Giro: Asuntos Constitucionales y Legislación General. Tiene Orden del Día 135/26.",
+   "exp_hsn": [
+    "CD-1/26"
+   ],
+   "od_hsn": 135
+  },
+  {
+   "n": 9,
+   "titulo": "Proyecto de Ley de Fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos",
+   "mensaje": "A ser enviado",
+   "expedientes": [],
+   "grupo": "pen",
+   "camara": "Sin ingresar",
+   "estado": "Sin ingresar",
+   "obs": "Pendiente de remisión por el Poder Ejecutivo Nacional."
+  },
+  {
+   "n": 10,
+   "titulo": "Proyecto de Ley de Competitividad Financiera",
+   "mensaje": "A ser enviado",
+   "expedientes": [],
+   "grupo": "pen",
+   "camara": "Sin ingresar",
+   "estado": "Sin ingresar",
+   "obs": "Pendiente de remisión por el Poder Ejecutivo Nacional."
+  },
+  {
+   "n": 11,
+   "titulo": "Consideración de Pliegos que requieran Acuerdos para designaciones y promociones del H. Senado de la Nación, enviados y a ser enviados por el Poder Ejecutivo Nacional",
+   "mensaje": "Varios",
+   "expedientes": [],
+   "grupo": "plg",
+   "camara": "Senado",
+   "estado": "Ver HSN",
+   "link_txt": "Abrir pliegos judiciales",
+   "obs": "Lista abierta que tramita en la Comisión de Acuerdos: pueden sumarse pliegos durante el período. El detalle se consulta en la solapa Pliegos judiciales de HSN.",
+   "pliegos_vivo": true,
+   "ir_a": "pliegos"
+  }
+ ]
+}
