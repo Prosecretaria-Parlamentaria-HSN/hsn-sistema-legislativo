@@ -7911,6 +7911,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <button class="mtab-btn" data-main="ayuda" onclick="switchMain('ayuda')">Ayuda Memoria</button>
     <button class="mtab-btn" data-main="sanciones" onclick="switchMain('sanciones')">Sanciones HSN</button>
     <button class="mtab-btn" data-main="pliegos" onclick="switchMain('pliegos')">Pliegos judiciales</button>
+    <button class="mtab-btn" data-main="sesext" onclick="switchMain('sesext')">Extraordinarias</button>
     <button class="mtab-btn" data-main="votacion" onclick="switchMain('votacion')">Herramientas para sesi&oacute;n</button>
   </div>
 </div>
@@ -8287,6 +8288,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </div>
 
 {pliegos_html}
+{sesext_html}
 <div id="main-votacion" class="mtab-content">
 <div id="herr-root">
   <div class="sub-nav">
@@ -8814,6 +8816,7 @@ var SANCIONES_DATA = {sanciones};
 var BLOQUE_TOTALES = {bloque_totales};
 var FOTOS_SENADORES = {fotos_senadores};
 var PLIEGOS_DATA = {pliegos_data};
+var SESEXT_DATA = {sesext_data};
 var FONT_POPPINS_REGULAR = "{font_regular}";
 var FONT_POPPINS_BOLD = "{font_bold}";
 var FONT_PDF_REGULAR = "{font_pdf_regular}";
@@ -9864,6 +9867,20 @@ def _leer_asset_pliegos(nombre):
         return f.read()
 
 
+# Pestaña "Extraordinarias" (sesiones extraordinarias): HTML/CSS/JS en scripts/sesiones_ext/
+# y datos en data/sesiones_extraordinarias.json. Si faltan los archivos, el sitio sale igual.
+SESEXT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sesiones_ext")
+
+
+def _leer_asset_sesext(nombre):
+    try:
+        with open(os.path.join(SESEXT_DIR, nombre), encoding="utf-8") as f:
+            return f.read()
+    except OSError:
+        print("  AVISO: falta scripts/sesiones_ext/%s; la pestaña Extraordinarias sale vacía" % nombre)
+        return ""
+
+
 def aplicar_bloque_actual(proyectos):
     """El bloque que se muestra en Proyectos es el bloque ACTUAL del autor/a (data/senadores.json),
     no el que tenía al presentar el proyecto ni el que quedó guardado cuando se leyó el expediente.
@@ -9963,6 +9980,8 @@ def main():
     fotos_senadores_js = json.dumps(fotos_por_nombre_norm, ensure_ascii=False)
     pliegos = cargar_pliegos()
     pliegos_js = json.dumps(pliegos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    sesext_js = json.dumps(_cargar("sesiones_extraordinarias.json", {}) or {}, ensure_ascii=False,
+                           separators=(",", ":")).replace("</", "<\\/").replace("<!--", "\\u003c!--")
     # Plan de sesión: un archivo por sesión en data/planes/ (AAAA-MM-DD.html o .json), el más reciente primero.
     # Los .json los guarda el editor de la página; si hay .html y .json de la misma fecha, gana el .json.
     planes = {}
@@ -9992,10 +10011,12 @@ def main():
 
     proxy_asistente = _proxy_asistente()
     html = HTML_TEMPLATE.format(
-        css=CSS + _leer_asset_pliegos("pliegos.css"),
-        js=JS + _leer_asset_pliegos("pliegos.js"),
+        css=CSS + _leer_asset_pliegos("pliegos.css") + _leer_asset_sesext("sesiones_ext.css"),
+        js=JS + _leer_asset_pliegos("pliegos.js") + _leer_asset_sesext("sesiones_ext.js"),
         pliegos_html=_leer_asset_pliegos("pliegos.html"),
         pliegos_data=pliegos_js,
+        sesext_html=_leer_asset_sesext("sesiones_ext.html"),
+        sesext_data=sesext_js,
         plan_sesion=plan_sesion_js,
         datos=datos_js,
         comisiones=comisiones_js,
