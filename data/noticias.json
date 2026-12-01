@@ -1,5 +1,33 @@
 [
  {
+  "id": 24680,
+  "url": "https://www.senado.gob.ar/prensa/24680/noticias",
+  "fecha": "2026-11-30",
+  "titulo": "EL CONGRESO SE ILUMINA DE ROJO POR EL DÍA DE LA BANDERA DE MISIONES Y EL NATALICIO DE ANDRÉS GUACURARÍ",
+  "comisiones": []
+ },
+ {
+  "id": 24679,
+  "url": "https://www.senado.gob.ar/prensa/24679/noticias",
+  "fecha": "2026-11-30",
+  "titulo": "CONVERSATORIO \"INTELIGENCIA ARTIFICIAL, HUMANISMO Y SOBERANÍA\"",
+  "comisiones": []
+ },
+ {
+  "id": 24678,
+  "url": "https://www.senado.gob.ar/prensa/24678/noticias",
+  "fecha": "2026-11-30",
+  "titulo": "EL SENADO REALIZARÁ VISITAS GUIADAS ADAPTADAS POR EL DÍA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD",
+  "comisiones": []
+ },
+ {
+  "id": 24676,
+  "url": "https://www.senado.gob.ar/prensa/24676/noticias",
+  "fecha": "2026-11-30",
+  "titulo": "SE REALIZÓ UN CONVERSATORIO SOBRE ACCESIBILIDAD UNIVERSAL",
+  "comisiones": []
+ },
+ {
   "id": 24673,
   "url": "https://www.senado.gob.ar/prensa/24673/noticias",
   "fecha": "2026-11-28",
@@ -609,34 +637,6 @@
   "url": "https://www.senado.gob.ar/prensa/24484/noticias",
   "fecha": "2026-10-12",
   "titulo": "EL CONGRESO SE ILUMINÓ DE AZUL POR EL DÍA DE LA HISPANIDAD",
-  "comisiones": []
- },
- {
-  "id": 24483,
-  "url": "https://www.senado.gob.ar/prensa/24483/noticias",
-  "fecha": "2026-10-10",
-  "titulo": "A 30 AÑOS DE LA AUTONOMÍA PORTEÑA, EL CONGRESO SE ILUMINÓ DE AZUL",
-  "comisiones": []
- },
- {
-  "id": 24482,
-  "url": "https://www.senado.gob.ar/prensa/24482/noticias",
-  "fecha": "2026-10-09",
-  "titulo": "LA ORQUESTA DEL CONGRESO PRESENTA \"STABAT MATER\" DE GIOVANNI BATTISTA PERGOLESI",
-  "comisiones": []
- },
- {
-  "id": 24480,
-  "url": "https://www.senado.gob.ar/prensa/24480/noticias",
-  "fecha": "2026-10-09",
-  "titulo": "ENTRE RÍOS BRILLA EN EL SENADO",
-  "comisiones": []
- },
- {
-  "id": 24479,
-  "url": "https://www.senado.gob.ar/prensa/24479/noticias",
-  "fecha": "2026-10-09",
-  "titulo": "EL SENADO RECONOCIÓ A JÓVENES ARGENTINOS SUBCAMPEONES MUNDIALES DE ROBOCUP 2026",
   "comisiones": []
  }
 ]
