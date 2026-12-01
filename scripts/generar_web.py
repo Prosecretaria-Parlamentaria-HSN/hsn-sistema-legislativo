@@ -1339,6 +1339,10 @@ body.print-view-active #main-votacion #herr-root { display: none; }
 #main-votacion .plan-del { color: var(--vote-negative); }
 #main-votacion .plan-add { margin-top: 0.4rem; min-height: 36px; padding: 0.3rem 0.8rem; border: 1px dashed var(--brass); border-radius: 8px; background: transparent; color: var(--brass); font: inherit; font-size: 0.85rem; cursor: pointer; }
 #main-votacion .plan-bw { position: relative; margin-bottom: 0.5rem; }
+#main-votacion .plan-lote { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 0.5rem; }
+#main-votacion .plan-lote-in { flex: 1 1 260px; min-width: 0; padding: 0.4rem 0.6rem; border: 1px solid #c9d6e6; border-radius: 6px; font: inherit; font-size: 0.85rem; }
+#main-votacion .plan-lote-msg { flex-basis: 100%; font-size: 0.8rem; color: #8a4b00; background: #fff6e5; border-radius: 5px; padding: 0.3rem 0.6rem; }
+#main-votacion .plan-lote-msg.ok { color: #1e6b3a; background: #e8f5ec; }
 #main-votacion .plan-busq { width: 100%; min-height: 40px; padding: 0.4rem 0.7rem; border: 1px solid var(--brass); border-radius: 8px; background: #fff; font: inherit; }
 #main-votacion .plan-res { position: absolute; z-index: 20; left: 0; right: 0; top: 100%; max-height: 320px; overflow-y: auto; background: #fff; border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,40,90,0.15); }
 #main-votacion .plan-res-it { display: block; width: 100%; text-align: left; padding: 0.5rem 0.7rem; border: 0; border-bottom: 1px solid var(--border-soft); background: #fff; font: inherit; font-size: 0.85rem; color: var(--ink); cursor: pointer; }
@@ -2303,11 +2307,12 @@ function gemInitWidget(){
   +'.gem-wait{min-width:190px}.gem-dots{display:flex;gap:6px;margin:2px 0 8px}.gem-dots i{width:9px;height:9px;border-radius:50%;animation:gemb 1.1s infinite ease-in-out}.gem-dots i:nth-child(1){background:#0A3F7E}.gem-dots i:nth-child(2){background:#2A7BD0;animation-delay:.15s}.gem-dots i:nth-child(3){background:#1CC8B4;animation-delay:.3s}@keyframes gemb{0%,70%,100%{transform:translateY(0);opacity:.6}35%{transform:translateY(-7px);opacity:1}}'
   +'.gem-fase{font-size:12.5px;background:linear-gradient(90deg,#5B6B80 0%,#2A7BD0 50%,#5B6B80 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gemsh 2s linear infinite}@keyframes gemsh{to{background-position:-200% 0}}'
   +'.gem-load{height:3px;border-radius:3px;margin-top:8px;background:linear-gradient(90deg,#0A3F7E,#2A7BD0,#1CC8B4,#2A7BD0,#0A3F7E);background-size:200% 100%;animation:gemsh 1.4s linear infinite}'
+  +'.gem-beta{background:#FFF3DC;color:#7a4a00;font-size:11.5px;line-height:1.35;padding:7px 14px;border-bottom:1px solid #F0D9A8}.gem-beta b{font-weight:700}'
   +'.gem-s{font-size:10.5px;color:#9AA3B0;padding:0 16px 10px;text-align:center}#gem-key{border:1px solid #D6E0EC!important;border-radius:10px;padding:8px 10px!important}@media (max-width:700px){.gem-fab{right:14px;bottom:84px}.gem-panel{right:8px;bottom:146px}}@media print{.gem-fab,.gem-panel{display:none!important}}.gem-head{cursor:move;touch-action:none}.gem-head button{cursor:pointer}.gem-rz{position:absolute;z-index:6;touch-action:none}.gem-rz-l,.gem-rz-r{top:14px;bottom:14px;width:8px;cursor:ew-resize}.gem-rz-l{left:0}.gem-rz-r{right:0}.gem-rz-t,.gem-rz-b{left:14px;right:14px;height:8px;cursor:ns-resize}.gem-rz-t{top:0}.gem-rz-b{bottom:0}.gem-rz-tl,.gem-rz-tr,.gem-rz-bl,.gem-rz-br{width:16px;height:16px}.gem-rz-tl{top:0;left:0;cursor:nwse-resize}.gem-rz-br{bottom:0;right:0;cursor:nwse-resize}.gem-rz-tr{top:0;right:0;cursor:nesw-resize}.gem-rz-bl{bottom:0;left:0;cursor:nesw-resize}@media (max-width:700px){.gem-rz{display:none}.gem-head{cursor:default}}.ficha-ai{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.ficha-ai-b{background:#fff;border:1.5px solid #2A7BD0;color:#0A3F7E;border-radius:999px;padding:7px 14px;font-size:13px;font-family:inherit;cursor:pointer}.ficha-ai-b:hover{background:#EAF3FD}';
   document.head.appendChild(st);
   var fab=document.createElement('button');fab.id='gem-fab';fab.type='button';fab.className='gem-fab no-print';fab.title='Preguntale al asistente';fab.setAttribute('aria-label','Abrir el asistente');fab.innerHTML='&#10022;';
   var pn=document.createElement('div');pn.id='gem-panel';pn.className='gem-panel no-print';
-  pn.innerHTML='<div class="gem-head"><div class="gem-av">&#10022;</div><div class="gem-ht"><b>Asistente HSN</b><span>En l&iacute;nea</span></div><button type="button" id="gem-x" aria-label="Cerrar">&#8964;</button></div><div id="gem-body"></div>';
+  pn.innerHTML='<div class="gem-head"><div class="gem-av">&#10022;</div><div class="gem-ht"><b>Asistente HSN</b><span>En l&iacute;nea</span></div><button type="button" id="gem-x" aria-label="Cerrar">&#8964;</button></div><div class="gem-beta" role="note">&#9888;&#65039; <b>Versi&oacute;n de prueba.</b> Verific&aacute; las respuestas con los expedientes y documentos citados antes de usarlas.</div><div id="gem-body"></div>';
   document.body.appendChild(fab);document.body.appendChild(pn);
   function abrir(on){pn.classList.toggle('on',on);if(on){var q=document.getElementById('gem-q')||document.getElementById('gem-key');if(q)setTimeout(function(){q.focus()},50);var m=document.getElementById('gem-msgs');if(m)m.scrollTop=m.scrollHeight;}}
   fab.onclick=function(){abrir(!pn.classList.contains('on'))};
@@ -3578,6 +3583,48 @@ function planItemEd(it,i){
   d.appendChild(inn);return d;
 }
 function planMover(arr,i,d){var j=i+d;if(j<0||j>=arr.length)return;var x=arr[i];arr[i]=arr[j];arr[j]=x}
+var planLoteMsg=null;
+function planParseLote(txt,anioDef){
+  var out=[],errs=[],vistos={};
+  String(txt||'').split(/[,;\n]+|\s+y\s+/i).forEach(function(parte){
+    var t=parte.replace(/\bod\b/ig,'').trim();if(!t)return;
+    var m=t.match(/^(\d{1,4})\s*(?:\/\s*(\d{2,4}))?\s*(?:a|al|hasta|-|–)\s*(\d{1,4})\s*(?:\/\s*(\d{2,4}))?$/i);
+    var s=t.match(/^(\d{1,4})\s*(?:\/\s*(\d{2,4}))?$/);
+    function anio(a){if(!a)return anioDef;a=parseInt(a,10);return a<100?a+2000:a}
+    function poner(n,y){var k=n+'/'+y;if(!vistos[k]){vistos[k]=1;out.push({n:n,y:y})}}
+    if(m){
+      var a=parseInt(m[1],10),b=parseInt(m[3],10),y=anio(m[2]||m[4]);
+      if(b<a||b-a>300){errs.push(t);return}
+      for(var n=a;n<=b;n++)poner(n,y);
+    }else if(s){poner(parseInt(s[1],10),anio(s[2]))}
+    else errs.push(t);
+  });
+  return {lista:out,errores:errs};
+}
+function planAgregarLote(g,txt){
+  var ym=String((planEd&&planEd.fecha)||'').match(/(20\d\d)/),anioDef=ym?parseInt(ym[1],10):new Date().getFullYear();
+  var pr=planParseLote(txt,anioDef),ix=planArmarBusq(),ok=[],noEnc=[],yaEst=[];
+  pr.lista.forEach(function(x){
+    var e=null;
+    for(var i=0;i<ix.length;i++){if(ix[i].kind==='od'&&ix[i].num===x.n&&ix[i].per===x.y){e=ix[i];break}}
+    var rot=x.n+'/'+x.y;
+    if(!e){noEnc.push(rot);return}
+    var uso=planUsoDe(e);
+    if(uso){yaEst.push(rot+' (ítem '+uso+')');return}
+    g.filas.push({od:e.od.map(function(l){return {t:l.t,u:l.u}}),exp:e.exp.map(function(l){return {t:l.t,u:l.u}}),desc:e.desc});
+    if(g.cols.indexOf('od')<0)g.cols=['od','exp','desc'];
+    ok.push(rot);
+  });
+  var msg=[];
+  if(ok.length)msg.push({ok:1,t:'Se agregaron '+ok.length+' órdenes del día: '+ok.join(', ')+'.'});
+  if(yaEst.length)msg.push({t:'Ya estaban en el plan (no se repitieron): '+yaEst.join(', ')+'.'});
+  if(noEnc.length)msg.push({t:'No encontré en Ayuda Memoria: '+noEnc.join(', ')+'. Podés agregarlas a mano.'});
+  if(pr.errores.length)msg.push({t:'No entendí: '+pr.errores.join(' | ')+'. Probá con "477 a 529, 531".'});
+  if(!pr.lista.length&&!pr.errores.length)msg.push({t:'Escribí los números de OD, por ejemplo: 477 a 529, 531, 540/2026.'});
+  planLoteMsg={g:g,msg:msg};
+  if(ok.length){planOrdenar(g);planEstado('Se agregaron '+ok.length+' órdenes del día al grupo.')}
+  planRenderEd();
+}
 function planGrupoEd(it,ii,g,gi){
   var sec=planEl('section','plan-grp plan-ed-grp'),hd=planEl('div','plan-ed-grhead');
   var ti=planEl('input','plan-ed-ti');ti.type='text';ti.placeholder='Título del grupo (opcional, por ejemplo "Ley Joaquín")';ti.value=g.titulo;
@@ -3614,6 +3661,17 @@ function planGrupoEd(it,ii,g,gi){
     });
   });
   bw.appendChild(bi);bw.appendChild(res);sec.appendChild(bw);
+  /* carga de varias OD */
+  var lw=planEl('div','plan-lote'),li=planEl('input','plan-lote-in');li.type='text';
+  li.placeholder='Agregar varias OD de una vez: 477 a 529, 531, 540/2026';li.setAttribute('aria-label','Agregar varias órdenes del día');
+  var lgo=function(){var v=li.value;if(!v.trim())return;li.value='';planAgregarLote(g,v)};
+  li.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();lgo()}});
+  lw.appendChild(li);lw.appendChild(planBtn('Agregar OD',lgo,'plan-mini','Agregar las órdenes del día indicadas'));
+  if(planLoteMsg&&planLoteMsg.g===g){
+    planLoteMsg.msg.forEach(function(m){lw.appendChild(planEl('div','plan-lote-msg'+(m.ok?' ok':''),m.t))});
+    planLoteMsg=null;
+  }
+  sec.appendChild(lw);
   /* líneas */
   g.filas.forEach(function(f,fi){sec.appendChild(planFilaEd(g,f,fi))});
   sec.appendChild(planBtn('＋ Agregar línea a mano',function(){g.filas.push({od:[],exp:[],desc:''});planRenderEd()},'plan-add'));
@@ -9862,6 +9920,45 @@ def cargar_pliegos():
     return _superponer_senado(_cargar_pliegos_base())
 
 
+def _marcar_audiencias(pliegos, agenda):
+    """Completa timeline.audiencia de cada pliego con la fecha de su audiencia pública ya realizada.
+
+    La fuente es la agenda de reuniones (la misma que muestra la pestaña Agenda, con las
+    correcciones de agenda_overrides.json): reuniones de la Comisión de Acuerdos con modalidad
+    "AUDIENCIA PÚBLICA", no suspendidas y con fecha/hora ya pasada, cuyo temario cita al pliego
+    (P.E-176/25). Solo completa lo que está vacío: nunca pisa la fecha que ya trae la planilla.
+    """
+    ahora = datetime.now(timezone(timedelta(hours=-3))).replace(tzinfo=None)
+    por_exp = {}
+    for r in agenda or []:
+        if r.get("suspendida"):
+            continue
+        if "AUDIENCIA" not in (r.get("modalidad") or "").upper():
+            continue
+        if not any("ACUERDOS" in (c or "").upper() for c in (r.get("comisiones") or [])):
+            continue
+        try:
+            fecha = datetime.fromisoformat(r.get("fecha_iso") or "")
+        except ValueError:
+            continue
+        for t in r.get("temario") or []:
+            k = _parse_exp_numero(t.get("numero"))
+            if k and k[0] == "PE":
+                por_exp.setdefault("PE-%d/%02d" % (k[1], k[2] % 100), []).append(fecha)
+    marcados = 0
+    for p in (pliegos or {}).get("pliegos", []):
+        pasadas = [f for f in por_exp.get(p.get("expediente"), []) if f <= ahora]
+        if not pasadas:
+            continue
+        tl = p.setdefault("timeline", {})
+        if not tl.get("audiencia"):
+            tl["audiencia"] = max(pasadas).strftime("%d/%m/%Y")
+            marcados += 1
+    if marcados:
+        print("  pliegos: %d con audiencia pública realizada según la agenda" % marcados)
+    return pliegos
+
+
 def _leer_asset_pliegos(nombre):
     with open(os.path.join(PLIEGOS_DIR, nombre), encoding="utf-8") as f:
         return f.read()
@@ -9978,7 +10075,7 @@ def main():
                 clave_corta = _norm_nombre(f"{apellido}, {palabra}")
                 fotos_por_nombre_norm.setdefault(clave_corta, v)
     fotos_senadores_js = json.dumps(fotos_por_nombre_norm, ensure_ascii=False)
-    pliegos = cargar_pliegos()
+    pliegos = _marcar_audiencias(cargar_pliegos(), agenda_procesada)
     pliegos_js = json.dumps(pliegos, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     sesext_js = json.dumps(_cargar("sesiones_extraordinarias.json", {}) or {}, ensure_ascii=False,
                            separators=(",", ":")).replace("</", "<\\/").replace("<!--", "\\u003c!--")
