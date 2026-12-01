@@ -3579,7 +3579,7 @@ function planItemEd(it,i){
   d.appendChild(hd);
   var inn=planEl('div','plan-inner');
   it.grupos.forEach(function(g,gi){inn.appendChild(planGrupoEd(it,i,g,gi))});
-  inn.appendChild(planBtn('＋ Agregar grupo',function(){it.grupos.push({titulo:'',cols:['od','exp','desc'],filas:[]});planRenderEd()},'plan-add'));
+  inn.appendChild(planBtn('＋ Agregar expediente',function(){it.grupos.push({titulo:'',cols:['od','exp','desc'],filas:[]});planRenderEd()},'plan-add'));
   d.appendChild(inn);return d;
 }
 function planMover(arr,i,d){var j=i+d;if(j<0||j>=arr.length)return;var x=arr[i];arr[i]=arr[j];arr[j]=x}
