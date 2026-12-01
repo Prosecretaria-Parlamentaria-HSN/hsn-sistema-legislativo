@@ -147,6 +147,11 @@
     return true;
   }
 
+  // Pliego todavía en trámite (sin sanción ni rechazo) con audiencia pública ya realizada.
+  function tuvoAudiencia(p) {
+    return !!(p.timeline && p.timeline.audiencia) && p.categoria !== "sancionado" && p.categoria !== "rechazado";
+  }
+
   function cardHTML(p) {
     var meta = PILL_META[p.categoria] || PILL_META.sin_audiencia;
     var pillLabel = meta.label;
@@ -160,6 +165,8 @@
       badge = '<span class="pj-badge-audiencia"><span class="pj-dot"></span>Audiencia ' + escapeHTML(ap.fecha) + " · " + escapeHTML(ap.hora) + "h · Salón " + escapeHTML(ap.salon) + "</span>";
     } else if (p.audiencia_sin_dictamen) {
       badge = '<span class="pj-badge-audiencia sin-dictamen"><span class="pj-dot"></span>Audiencia realizada, dictamen pendiente</span>';
+    } else if (tuvoAudiencia(p)) {
+      badge = '<span class="pj-badge-audiencia sin-dictamen"><span class="pj-dot"></span>Ya tuvo audiencia · ' + escapeHTML(p.timeline.audiencia) + "</span>";
     }
     return (
       '<button type="button" class="pj-card" data-expediente="' + escapeHTML(p.expediente) + '">' +
@@ -211,6 +218,7 @@
     var total = c.todos || 1;
     var pctSancion = Math.round((c.sancionado / total) * 100);
     var conProgramada = pliegos.filter(function (p) { return p.audiencia_programada; }).length;
+    var conAudiencia = pliegos.filter(tuvoAudiencia).length;
 
     var porProvincia = {};
     pliegos.forEach(function (p) { porProvincia[p.provincia] = (porProvincia[p.provincia] || 0) + 1; });
@@ -231,7 +239,8 @@
       { value: c.sancionado, small: pctSancion + "%", label: "Sancionados (aprobados)", cls: "accent-sancion" },
       { value: c.dar_cuenta, label: "Para dar cuenta en el recinto", cls: "accent-pendiente" },
       { value: c.con_od, label: "Con Orden del Día emitido", cls: "accent-od" },
-      { value: c.sin_audiencia, label: "En comisión, sin audiencia", cls: "accent-comision" },
+      { value: c.sin_audiencia, label: "En comisión", cls: "accent-comision" },
+      { value: conAudiencia, label: "En trámite, con audiencia pública realizada", cls: "accent-live" },
       { value: c.rechazado, label: "Rechazados", cls: "accent-rechazo" },
       { value: conProgramada, label: "Con audiencia pública programada", cls: "accent-live" },
       { value: provinciasOrdenadas.length, label: "Jurisdicciones representadas", cls: "" }
