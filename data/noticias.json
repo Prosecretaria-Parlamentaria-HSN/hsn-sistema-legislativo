@@ -1,5 +1,19 @@
 [
  {
+  "id": 24683,
+  "url": "https://www.senado.gob.ar/prensa/24683/noticias",
+  "fecha": "2026-12-01",
+  "titulo": "LA BICAMERAL DE REFORMA DEL ESTADO AVANZÓ CON PEDIDOS DE INFORMES Y DICTÁMENES SOBRE EMPRESAS PÚBLICAS SUJETAS A PRIVATIZACIÓN",
+  "comisiones": []
+ },
+ {
+  "id": 24682,
+  "url": "https://www.senado.gob.ar/prensa/24682/noticias",
+  "fecha": "2026-12-01",
+  "titulo": "EL SENADO RECONOCIÓ A JÓVENES TALENTOS ARGENTINOS DESTACADOS EN CIENCIA, TECNOLOGÍA E INNOVACIÓN",
+  "comisiones": []
+ },
+ {
   "id": 24680,
   "url": "https://www.senado.gob.ar/prensa/24680/noticias",
   "fecha": "2026-11-30",
@@ -623,20 +637,6 @@
   "url": "https://www.senado.gob.ar/prensa/24493/noticias",
   "fecha": "2026-10-13",
   "titulo": "EL SENADO PUSO EN MARCHA EL PROGRAMA DE PASANTÍAS EDUCATIVAS RENTADAS",
-  "comisiones": []
- },
- {
-  "id": 24489,
-  "url": "https://www.senado.gob.ar/prensa/24489/noticias",
-  "fecha": "2026-10-13",
-  "titulo": "PERSONAL RETIRADO DE LA POLICÍA TERRITORIAL DE TIERRA DEL FUEGO EXPUSO SOBRE SU SITUACIÓN PREVISIONAL ANTE EL CONGRESO",
-  "comisiones": []
- },
- {
-  "id": 24484,
-  "url": "https://www.senado.gob.ar/prensa/24484/noticias",
-  "fecha": "2026-10-12",
-  "titulo": "EL CONGRESO SE ILUMINÓ DE AZUL POR EL DÍA DE LA HISPANIDAD",
   "comisiones": []
  }
 ]
