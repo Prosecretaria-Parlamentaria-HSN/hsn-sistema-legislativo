@@ -127,6 +127,13 @@ jobs:
           SANCIONES_REPROCESAR: ${{ github.event.inputs.reprocesar_sanciones }}
         run: python scripts/scraper_sanciones.py
 
+      # Votaciones del Senado (totales y voto de cada senador) para la solapa Sanciones HSN.
+      # Va después de sanciones (las usa para saber qué votación buscar). Si falla, no frena nada.
+      - name: Votaciones del Senado (para Sanciones HSN)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 1 * * *'
+        continue-on-error: true
+        run: python scripts/scraper_votaciones.py
+
       - name: Scraper de proyectos
         if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 1 * * *'
         run: python scripts/scraper_proyectos.py
