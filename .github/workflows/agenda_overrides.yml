@@ -7,6 +7,7 @@ name: Publicar correcciones de agenda y comisiones
 # cambio quede publicado en minutos en vez de esperar la próxima
 # corrida programada.
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
