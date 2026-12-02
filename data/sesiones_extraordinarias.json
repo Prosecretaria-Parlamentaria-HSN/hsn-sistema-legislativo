@@ -229,12 +229,21 @@
   {
    "n": 9,
    "titulo": "Proyecto de Ley de Fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos",
-   "mensaje": "A ser enviado",
-   "expedientes": [],
-   "grupo": "pen",
-   "camara": "Sin ingresar",
-   "estado": "Sin ingresar",
-   "obs": "Pendiente de remisión por el Poder Ejecutivo Nacional."
+   "mensaje": "Msje. PEN 319/26",
+   "expedientes": [
+    "PE 367/26 (Senado)"
+   ],
+   "grupo": "sen",
+   "camara": "Senado",
+   "estado": "En el Senado",
+   "pasos": "sen",
+   "etapa": 1,
+   "link": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/367.26/PE/PL",
+   "link_txt": "Ver PE 367/26 en el Senado",
+   "obs": "Ingresó al Senado el 01-12-2026 como PE 367/26 (Mensaje del Poder Ejecutivo Nacional 319/26). Giro: Relaciones Exteriores y Culto.",
+   "exp_hsn": [
+    "PE-367/26"
+   ]
   },
   {
    "n": 10,
