@@ -11767,8 +11767,34 @@
       ],
       "expositores": null,
       "tipo": "senadores",
-      "boletin_id": 2600164,
-      "boletin_numero": "164/26"
+      "boletin_id": 2600165,
+      "boletin_numero": "165/26"
+    },
+    {
+      "seccion": "senadores",
+      "dia": "JUEVES",
+      "fecha": "03/12",
+      "hora": "16:00",
+      "modalidad": "",
+      "comisiones": [
+        "RELACIONES EXTERIORES Y CULTO"
+      ],
+      "salon": "ILLIA",
+      "salon_completo": "SALÓN ILLIA",
+      "temario": [
+        {
+          "numero": "",
+          "extracto": "PROYECTO DE LEY"
+        },
+        {
+          "numero": "PE-367/26",
+          "extracto": "PROYECTO DE LEY DE FORTALECIMIENTO DE LA ALIANZA ESTRATÉGICA REPÚBLICA ARGENTINA – ESTADOS UNIDOS."
+        }
+      ],
+      "expositores": null,
+      "tipo": "senadores",
+      "boletin_id": 2600165,
+      "boletin_numero": "165/26"
     }
   ]
 }

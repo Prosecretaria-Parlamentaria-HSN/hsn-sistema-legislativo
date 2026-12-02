@@ -1,5 +1,14 @@
 [
  {
+  "id": 24691,
+  "url": "https://www.senado.gob.ar/prensa/24691/noticias",
+  "fecha": "2026-12-02",
+  "titulo": "LA COMISIÓN DE ACUERDOS REALIZÓ UNA REUNIÓN CONSTITUTIVA Y FIJÓ AUDIENCIA PARA TRATAR 25 PLIEGOS",
+  "comisiones": [
+   "ACUERDOS"
+  ]
+ },
+ {
   "id": 24683,
   "url": "https://www.senado.gob.ar/prensa/24683/noticias",
   "fecha": "2026-12-01",
@@ -630,13 +639,6 @@
   "url": "https://www.senado.gob.ar/prensa/24494/noticias",
   "fecha": "2026-10-13",
   "titulo": "EXPOSICIÓN SOBRE EL MAR ARGENTINO, LA ANTÁRTIDA Y EL VALOR DE SUS RECURSOS",
-  "comisiones": []
- },
- {
-  "id": 24493,
-  "url": "https://www.senado.gob.ar/prensa/24493/noticias",
-  "fecha": "2026-10-13",
-  "titulo": "EL SENADO PUSO EN MARCHA EL PROGRAMA DE PASANTÍAS EDUCATIVAS RENTADAS",
   "comisiones": []
  }
 ]
