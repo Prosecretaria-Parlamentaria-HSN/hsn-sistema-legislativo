@@ -230,7 +230,8 @@ def main(argv):
     por_sancion = {k: i for k, i in por_sancion.items() if str(i) in detalle}
 
     ahora = datetime.now(timezone(timedelta(hours=-3))).strftime("%Y-%m-%d %H:%M")
-    salida = {"actualizado": ahora, "detalle": detalle, "por_sancion": por_sancion}
+    anios = sorted({int(v["fecha"][:4]) for v in listado})  # años que cubre el listado leído
+    salida = {"actualizado": ahora, "anios": anios, "detalle": detalle, "por_sancion": por_sancion}
     with open(SALIDA, "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, separators=(",", ":"))
     print("votaciones: %d en el listado, %d sanciones con votación, %d descargadas ahora, %d con error"

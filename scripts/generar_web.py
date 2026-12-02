@@ -5996,7 +5996,8 @@ function sancVotoResumen(item){
   var V=(typeof VOTACIONES_DATA!=='undefined'&&VOTACIONES_DATA&&VOTACIONES_DATA.votaciones)||{};
   var v=item.votacion?V[item.votacion]:null;
   if(!v){
-    if(item.seccion==='decreto_res_com_dec')return '<div class="sanc-voto sanc-voto-nd">Aprobado en bloque: el Senado no registra una votación individual para este proyecto.</div>';
+    var cub=(VOTACIONES_DATA&&VOTACIONES_DATA.anios)||[],anioS=parseInt(String(item.fecha_sesion||'').slice(0,4),10);
+    if(item.seccion==='decreto_res_com_dec'&&cub.indexOf(anioS)>=0)return '<div class="sanc-voto sanc-voto-nd">Aprobado en bloque: el Senado no registra una votación individual para este proyecto.</div>';
     return '';
   }
   var t=v.tot||[0,0,0,0],f=v.f?v.f.split('-').reverse().join('/'):'';
@@ -9486,7 +9487,8 @@ def construir_votaciones(sanciones):
         if vid and str(vid) in out:
             s["votacion"] = str(vid); usadas += 1
     print("  votaciones: %d sanciones con votación (%d votaciones distintas)" % (usadas, len(out)))
-    return sanciones, {"nombres": nombres, "bloques": bloques, "votaciones": out}
+    return sanciones, {"nombres": nombres, "bloques": bloques, "votaciones": out,
+                       "anios": (datos or {}).get("anios") or []}
 
 
 def construir_sanciones():
