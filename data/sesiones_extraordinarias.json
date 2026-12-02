@@ -1,7 +1,7 @@
 {
  "titulo": "Sesiones extraordinarias · Diciembre 2026",
  "subtitulo": "Temario de la convocatoria del Poder Ejecutivo Nacional al Honorable Congreso de la Nación: asuntos incluidos, expedientes y estado de trámite.",
- "estado_al": "30/11/2026",
+ "estado_al": "02/12/2026",
  "fuente": {
   "txt": "Decreto DECTO-2026-1433-APN-PTE y Anexo IF-2026-114935146-APN-JGM (27-11-2026) · Mensaje MEN-2026-318-APN-PTE",
   "url": "https://drive.google.com/file/d/16_T5LUIWMwAoPOgsXsna9C-Mo7zWMf2E/view?usp=sharing"
@@ -81,12 +81,22 @@
    "estado": "Con media sanción · en el Senado",
    "pasos": "rev",
    "etapa": 1,
-   "link": "https://drive.google.com/file/d/1BJJDbYMBhr-c99lqHVUJbDDsmCJcbUmZ/view?usp=sharing",
-   "link_txt": "Texto de la media sanción",
+   "link": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/23.26/CD/PL",
+   "link_txt": "Ver CD 23/26 en el Senado",
    "obs": "Sancionado por Diputados el 26-11-2026 (OD 661) y comunicado al Senado, donde ingresó el 27-11-2026 como CD 23/26. El mensaje del Poder Ejecutivo Nacional había ingresado como PE 305/26. Giro: Presupuesto y Hacienda.",
    "exp_hsn": [
     "CD-23/26",
     "PE-305/26"
+   ],
+   "extra": [
+    {
+     "txt": "Informe de presupuesto",
+     "url": "https://claude.ai/artifact/Qfr6MPD5dvHhPhEvZtGJzn"
+    },
+    {
+     "txt": "Texto de la media sanción (PDF)",
+     "url": "https://drive.google.com/file/d/1BJJDbYMBhr-c99lqHVUJbDDsmCJcbUmZ/view?usp=sharing"
+    }
    ]
   },
   {
