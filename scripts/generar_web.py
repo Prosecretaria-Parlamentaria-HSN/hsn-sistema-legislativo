@@ -501,6 +501,20 @@ table.cross-table tr:last-child td{border-bottom:none}
 .sanc-fecha{font-size:11px;color:#9aacbd}
 .sanc-obs{font-size:12px;color:#4A4A4A;margin-top:2px}
 .sanc-obs.ley{color:#1B5EA2;font-weight:700}
+.sanc-voto{margin-top:8px;padding:8px 10px;border:1px solid #E1EAF3;border-radius:6px;background:#F7FAFD;font-size:12px;color:#33414f}
+.sanc-voto-nd{color:#7b8896;background:#fafafa;font-style:italic}
+.sanc-voto-head{margin-bottom:4px}.sanc-voto-nota{color:#7b8896}
+.sanc-voto-tot{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.sanc-voto-tot span{font-weight:600}.vt-a{color:#1E7B4F}.vt-n{color:#B3362F}.vt-b{color:#B26A00}.vt-u{color:#6b7785}
+.sanc-voto-btn{margin-left:auto;font:inherit;font-size:11.5px;padding:3px 10px;border:1px solid #1B5EA2;border-radius:5px;background:#fff;color:#1B5EA2;cursor:pointer}
+.sanc-voto-btn:hover{background:#EAF0FA}
+.sanc-voto-det{margin-top:8px;border-top:1px solid #E1EAF3;padding-top:8px;max-height:420px;overflow:auto}
+.sv-leyenda{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.sv-bloque{margin-bottom:8px}.sv-bt{font-size:11.5px;margin-bottom:3px}.sv-bt span{color:#7b8896}
+.sv-lista{display:flex;flex-wrap:wrap;gap:4px}
+.sv{display:inline-block;font-size:11px;padding:2px 7px;border-radius:10px;border:1px solid transparent}
+.sv-A{background:#E3F3EA;color:#1E7B4F;border-color:#BFE0CE}.sv-N{background:#FBE6E4;color:#B3362F;border-color:#EFC0BC}
+.sv-B{background:#FFF3DC;color:#8A5200;border-color:#F0D9A8}.sv-U{background:#EEF1F4;color:#6b7785;border-color:#D9DFE5}.sv-x{background:#fff;color:#555;border-color:#ddd}
 .sanc-card-bottom{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:8px;border-top:1px solid #EEF3F8}
 .sanc-solicitante{font-size:11px;font-weight:600;color:#1B5EA2}
 .agenda-badges{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
@@ -5978,6 +5992,45 @@ function sancObsHtml(item){
   var cls='sanc-obs'+(/^Ley N/.test(item.observaciones)?' ley':'');
   return '<div class="'+cls+'">'+esc(item.observaciones)+'</div>';
 }
+function sancVotoResumen(item){
+  var V=(typeof VOTACIONES_DATA!=='undefined'&&VOTACIONES_DATA&&VOTACIONES_DATA.votaciones)||{};
+  var v=item.votacion?V[item.votacion]:null;
+  if(!v){
+    if(item.seccion==='decreto_res_com_dec')return '<div class="sanc-voto sanc-voto-nd">Aprobado en bloque: el Senado no registra una votación individual para este proyecto.</div>';
+    return '';
+  }
+  var t=v.tot||[0,0,0,0],f=v.f?v.f.split('-').reverse().join('/'):'';
+  var tipo=v.t==='EN GENERAL'?'Votación en general':'Votación '+String(v.t||'').toLowerCase();
+  var bloqueCom=(item.seccion==='acuerdo')?' <span class="sanc-voto-nota">(votación conjunta de los acuerdos de la sesi&oacute;n)</span>':'';
+  return '<div class="sanc-voto"><div class="sanc-voto-head"><b>'+esc(tipo)+'</b> &middot; '+esc(f)+(v.m?' &middot; mayor&iacute;a '+esc(String(v.m).toLowerCase()):'')+bloqueCom+'</div>'
+    +'<div class="sanc-voto-tot"><span class="vt-a">'+t[0]+' afirmativos</span><span class="vt-n">'+t[1]+' negativos</span><span class="vt-b">'+t[2]+' abstenciones</span><span class="vt-u">'+t[3]+' ausentes</span>'
+    +'<button type="button" class="sanc-voto-btn" onclick="sancVotos(this,\''+item.votacion+'\')" aria-expanded="false">Ver votos</button></div>'
+    +'<div class="sanc-voto-det" hidden></div></div>';
+}
+function sancNombre(n){
+  var p=String(n||'').split(',');
+  var t=function(x){return x.trim().toLowerCase().replace(/(^|[\s\-'])([a-záéíóúñü])/g,function(m,a,b){return a+b.toUpperCase()})};
+  return p.length>1?t(p[0])+', '+t(p.slice(1).join(','))+'':t(n);
+}
+function sancVotos(btn,id){
+  var box=btn.parentNode.parentNode.querySelector('.sanc-voto-det');
+  if(!box)return;
+  if(!box.hidden){box.hidden=true;btn.textContent='Ver votos';btn.setAttribute('aria-expanded','false');return}
+  if(!box.getAttribute('data-ok')){
+    var D=VOTACIONES_DATA,v=D.votaciones[id],porB={};
+    (v.v||[]).forEach(function(r){var b=D.bloques[r[1]]||'Sin bloque';(porB[b]=porB[b]||[]).push(r)});
+    var etiq={A:'Afirmativo',N:'Negativo',B:'Abstenci&oacute;n',U:'Ausente'},html='';
+    Object.keys(porB).sort(function(a,b){return porB[b].length-porB[a].length||a.localeCompare(b)}).forEach(function(b){
+      var L=porB[b].slice().sort(function(x,y){return D.nombres[x[0]].localeCompare(D.nombres[y[0]])});
+      var c={A:0,N:0,B:0,U:0};L.forEach(function(r){c[r[2]]=(c[r[2]]||0)+1});
+      html+='<div class="sv-bloque"><div class="sv-bt"><b>'+esc(b)+'</b> <span>'+L.length+' &middot; '+c.A+' A &middot; '+c.N+' N'+(c.B?' &middot; '+c.B+' Abst.':'')+(c.U?' &middot; '+c.U+' Aus.':'')+'</span></div><div class="sv-lista">'
+        +L.map(function(r){return '<span class="sv sv-'+(etiq[r[2]]?r[2]:'x')+'" title="'+(etiq[r[2]]||'')+'">'+esc(sancNombre(D.nombres[r[0]]))+'</span>'}).join('')+'</div></div>';
+    });
+    box.innerHTML='<div class="sv-leyenda"><span class="sv sv-A">Afirmativo</span><span class="sv sv-N">Negativo</span><span class="sv sv-B">Abstenci&oacute;n</span><span class="sv sv-U">Ausente</span></div>'+html;
+    box.setAttribute('data-ok','1');
+  }
+  box.hidden=false;btn.textContent='Ocultar votos';btn.setAttribute('aria-expanded','true');
+}
 function buildSancCard(item){
   var exp=parseExpNumero(item.expediente);
   var p=exp?proyectoDeExp(exp):null;
@@ -5992,7 +6045,7 @@ function buildSancCard(item){
   var leyHtml=(p&&p.sancionado&&p.ley_numero)?'<span class="sanc-ley-badge">Ley N&deg; '+esc(p.ley_numero)+'</span>':'';
   var extractoHtml=p?'<div class="od-exp-extracto">'+esc(p.extracto)+'</div>':'';
   var solicitanteHtml=item.solicitante?'<span class="sanc-solicitante">Solicitada por '+esc(item.solicitante)+'</span>':'<span></span>';
-  return '<div class="od-card"><div class="od-card-top">'+linkHtml+seccionHtml+odHtml+leyHtml+'</div>'+extractoHtml+sancObsHtml(item)+'<div class="sanc-card-bottom">'+solicitanteHtml+'<span class="sanc-fecha">'+esc(fechaSesionDisplay(item.fecha_sesion))+'</span></div></div>';
+  return '<div class="od-card"><div class="od-card-top">'+linkHtml+seccionHtml+odHtml+leyHtml+'</div>'+extractoHtml+sancObsHtml(item)+sancVotoResumen(item)+'<div class="sanc-card-bottom">'+solicitanteHtml+'<span class="sanc-fecha">'+esc(fechaSesionDisplay(item.fecha_sesion))+'</span></div></div>';
 }
 function renderSanciones(){
   var searchEl=document.getElementById('sanc-search');
@@ -8996,6 +9049,7 @@ var COMISIONES = {comisiones};
 var AGENDA = {agenda};
 var AYUDA_MEMORIA = {ayuda_memoria};
 var SANCIONES_DATA = {sanciones};
+var VOTACIONES_DATA = {votaciones};
 var BLOQUE_TOTALES = {bloque_totales};
 var FOTOS_SENADORES = {fotos_senadores};
 var PLIEGOS_DATA = {pliegos_data};
@@ -9404,6 +9458,35 @@ def cruzar_proyectos_agenda(proyectos, agenda_procesada):
 def construir_od():
     """Carga data/od.json (generado por scraper_od.py) para embeber en la web."""
     return _cargar("od.json", [])
+
+
+def construir_votaciones(sanciones):
+    """Une data/votaciones.json (scraper_votaciones.py) con las sanciones: a cada una le pone
+    el id de su votación 'en general' y arma un diccionario compacto para la página."""
+    datos = _cargar("votaciones.json", {})
+    detalle = (datos or {}).get("detalle") or {}
+    por_sancion = (datos or {}).get("por_sancion") or {}
+    if not detalle:
+        return sanciones, {}
+    nombres, bloques, ni, bi, out = [], [], {}, {}, {}
+    for vid, v in detalle.items():
+        filas = []
+        for x in v.get("votos", []):
+            n, b = x.get("nombre", ""), x.get("bloque", "")
+            if n not in ni:
+                ni[n] = len(nombres); nombres.append(n)
+            if b not in bi:
+                bi[b] = len(bloques); bloques.append(b)
+            filas.append([ni[n], bi[b], x.get("voto", "?")])
+        out[vid] = {"a": v.get("acta"), "f": v.get("fecha"), "t": v.get("tipo"), "r": v.get("resultado"),
+                    "m": v.get("mayoria"), "tot": v.get("tot"), "v": filas}
+    usadas = 0
+    for s in sanciones:
+        vid = por_sancion.get("%s|%s" % (s.get("expediente"), s.get("fecha_sesion")))
+        if vid and str(vid) in out:
+            s["votacion"] = str(vid); usadas += 1
+    print("  votaciones: %d sanciones con votación (%d votaciones distintas)" % (usadas, len(out)))
+    return sanciones, {"nombres": nombres, "bloques": bloques, "votaciones": out}
 
 
 def construir_sanciones():
@@ -10183,7 +10266,9 @@ def main():
     comisiones_js = json.dumps(construir_comisiones(proyectos), ensure_ascii=False)
     agenda_js = json.dumps(agenda_procesada, ensure_ascii=False)
     ayuda_memoria_js = json.dumps(ayuda_memoria_procesada, ensure_ascii=False)
+    sanciones_procesada, votaciones_data = construir_votaciones(sanciones_procesada)
     sanciones_js = json.dumps(sanciones_procesada, ensure_ascii=False)
+    votaciones_js = json.dumps(votaciones_data, ensure_ascii=False, separators=(",", ":"))
     bloque_totales_js = json.dumps(construir_bloque_totales(), ensure_ascii=False)
     fotos_senadores_raw = _cargar("fotos_senadores.json", {})
     fotos_por_nombre_norm = {}
@@ -10245,6 +10330,7 @@ def main():
         agenda=agenda_js,
         ayuda_memoria=ayuda_memoria_js,
         sanciones=sanciones_js,
+        votaciones=votaciones_js,
         bloque_totales=bloque_totales_js,
         fotos_senadores=fotos_senadores_js,
         font_regular=fonts.get("regular", ""),
