@@ -12,6 +12,7 @@ on:
     paths:
       - data/agenda_overrides.json
       - data/dpp_cambios.json
+      - data/sesiones_extraordinarias.json
 
 permissions:
   contents: write
