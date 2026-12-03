@@ -4,6 +4,11 @@
     "cupo": 17,
     "miembros": [
       {
+        "nombre": "FULLONE, Enzo Paolo",
+        "bloque": "LA LIBERTAD AVANZA",
+        "rol": "Presidente"
+      },
+      {
         "nombre": "ABAD, Maximiliano",
         "bloque": "UCR - UNIÓN CÍVICA RADICAL",
         "rol": "Vicepresidente"
@@ -12,11 +17,6 @@
         "nombre": "MENDOZA, Sandra Mariela",
         "bloque": "CONVICCIÓN FEDERAL",
         "rol": "Secretario"
-      },
-      {
-        "nombre": "FULLONE, Enzo Paolo",
-        "bloque": "LA LIBERTAD AVANZA",
-        "rol": ""
       },
       {
         "nombre": "ARCE, Carlos Omar",
