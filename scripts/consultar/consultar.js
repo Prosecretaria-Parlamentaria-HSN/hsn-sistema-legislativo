@@ -241,7 +241,7 @@
   }
 
   /* retoque de formato: título en minúsculas, datos en tarjetas, recorrido en línea de tiempo, botones al pie */
-  var SIGLAS={ucr:'UCR',pro:'PRO',lla:'LLA',pj:'PJ',caba:'CABA',pen:'PEN',ara:'ARA',inta:'INTA',afip:'AFIP',anses:'ANSES',pami:'PAMI',onu:'ONU',uba:'UBA',rigi:'RIGI',dnu:'DNU',iva:'IVA',eeuu:'EEUU',ee:'EE',uu:'UU',pyme:'PyME',pymes:'PyMEs',mercosur:'Mercosur',unesco:'UNESCO',oea:'OEA',inadi:'INADI',indec:'INDEC',conicet:'CONICET',senasa:'SENASA',ypf:'YPF',arsat:'ARSAT',ii:'II',iii:'III',iv:'IV',vi:'VI',vii:'VII',viii:'VIII',ix:'IX',xx:'XX',xxi:'XXI'};
+  var SIGLAS={inssjp:'INSSJP',ucr:'UCR',pro:'PRO',lla:'LLA',pj:'PJ',caba:'CABA',pen:'PEN',ara:'ARA',inta:'INTA',afip:'AFIP',anses:'ANSES',pami:'PAMI',onu:'ONU',uba:'UBA',rigi:'RIGI',dnu:'DNU',iva:'IVA',eeuu:'EEUU',ee:'EE',uu:'UU',pyme:'PyME',pymes:'PyMEs',mercosur:'Mercosur',unesco:'UNESCO',oea:'OEA',inadi:'INADI',indec:'INDEC',conicet:'CONICET',senasa:'SENASA',ypf:'YPF',arsat:'ARSAT',ii:'II',iii:'III',iv:'IV',vi:'VI',vii:'VII',viii:'VIII',ix:'IX',xx:'XX',xxi:'XXI'};
   var CHICAS={de:1,del:1,la:1,el:1,los:1,las:1,en:1,lo:1,y:1,e:1,al:1,a:1,con:1,por:1,para:1,que:1,su:1,sus:1,o:1,u:1,se:1,un:1,una:1,sobre:1};
   function esMayus(t){var l=String(t).replace(/[^A-Za-zÀ-ÿ]/g,'');return l.length>8&&l===l.toUpperCase();}
   var LUGARES=['ciudad autónoma de buenos aires','república argentina','buenos aires','catamarca','chaco','chubut','córdoba','corrientes','entre ríos','formosa','jujuy','la pampa','la rioja','mendoza','misiones','neuquén','río negro','salta','san juan','san luis','santa cruz','santa fe','santiago del estero','tierra del fuego','tucumán','argentina','senado','nación argentina','malvinas','poder ejecutivo nacional','poder ejecutivo','poder judicial','congreso'];
@@ -252,7 +252,7 @@
       if(off>0&&/[.]\s+$/.test(p)&&ABREV.test(s.slice(0,off+p.length-1).replace(/\s+$/,'')+''))return m;
       return p+c.toUpperCase();});
     LUGARES.forEach(function(l){
-      var re=new RegExp('(^|[^a-záéíóúñ])'+l+'(?![a-záéíóúñ])','g');
+      var lp=l.replace(/á/g,'[áa]').replace(/é/g,'[eé]').replace(/í/g,'[ií]').replace(/ó/g,'[oó]').replace(/ú/g,'[uú]');var re=new RegExp('(^|[^a-záéíóúñ])'+lp+'(?![a-záéíóúñ])','g');
       s=s.replace(re,function(m,p){return p+l.replace(/(^|\s)([a-záéíóúñ])/g,function(x,a,c){return a+c.toUpperCase();}).replace(/ (De|Del|La|Los|Las|Y)\b/g,function(x){return x.toLowerCase();});});
     });
     return s;
