@@ -199,6 +199,7 @@
     var refs=odsEn(txt).concat(sancionesEn(txt));
     nodo.setAttribute('data-cs','1');
     if(!refs.length)return;
+    if(refs.length>6){var ll=refs.filter(function(k){var x=k.indexOf('SA:')===0?sancionDeClave(k):null;return !x||x.seccion==='ley';});if(ll.length)refs=ll;}
     var d=document.createElement('div');d.className='cs-vf';
     d.innerHTML='<span>Ver ficha:</span>'+refs.slice(0,6).map(function(k){return '<button type="button" class="cs-chip" data-od="'+esc(k)+'">'+esc(etiqueta(k))+'</button>';}).join('')+(refs.length>6?'<span>(+'+(refs.length-6)+' m&aacute;s)</span>':'');
     nodo.appendChild(d);
