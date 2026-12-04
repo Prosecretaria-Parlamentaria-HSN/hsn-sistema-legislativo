@@ -2266,7 +2266,7 @@ function semResumenHtml(G,q){
 /* ===== Asistente conversacional (Gemini) ===== */
 var GEM={base:'https://generativelanguage.googleapis.com/v1beta/',hist:[],ocupado:false,modelos:null};
 var GEM_PROXY='__GEM_PROXY__';
-var GEM_FC=(function(){try{return /[?&]fc=1(?:&|$)/.test(location.search)}catch(e){return false}})();
+var GEM_FC=(function(){try{return /[?&](?:fc|consultar)=1(?:&|$)/.test(location.search)}catch(e){return false}})();
 function gemLS(k,v){try{if(v===undefined)return localStorage.getItem(k)||'';if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){return '';}}
 function gemKey(){return GEM_PROXY?'proxy':gemLS('hsn_gem_key');}
 function gemStatsTexto(G){
@@ -8526,6 +8526,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 
 {pliegos_html}
 {sesext_html}
+{consultar_html}
 <div id="main-votacion" class="mtab-content">
 <div id="herr-root">
   <div class="sub-nav">
@@ -10188,6 +10189,19 @@ def _leer_asset_sesext(nombre):
         return ""
 
 
+# Pestaña "Consultar" (versión de prueba, visible solo con ?consultar=1): HTML/CSS/JS en scripts/consultar/.
+CONSULTAR_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "consultar")
+
+
+def _leer_asset_consultar(nombre):
+    try:
+        with open(os.path.join(CONSULTAR_DIR, nombre), encoding="utf-8") as f:
+            return f.read()
+    except OSError:
+        print("  AVISO: falta scripts/consultar/%s; la pestaña Consultar no estará disponible" % nombre)
+        return ""
+
+
 def aplicar_bloque_actual(proyectos):
     """El bloque que se muestra en Proyectos es el bloque ACTUAL del autor/a (data/senadores.json),
     no el que tenía al presentar el proyecto ni el que quedó guardado cuando se leyó el expediente.
@@ -10320,11 +10334,12 @@ def main():
 
     proxy_asistente = _proxy_asistente()
     html = HTML_TEMPLATE.format(
-        css=CSS + _leer_asset_pliegos("pliegos.css") + _leer_asset_sesext("sesiones_ext.css"),
-        js=JS + _leer_asset_pliegos("pliegos.js") + _leer_asset_sesext("sesiones_ext.js"),
+        css=CSS + _leer_asset_pliegos("pliegos.css") + _leer_asset_sesext("sesiones_ext.css") + _leer_asset_consultar("consultar.css"),
+        js=JS + _leer_asset_pliegos("pliegos.js") + _leer_asset_sesext("sesiones_ext.js") + _leer_asset_consultar("consultar.js"),
         pliegos_html=_leer_asset_pliegos("pliegos.html"),
         pliegos_data=pliegos_js,
         sesext_html=_leer_asset_sesext("sesiones_ext.html"),
+        consultar_html=_leer_asset_consultar("consultar.html"),
         sesext_data=sesext_js,
         plan_sesion=plan_sesion_js,
         datos=datos_js,
