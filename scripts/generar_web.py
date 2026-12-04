@@ -2798,7 +2798,9 @@ function gemFcOdLinea(d){return '- Orden del Día '+d.numero+'/'+d.periodo+' | E
 function gemFcSesionLinea(x){
   var V=(typeof VOTACIONES_DATA!=='undefined'&&VOTACIONES_DATA&&VOTACIONES_DATA.votaciones)||{},v=x.votacion?V[x.votacion]:null,t=v&&v.tot;
   var tipos={ley:'Ley',acuerdo:'Acuerdo',decreto_res_com_dec:'Resolución/Comunicación/Decreto',preferencia:'Preferencia'};
-  return '- '+x.expediente+' | '+(tipos[x.seccion]||x.seccion)+' | '+(x.resultado||'s/d')+' | SESIÓN del '+fechaSesionDisplay(x.fecha_sesion)+(x.nro_boletin?' (boletín '+x.nro_boletin+')':'')+(x.ley_numero?' | Ley '+x.ley_numero:'')+(x.od_nro?' | OD '+x.od_nro:'')+' | '+(t?'votación '+(v.t==='EN GENERAL'?'en general':String(v.t||'').toLowerCase())+': '+t[0]+' afirmativos, '+t[1]+' negativos, '+t[2]+' abstenciones, '+t[3]+' ausentes':'sin votación individual registrada')+(x.observaciones?' | obs: '+x.observaciones:'');
+  var pr=null,ex=null;try{ex=parseExpNumero(x.expediente);pr=ex?proyectoDeExp(ex):null;}catch(e){}
+  var tit=(x.seccion==='ley'&&pr&&pr.extracto)?' | DE QUÉ TRATA: '+String(pr.extracto).slice(0,160):'';
+  return '- '+x.expediente+tit+' | '+(tipos[x.seccion]||x.seccion)+' | '+(x.resultado||'s/d')+' | SESIÓN del '+fechaSesionDisplay(x.fecha_sesion)+(x.nro_boletin?' (boletín '+x.nro_boletin+')':'')+(x.ley_numero?' | Ley '+x.ley_numero:'')+(x.od_nro?' | OD '+x.od_nro:'')+' | '+(t?'votación '+(v.t==='EN GENERAL'?'en general':String(v.t||'').toLowerCase())+': '+t[0]+' afirmativos, '+t[1]+' negativos, '+t[2]+' abstenciones, '+t[3]+' ausentes':'sin votación individual registrada')+(x.observaciones?' | obs: '+x.observaciones:'');
 }
 function gemFcSesionesTxt(a){
   var SA=(typeof SANCIONES_DATA!=='undefined'&&SANCIONES_DATA)||[];
@@ -2823,7 +2825,7 @@ function gemFcSesionesTxt(a){
   L2.forEach(function(x){cnt[x.seccion]=(cnt[x.seccion]||0)+1;if(x.seccion==='ley')ley.push(x);else if(x.seccion!=='acuerdo')otros.push(x);});
   var nm={ley:'leyes',acuerdo:'acuerdos (pliegos)',decreto_res_com_dec:'resoluciones, comunicaciones y decretos'};
   var ac=L2.filter(function(x){return x.seccion==='acuerdo'});
-  return 'SESIÓN DEL '+fechaSesionDisplay(fe)+(fe===ult?' (la última registrada)':'')+': '+L2.length+' asuntos aprobados ('+Object.keys(cnt).map(function(k){return cnt[k]+' '+(nm[k]||k)}).join(', ')+'). La fecha de las leyes (promulgación) puede ser posterior a la de la sesión; la sesión es esta.\nLEYES SANCIONADAS EN LA SESIÓN (lista exacta):\n'+(ley.map(gemFcSesionLinea).join('\n')||'(ninguna)')+'\n'+(ac.length?'ACUERDOS: '+ac.length+' (ej.: '+gemFcSesionLinea(ac[0])+'). Para uno puntual, consultá por su expediente.\n':'')+(otros.length?'OTROS ASUNTOS (primeros 15 de '+otros.length+'):\n'+otros.slice(0,15).map(gemFcSesionLinea).join('\n'):'');
+  return 'SESIÓN DEL '+fechaSesionDisplay(fe)+(fe===ult?' (la última registrada)':'')+': '+L2.length+' asuntos aprobados ('+Object.keys(cnt).map(function(k){return cnt[k]+' '+(nm[k]||k)}).join(', ')+'). La fecha de las leyes (promulgación) puede ser posterior a la de la sesión; la sesión es esta.\nLEYES SANCIONADAS EN LA SESIÓN (lista exacta):\n'+(ley.map(gemFcSesionLinea).join('\n')||'(ninguna)')+'\n'+(ac.length?'ACUERDOS: '+ac.length+' (ej.: '+gemFcSesionLinea(ac[0])+'). Para uno puntual, consultá por su expediente.\n':'')+(otros.length?'Además hubo '+otros.length+' resoluciones, comunicaciones y decretos: NO los listes uno por uno; decí solo el total y ofrecé buscar por tema o por expediente.':'');
 }
 async function gemFcEjecutar(nombre,a){
   a=a||{};var out='';
