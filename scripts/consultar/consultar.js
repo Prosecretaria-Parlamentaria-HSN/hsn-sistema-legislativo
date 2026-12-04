@@ -298,13 +298,37 @@
       [].forEach.call(box.querySelectorAll('.cs-btns'),function(b){var bl=b.parentNode,fh=box.querySelector('.cs-fh');if(bl&&fh&&bl.parentNode&&bl.parentNode.classList.contains('cs-fb')){var h4=bl.querySelector('.cs-h4');if(h4)h4.parentNode.removeChild(h4);bl.className='cs-acc';fh.parentNode.insertBefore(bl,fh.nextSibling);}});
     }catch(e){}
   }
+
+  /* PDF de la ficha: imprime solo la ficha (en el diálogo se elige "Guardar como PDF") */
+  function ponerBotonPdf(box){
+    var acc=box.querySelector('.cs-btns');if(!acc||box.querySelector('.cs-pdf'))return;
+    var b=document.createElement('button');b.type='button';b.className='cs-btn cs-pdf';b.innerHTML='&#11015; Descargar PDF';b.setAttribute('data-pdf','1');acc.appendChild(b);
+    if(!box.querySelector('.cs-print-head')){
+      var ph=document.createElement('div');ph.className='cs-print-head';
+      box.insertBefore(ph,box.firstChild);
+    }
+  }
+  function imprimirFicha(){
+    var ph=fichaBox.querySelector('.cs-print-head');
+    var d=new Date(),p2=function(n){return ('0'+n).slice(-2);};
+    var cuando=p2(d.getDate())+'/'+p2(d.getMonth()+1)+'/'+d.getFullYear()+' '+p2(d.getHours())+':'+p2(d.getMinutes());
+    if(ph)ph.innerHTML='<b>Senado de la Naci&oacute;n Argentina &middot; Prosecretar&iacute;a Parlamentaria</b><br>Sistema Legislativo HSN &middot; Ficha generada el '+cuando+' con datos del sistema. Verificar en la fuente oficial.';
+    var dets=[].slice.call(fichaBox.querySelectorAll('details'));dets.forEach(function(x){x._abierto=x.open;x.open=true;});
+    var tit=document.title,h3=fichaBox.querySelector('.cs-fh h3'),cod=fichaBox.querySelector('.cs-cod');
+    document.title='Ficha '+(cod?cod.textContent:(h3?h3.textContent.slice(0,40):''))+' - HSN';
+    document.body.classList.add('cs-print');
+    function fin(){document.body.classList.remove('cs-print');document.title=tit;dets.forEach(function(x){x.open=!!x._abierto;});window.removeEventListener('afterprint',fin);}
+    window.addEventListener('afterprint',fin);
+    setTimeout(function(){try{window.print();}catch(e){fin();}},50);
+  }
   function abrir(k){
     var h=htmlDe(k);if(!h)return;
     actual=k;if(vistas.indexOf(k)<0)vistas.push(k);
-    fichaBox.innerHTML=htmlDe(k);pulir(fichaBox);fichaBox.scrollTop=0;
+    fichaBox.innerHTML=htmlDe(k);pulir(fichaBox);ponerBotonPdf(fichaBox);fichaBox.scrollTop=0;
   }
   fichaBox.addEventListener('click',function(e){
     var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
+    if(t.hasAttribute('data-pdf')){imprimirFicha();return;}
     if(t.hasAttribute('data-od')){abrir(t.getAttribute('data-od'));return;}
     if(t.hasAttribute('data-ir')){irA(t.getAttribute('data-ir'));return;}
     if(t.hasAttribute('data-q')){preguntar(t.getAttribute('data-q'));}
