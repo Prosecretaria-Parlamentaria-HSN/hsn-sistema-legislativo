@@ -115,6 +115,54 @@
       '<div class="cs-fa"><span>Datos del Sistema Legislativo HSN (se actualizan dos veces por d&iacute;a)</span><span>Verific&aacute; en la fuente oficial</span></div>';
     return h;
   }
+  /* comisiones */
+  function comList(){return (typeof COMISIONES!=='undefined'&&COMISIONES)||[];}
+  function comNorm(s){try{return gemNorm(s)}catch(e){return String(s||'').toLowerCase();}}
+  function comDeClave(k){if(k.indexOf('CO:')!==0)return null;var n=k.slice(3),L=comList();for(var i=0;i<L.length;i++){if(L[i].nombre===n)return L[i];}return null;}
+  function comIdx(c){return comList().indexOf(c);}
+  function comProxima(c){
+    var out=null,nn=comNorm(nombreCom(c.nombre)),ahora=new Date().toISOString().slice(0,16);
+    try{(AGENDA||[]).forEach(function(r){
+      if(r.suspendida||!r.fecha_iso||r.fecha_iso.slice(0,16)<ahora)return;
+      if(!(r.comisiones||[]).some(function(x){return comNorm(x).replace(/^de /,'')===nn;}))return;
+      if(!out||r.fecha_iso<out.fecha_iso)out=r;});}catch(e){}
+    return out;
+  }
+  function comOds(c){
+    var nn=comNorm(nombreCom(c.nombre)),vis={},n=0;
+    AM.forEach(function(a){if(comNorm(a.comisionCabecera||'').replace(/^de /,'')!==nn)return;var k=a.numero+'|'+a.periodo;if(!vis[k]){vis[k]=1;n++;}});
+    return n;
+  }
+  function fichaComision(c){
+    var I=c.integrantes||c.miembros||[],rol={};
+    I.forEach(function(m){var r=String(m.rol||'').toLowerCase();if(r)(rol[r]=rol[r]||[]).push(nombreProp(m.nombre));});
+    function r1(re){for(var k in rol){if(re.test(k))return rol[k].join('; ');}return '';}
+    var pres=r1(/^president/),vice=r1(/^vice/),sec=r1(/^secret/),nm=nombreCom(c.nombre);
+    var bl={};I.forEach(function(m){var b=m.bloque||'S/D';bl[b]=(bl[b]||0)+1;});
+    var bls=Object.keys(bl).sort(function(a,b){return bl[b]-bl[a];});
+    var px=comProxima(c),nOd=comOds(c);
+    var h=chips()+'<div class="cs-fh"><div class="cs-tp">COMISI&Oacute;N PERMANENTE</div><h3>'+esc('Comisión de '+nm)+'</h3>'+
+      '<span class="cs-pill az">'+I.length+(c.cupo?' de '+esc(c.cupo):'')+' integrantes</span>'+(c.cupo&&I.length<c.cupo?'<span class="cs-pill">'+(c.cupo-I.length)+' lugar(es) sin cubrir</span>':'')+'</div>'+
+      '<div class="cs-acc"><div class="cs-btns"><button type="button" class="cs-btn" data-ir="comision">Ver en Comisiones</button>'+(nOd?'<button type="button" class="cs-btn" data-ir="odcom">Ver sus &oacute;rdenes del d&iacute;a ('+nOd+')</button>':'')+'</div></div>'+
+      '<div class="cs-fb"><dl class="cs-kv">'+
+      '<dt>Presidente/a</dt><dd>'+esc(pres||'El sistema no lo informa')+'</dd>'+
+      (vice?'<dt>Vicepresidente/a</dt><dd>'+esc(vice)+'</dd>':'')+(sec?'<dt>Secretario/a</dt><dd>'+esc(sec)+'</dd>':'')+
+      '<dt>Proyectos girados</dt><dd>'+(c.nProyectos!=null?esc(c.nProyectos):'s/d')+'</dd>'+
+      '<dt>&Oacute;rdenes del d&iacute;a pendientes</dt><dd>'+nOd+'</dd>'+
+      '<dt>Pr&oacute;xima reuni&oacute;n</dt><dd>'+(px?esc((px.dia?String(px.dia).charAt(0)+String(px.dia).slice(1).toLowerCase()+' ':'')+(px.fecha_completa||px.fecha)+(px.hora?' &middot; '+px.hora+' hs':'')+(px.salon?' &middot; sal&oacute;n '+px.salon:'')):'Sin reuniones programadas en el sistema')+'</dd></dl>'+
+      '<div><div class="cs-h4">Composici&oacute;n por bloque</div><div>'+bls.map(function(b){return '<span class="cs-tag">'+esc(capitulos(b))+' &middot; '+bl[b]+'</span>';}).join('')+'</div></div>'+
+      (I.length?'<details class="cs-det"><summary>Ver los '+I.length+' integrantes</summary><ul class="cs-int">'+I.map(function(m){return '<li><b>'+esc(nombreProp(m.nombre))+'</b>'+(m.rol?' <i>('+esc(String(m.rol).toLowerCase())+')</i>':'')+'<span>'+esc(capitulos(m.bloque||''))+'</span></li>';}).join('')+'</ul></details>':'')+
+      '</div><div class="cs-fa"><span>Datos del Sistema Legislativo HSN (se actualizan dos veces por d&iacute;a)</span><span>Verific&aacute; en la fuente oficial</span></div>';
+    return h;
+  }
+  function comisionesEn(texto){
+    var n=comNorm(texto),out=[];
+    comList().forEach(function(c){
+      var nm=comNorm(nombreCom(c.nombre)).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+      if(new RegExp('comisi(?:on|ones) (?:permanentes? )?(?:de la |del |de los |de las |de )?'+nm).test(n))out.push('CO:'+c.nombre);
+    });
+    return out;
+  }
   function nombreProp(n){try{return sancNombre(n)}catch(e){return n}}
   function lista(v){return Array.isArray(v)?v:(v?[v]:[])}
   function fichaSancion(x){
@@ -154,7 +202,7 @@
     fichaBox.innerHTML='<div class="cs-vacio"><div class="ic">&#10022;</div><h3>La ficha se abre ac&aacute;</h3><p>Cuando una respuesta mencione una Orden del D&iacute;a o una sanci&oacute;n del Senado, vas a ver su ficha con los datos del sistema.</p><div class="cs-ej">'+
       ['¿Qué ODs hay pendientes?','¿Qué Orden del Día tiene el Súper RIGI?','Contame la OD 530/26','¿Qué se aprobó en la última sesión?'].map(function(t){return '<button type="button" data-q="'+esc(t)+'">'+esc(t)+'</button>';}).join('')+'</div></div>';
   }
-  function etiqueta(k){return k.indexOf('OD:')===0?'OD '+k.slice(3):(k.indexOf('SA:')===0?k.slice(3).split('@')[0]:((k.indexOf('PL:')===0||k.indexOf('PR:')===0)?k.slice(3):k));}
+  function etiqueta(k){return k.indexOf('OD:')===0?'OD '+k.slice(3):(k.indexOf('SA:')===0?k.slice(3).split('@')[0]:((k.indexOf('PL:')===0||k.indexOf('PR:')===0)?k.slice(3):(k.indexOf('CO:')===0?nombreComCorto(k.slice(3)):k)));}
   function chips(){
     if(!vistas.length)return '';
     return '<div class="cs-lista"><span>Fichas de la conversaci&oacute;n ('+vistas.length+'):</span>'+vistas.map(function(k){return '<button type="button" class="cs-chip'+(actual===k?' on':'')+'" data-od="'+esc(k)+'">'+esc(etiqueta(k))+'</button>';}).join('')+'</div>';
@@ -188,6 +236,7 @@
     if(k.indexOf('OD:')===0){var p=k.slice(3).split('/'),a=buscarOd(p[0],p[1]);return a?fichaHtml(a):'';}
     if(k.indexOf('PL:')===0){var pl=plDeClave(k);return pl?fichaPliego(pl):'';}
     if(k.indexOf('PR:')===0){var pr=prDeClave(k);return pr?fichaProyecto(pr):'';}
+    if(k.indexOf('CO:')===0){var co=comDeClave(k);return co?fichaComision(co):'';}
     var x=sancionDeClave(k);return x?fichaSancion(x):'';
   }
 
@@ -265,7 +314,9 @@
   function irA(donde){
     var a=null;if(actual&&actual.indexOf('OD:')===0){var pp=actual.slice(3).split('/');a=buscarOd(pp[0],pp[1]);}
     var sx=actual&&actual.indexOf('SA:')===0?sancionDeClave(actual):null;
-    if(donde==='sanciones'&&actual&&(actual.indexOf('PL:')===0||actual.indexOf('PR:')===0)){irASanciones(actual.slice(3));}
+    if(donde==='comision'&&actual&&actual.indexOf('CO:')===0){var cc=comDeClave(actual);switchMain('comisiones');if(cc&&typeof abrirComision==='function')abrirComision(comIdx(cc));}
+    else if(donde==='odcom'&&actual&&actual.indexOf('CO:')===0){var c2=comDeClave(actual);switchMain('ayuda');if(typeof setAmVista==='function'){try{setAmVista('principal')}catch(e){}}var sl=document.getElementById('am-comision-select');if(sl&&c2){var nn=comNorm(nombreCom(c2.nombre));for(var oi=0;oi<sl.options.length;oi++){if(comNorm(sl.options[oi].value).replace(/^de /,'')===nn){sl.value=sl.options[oi].value;disparar(sl,'change');break;}}}}
+    else if(donde==='sanciones'&&actual&&(actual.indexOf('PL:')===0||actual.indexOf('PR:')===0)){irASanciones(actual.slice(3));}
     else if(donde==='sanciones'&&sx){irASanciones(sx.expediente);}
     else if(donde==='pliegos'&&actual&&actual.indexOf('PL:')===0){
       switchMain('pliegos');var pq=document.getElementById('pj-search');if(pq){pq.value=actual.slice(3);disparar(pq,'input');}
@@ -322,7 +373,7 @@
   function revisar(nodo){
     if(!nodo||nodo.nodeType!==1||!nodo.classList||!nodo.classList.contains('gem-a')||nodo.classList.contains('gem-wait')||nodo.getAttribute('data-cs'))return;
     var txt=nodo.textContent||'';
-    var refs=odsEn(txt).concat(sancionesEn(txt));
+    var refs0=odsEn(txt).concat(sancionesEn(txt)),cos=comisionesEn(txt),refs=refs0.concat(cos);
     nodo.setAttribute('data-cs','1');
     if(!refs.length)return;
     if(refs.length>6){var ll=refs.filter(function(k){var x=k.indexOf('SA:')===0?sancionDeClave(k):null;return !x||x.seccion==='ley';});if(ll.length)refs=ll;}
@@ -336,7 +387,7 @@
       nodo.insertBefore(w,d);
     }
     d.addEventListener('click',function(e){var t=e.target.closest('button');if(t&&t.hasAttribute('data-od'))abrir(t.getAttribute('data-od'));});
-    if(refs.length===1)abrir(refs[0]);
+    if(refs0.length===1)abrir(refs0[0]);else if(!refs0.length&&cos.length===1)abrir(cos[0]);
   }
   chatBox.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('.gem-a a');if(!a||!ON)return;

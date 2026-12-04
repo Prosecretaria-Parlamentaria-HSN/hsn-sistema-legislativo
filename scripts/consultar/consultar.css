@@ -52,3 +52,8 @@ a.cs-tag:hover{background:#D3E3F6}
 .cs-tx{display:block;font-size:13.5px;color:#0D1B2E}
 .cs-acc{padding:10px 20px;border-bottom:1px solid #E6EDF6;background:#FAFCFE}
 @media (max-width:560px){.cs-cards{grid-template-columns:1fr}}
+
+.cs-int{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}
+.cs-int li{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:5px 8px;border-radius:6px;background:#F4F7FB}
+.cs-int li span{color:#55657A;font-size:12px;text-align:right}
+.cs-int i{color:#55657A;font-weight:400}
