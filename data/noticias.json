@@ -1,5 +1,37 @@
 [
  {
+  "id": 24701,
+  "url": "https://www.senado.gob.ar/prensa/24701/noticias",
+  "fecha": "2026-12-03",
+  "titulo": "EL CONGRESO SE ILUMINA DE AZUL POR EL DÍA INTERNACIONAL DE LAS PERSONAS CON DISCAPACIDAD",
+  "comisiones": []
+ },
+ {
+  "id": 24699,
+  "url": "https://www.senado.gob.ar/prensa/24699/noticias",
+  "fecha": "2026-12-03",
+  "titulo": "LA COMISIÓN DE RELACIONES EXTERIORES AVANZÓ CON LA INICIATIVA SOBRE EL ACUERDO CON ESTADOS UNIDOS",
+  "comisiones": [
+   "RELACIONES EXTERIORES Y CULTO"
+  ]
+ },
+ {
+  "id": 24697,
+  "url": "https://www.senado.gob.ar/prensa/24697/noticias",
+  "fecha": "2026-12-03",
+  "titulo": "SENADO TV ESTRENA “ACADEMIAS”, UN CICLO DEDICADO A LAS ACADEMIAS NACIONALES",
+  "comisiones": []
+ },
+ {
+  "id": 24696,
+  "url": "https://www.senado.gob.ar/prensa/24696/noticias",
+  "fecha": "2026-12-03",
+  "titulo": "LA COMISIÓN DE PRESUPUESTO Y HACIENDA COMENZÓ EL TRATAMIENTO DEL PRESUPUESTO 2027",
+  "comisiones": [
+   "PRESUPUESTO Y HACIENDA"
+  ]
+ },
+ {
   "id": 24691,
   "url": "https://www.senado.gob.ar/prensa/24691/noticias",
   "fecha": "2026-12-02",
@@ -612,33 +644,5 @@
    "RELACIONES EXTERIORES Y CULTO",
    "SALUD"
   ]
- },
- {
-  "id": 24502,
-  "url": "https://www.senado.gob.ar/prensa/24502/noticias",
-  "fecha": "2026-10-15",
-  "titulo": "EL SENADO RECIBIÓ A JUAN DE DIOS CINCUNEGUI POR SU DESIGNACIÓN EN LA UNIÓN INTERPARLAMENTARIA",
-  "comisiones": []
- },
- {
-  "id": 24497,
-  "url": "https://www.senado.gob.ar/prensa/24497/noticias",
-  "fecha": "2026-10-14",
-  "titulo": "LA BICAMERAL CONTINUÓ EL PROCESO PARA INTEGRAR EL COMITÉ NACIONAL PARA LA PREVENCIÓN DE LA TORTURA",
-  "comisiones": []
- },
- {
-  "id": 24496,
-  "url": "https://www.senado.gob.ar/prensa/24496/noticias",
-  "fecha": "2026-10-14",
-  "titulo": "HOMENAJE POR EL 50° ANIVERSARIO DEL ACCIDENTE DEL NEPTUNE 2-P-103",
-  "comisiones": []
- },
- {
-  "id": 24494,
-  "url": "https://www.senado.gob.ar/prensa/24494/noticias",
-  "fecha": "2026-10-13",
-  "titulo": "EXPOSICIÓN SOBRE EL MAR ARGENTINO, LA ANTÁRTIDA Y EL VALOR DE SUS RECURSOS",
-  "comisiones": []
  }
 ]
