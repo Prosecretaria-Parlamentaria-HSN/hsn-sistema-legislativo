@@ -83,9 +83,29 @@
   fichaBox.addEventListener('click',function(e){
     var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
     if(t.hasAttribute('data-od')){abrir(t.getAttribute('data-od'));return;}
-    if(t.hasAttribute('data-ir')){switchMain(t.getAttribute('data-ir'));return;}
+    if(t.hasAttribute('data-ir')){irA(t.getAttribute('data-ir'));return;}
     if(t.hasAttribute('data-q')){preguntar(t.getAttribute('data-q'));}
   });
+  /* ir a Ayuda Memoria / Extraordinarias ya filtrado en el asunto de la ficha */
+  function disparar(el,tipo){try{el.dispatchEvent(new Event(tipo,{bubbles:true}));}catch(e){}}
+  function irA(donde){
+    var a=actual?buscarOd.apply(null,actual.split('/')):null;
+    if(donde==='ayuda'){
+      switchMain('ayuda');
+      if(typeof setAmVista==='function'){try{setAmVista('principal')}catch(e){}}
+      ['am-comision-select','am-autor-select','am-bloque-select'].forEach(function(id){var el=document.getElementById(id);if(el&&el.value){el.value='';disparar(el,'change');}});
+      var chip=document.querySelector('#am-chips .chip');if(chip&&!chip.classList.contains('on'))chip.click();
+      var q=document.getElementById('am-search');
+      if(q&&a){q.value=((a.expedientes||[])[0]||{}).codigo||('OD '+a.numero);disparar(q,'input');}
+      var g=document.getElementById('am-grid');if(g&&g.scrollIntoView)g.scrollIntoView({block:'start'});
+    }else if(donde==='sesext'){
+      switchMain('sesext');
+      var ch=document.querySelector('#sx-filtros [data-f="todos"]');if(ch)ch.click();
+      var ex=a?asuntoExt(a):null,sq=document.getElementById('sx-q');
+      if(sq&&ex){sq.value=((ex.expedientes||[])[0])||ex.titulo;disparar(sq,'input');}
+    }else switchMain(donde);
+    try{window.scrollTo(0,0)}catch(e){}
+  }
   function preguntar(txt){
     var i=document.getElementById('gem-q');if(!i)return;
     i.value=txt;i.focus();
