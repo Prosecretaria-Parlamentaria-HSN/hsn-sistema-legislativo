@@ -35,3 +35,20 @@ a.cs-tag:hover{background:#D3E3F6}
 .cs-tl{margin:4px 0 0;padding-left:18px;font-size:13.5px;line-height:1.6}
 .cs-tl li{margin:2px 0}
 .cs-pill.rj{background:#FBE4E4;color:#A12727}
+
+/* retoque de formato */
+.cs-fh h3{font-size:17px;font-weight:500;line-height:1.4}
+.cs-cod{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:5px;background:#E6EEF8;color:#0A3F7E;font-size:11.5px;letter-spacing:.02em;font-weight:700;vertical-align:1px}
+.cs-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cs-card{background:#F4F7FB;border:1px solid #E1E9F4;border-radius:10px;padding:9px 12px}
+.cs-card.w{grid-column:1/-1}
+.cs-card .l{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:#6A7A90;font-weight:700;margin-bottom:3px}
+.cs-card .v{font-size:13.5px;color:#0D1B2E;line-height:1.45;word-break:break-word}
+.cs-tl{list-style:none;margin:6px 0 0 5px;padding:0;border-left:2px solid #CFE0F3}
+.cs-tl li{position:relative;margin:0;padding:0 0 11px 18px;line-height:1.45}
+.cs-tl li::before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid #2A7BD0}
+.cs-tl li:last-child{padding-bottom:2px}
+.cs-fecha{display:block;font-size:11.5px;font-weight:700;color:#0A3F7E}
+.cs-tx{display:block;font-size:13.5px;color:#0D1B2E}
+.cs-acc{padding:10px 20px;border-bottom:1px solid #E6EDF6;background:#FAFCFE}
+@media (max-width:560px){.cs-cards{grid-template-columns:1fr}}
