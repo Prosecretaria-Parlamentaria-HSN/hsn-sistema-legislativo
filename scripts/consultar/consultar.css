@@ -1,0 +1,34 @@
+/* ── Pestaña Consultar (versión de prueba, solo con ?consultar=1) ── */
+.cs-wrap{padding:16px 20px}
+.cs-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}.cs-head h2{margin:0;font-size:20px;color:#0A3F7E}
+.cs-beta{font-size:11px;font-weight:700;color:#8A4B08;background:#FCEBD3;border-radius:999px;padding:3px 10px}
+.cs-ws{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px;height:calc(100vh - 150px);min-height:480px}
+.cs-chat,.cs-ficha{background:#fff;border:1px solid #D5DEEA;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-height:0}
+.cs-chat .gem-panel.gem-dock{position:static!important;display:flex!important;width:auto!important;height:100%!important;max-width:none!important;max-height:none!important;left:auto!important;top:auto!important;right:auto!important;bottom:auto!important;box-shadow:none!important;border-radius:0!important;flex:1;min-height:0}
+.cs-chat .gem-dock .gem-rz,.cs-chat .gem-dock #gem-x,.cs-chat .gem-dock #gem-big{display:none!important}
+.cs-chat .gem-dock .gem-head{pointer-events:none;cursor:default}
+.cs-ficha{overflow:auto}
+.cs-vacio{margin:auto;padding:28px;text-align:center;color:#55657A;max-width:420px}
+.cs-vacio .ic{font-size:34px;color:#2A7BD0}.cs-vacio h3{margin:8px 0 6px;color:#0D1B2E;font-size:17px}.cs-vacio p{margin:0 0 14px;font-size:13.5px;line-height:1.5}
+.cs-ej{display:flex;flex-direction:column;gap:8px;align-items:center}
+.cs-ej button,.cs-chip{font:inherit;font-size:12.5px;border:1.5px solid #2A7BD0;background:#fff;color:#0A3F7E;border-radius:999px;padding:6px 13px;cursor:pointer}
+.cs-ej button:hover,.cs-chip:hover{background:#EAF3FD}
+.cs-chip.on{background:#0A3F7E;color:#fff;border-color:#0A3F7E}
+.cs-lista{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:10px 18px;border-bottom:1px solid #E6EDF6;background:#F4F7FB;font-size:12px;color:#55657A}
+.cs-fh{padding:16px 20px 12px;border-bottom:1px solid #E6EDF6}
+.cs-tp{font-size:11px;letter-spacing:.08em;color:#55657A;font-weight:700}
+.cs-fh h3{margin:4px 0 8px;font-size:17px;line-height:1.3;color:#0D1B2E}
+.cs-pill{display:inline-block;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:12px;margin:0 6px 4px 0;background:#FFF3DC;color:#B26A00}
+.cs-pill.az{background:#E1ECF9;color:#0A3F7E}.cs-pill.vd{background:#E3F3EA;color:#1E7B4F}
+.cs-fb{padding:16px 20px;display:flex;flex-direction:column;gap:16px}
+.cs-kv{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 12px;font-size:13.5px;margin:0}.cs-kv dt{color:#55657A}.cs-kv dd{margin:0;word-break:break-word}
+.cs-tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:5px;background:#E6EEF8;color:#0A3F7E;margin:0 5px 4px 0;text-decoration:none}
+a.cs-tag:hover{background:#D3E3F6}
+.cs-h4{margin:0 0 6px;font-size:11.5px;letter-spacing:.07em;color:#0A3F7E;text-transform:uppercase}
+.cs-btns{display:flex;gap:8px;flex-wrap:wrap}
+.cs-btn{font:inherit;font-size:12.5px;padding:6px 13px;border-radius:6px;border:1px solid #0A3F7E;color:#0A3F7E;background:#fff;text-decoration:none;cursor:pointer}
+.cs-btn:hover{background:#EAF3FD}
+.cs-det summary{cursor:pointer;color:#0A3F7E;font-size:13px}.cs-det p{margin:6px 0 0;font-size:12.5px;color:#55657A;line-height:1.5}
+.cs-fa{margin-top:auto;padding:9px 20px;border-top:1px solid #E6EDF6;background:#F4F7FB;font-size:11.5px;color:#55657A;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.cs-vf{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:#55657A}
+@media (max-width:900px){.cs-ws{grid-template-columns:1fr;height:auto}.cs-chat{height:70vh}.cs-ficha{min-height:360px}.cs-kv{grid-template-columns:110px minmax(0,1fr)}}
