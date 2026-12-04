@@ -172,9 +172,16 @@
 
   /* detectar ODs mencionadas en cada respuesta del asistente */
   var RE=/(?:orden(?:es)? del d[ií]a|\bODs?\b)\s*(?:n[º°o.]*\s*)?(\d{1,4})\s*\/\s*(\d{2,4})/gi;
+  var RE_SA=/(?:orden(?:es)? del d[ií]a|\bODs?\b)\s*(?:n[º°o.]*\s*)?(\d{1,4})\b(?!\s*\/)/gi;
+  function odUnica(num){
+    var r=null,n=0;for(var i=0;i<AM.length;i++){if(String(+AM[i].numero)===String(+num)){r=AM[i];n++;}}
+    return n===1?r:null;
+  }
   function odsEn(texto){
     var out=[],m,v={};RE.lastIndex=0;
     while((m=RE.exec(texto))){var a=buscarOd(m[1],m[2]);if(a){var k=claveOd(a);if(!v[k]){v[k]=1;out.push(k);}}}
+    RE_SA.lastIndex=0;
+    while((m=RE_SA.exec(texto))){var b=odUnica(m[1]);if(b){var k2=claveOd(b);if(!v[k2]){v[k2]=1;out.push(k2);}}}
     return out;
   }
   var RE_EXP=/\b(S|PE|CD|OV|OVD|JGM|P)\s?-?\s?(\d{1,5})\s?\/\s?(\d{2,4})\b/gi;
@@ -195,9 +202,21 @@
     var d=document.createElement('div');d.className='cs-vf';
     d.innerHTML='<span>Ver ficha:</span>'+refs.slice(0,6).map(function(k){return '<button type="button" class="cs-chip" data-od="'+esc(k)+'">'+esc(etiqueta(k))+'</button>';}).join('')+(refs.length>6?'<span>(+'+(refs.length-6)+' m&aacute;s)</span>':'');
     nodo.appendChild(d);
+    var apr=refs.filter(function(k){return k.indexOf('SA:')===0;}).map(sancionDeClave).filter(function(x){return x&&/aprob|sancion/i.test(String(x.resultado||'aprob'));});
+    if(apr.length&&/tr[aá]mite|no (?:ha sido|fue|fueron) (?:votad|tratad|aprobad|sancionad)|a[uú]n no/i.test(txt)){
+      var w=document.createElement('div');w.className='cs-vf';w.style.cssText='margin-top:6px;color:#8a4b00';
+      w.innerHTML='&#9888;&#65039; Seg&uacute;n Sanciones, '+apr.map(function(x){return esc(x.expediente)+' fue tratado en la sesi&oacute;n del '+esc(fechaSesionDisplay(x.fecha_sesion));}).join('; ')+'. Revis&aacute; la ficha.';
+      nodo.insertBefore(w,d);
+    }
     d.addEventListener('click',function(e){var t=e.target.closest('button');if(t&&t.hasAttribute('data-od'))abrir(t.getAttribute('data-od'));});
     if(refs.length===1)abrir(refs[0]);
   }
+  chatBox.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('.gem-a a');if(!a||!ON)return;
+    var h=a.getAttribute('href')||'';if(h.indexOf('senado.gob.ar')>=0)return;
+    var k=sancionesEn(a.textContent)[0]||odsEn(a.textContent)[0];
+    e.preventDefault();if(k)abrir(k);
+  },true);
   var obs=null;
   function vigilar(){
     var m=document.getElementById('gem-msgs');if(!m)return false;
