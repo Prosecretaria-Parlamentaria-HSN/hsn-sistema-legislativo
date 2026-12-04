@@ -1,8 +1,9 @@
 /* ── Pestaña Consultar (versión de prueba) ─────────────────────────────────
    Solo se activa con ?consultar=1 en el link. Sin el parámetro no hace nada.
    - Acopla el chat del asistente en la mitad izquierda.
-   - La mitad derecha muestra la FICHA de la Orden del Día que mencione la respuesta.
-   La ficha la arma el código con los datos del sistema (AYUDA_MEMORIA); no la genera la IA. */
+   - La mitad derecha muestra la FICHA de lo que mencione la respuesta: una Orden del Día pendiente
+     (datos de AYUDA_MEMORIA) o una sanción del Senado (datos de SANCIONES_DATA y VOTACIONES_DATA).
+   La ficha la arma el código con los datos del sistema; no la genera la IA. */
 (function(){
   var ON=false;try{ON=/[?&]consultar=1(?:&|$)/.test(location.search)}catch(e){}
   var tab=document.getElementById('main-consultar');
@@ -28,7 +29,7 @@
     for(var i=0;i<AM.length;i++){var a=AM[i];if(String(+a.numero)===String(+num)&&(+a.periodo===per))return a;}
     return null;
   }
-  function claveOd(a){return a.numero+'/'+a.periodo;}
+  function claveOd(a){return 'OD:'+a.numero+'/'+a.periodo;}
   function limpiarDesc(s){return String(s||'').replace(/\s*\((?:S|PE|CD|OV|OVD|JGM|P)-[^)]*\)\s*$/,'');}
   function comisionesUnicas(a){
     var vis={},out=[];
@@ -41,14 +42,64 @@
     return null;
   }
 
+  /* sanciones */
+  var SA=(typeof SANCIONES_DATA!=='undefined'&&SANCIONES_DATA)?SANCIONES_DATA:[];
+  function buscarSancion(exp){
+    var mejor=null;
+    for(var i=0;i<SA.length;i++){var x=SA[i];
+      if(x.expediente!==exp||x.seccion==='preferencia')continue;
+      if(!mejor||String(x.fecha_sesion)>String(mejor.fecha_sesion))mejor=x;}
+    return mejor;
+  }
+  function claveSa(x){return 'SA:'+x.expediente+'@'+x.fecha_sesion;}
+  function sancionDeClave(k){
+    var m=/^SA:(.+)@(.+)$/.exec(k);if(!m)return null;
+    for(var i=0;i<SA.length;i++){var x=SA[i];if(x.expediente===m[1]&&String(x.fecha_sesion)===m[2]&&x.seccion!=='preferencia')return x;}
+    return null;
+  }
+  function nombreProp(n){try{return sancNombre(n)}catch(e){return n}}
+  function lista(v){return Array.isArray(v)?v:(v?[v]:[])}
+  function fichaSancion(x){
+    var exp=parseExpNumero(x.expediente),p=exp?proyectoDeExp(exp):null;
+    var urlExp=(p&&p.url)?p.url:(exp?'https://www.senado.gob.ar/parlamentario/comisiones/verExp/'+exp.nro+'.'+String(exp.anio).slice(-2)+'/'+exp.origen+'/PL':'');
+    var sec=(typeof SANC_SECCION_LABEL!=='undefined'&&SANC_SECCION_LABEL[x.seccion])||x.seccion;
+    var titulo=p&&p.extracto?p.extracto:(x.seccion==='acuerdo'?'Acuerdo del Senado ('+x.expediente+')':'Expediente '+x.expediente);
+    var autores=lista(p&&p.autores).map(nombreProp),co=lista(p&&p.coautores).map(nombreProp);
+    var h=chips()+'<div class="cs-fh"><div class="cs-tp">SANCI&Oacute;N DEL SENADO &middot; '+esc(String(sec).toUpperCase())+'</div><h3>'+esc(x.expediente)+' &middot; '+esc(titulo)+'</h3>'+
+      '<span class="cs-pill vd">'+esc(String(x.resultado||'Aprobado').charAt(0)+String(x.resultado||'Aprobado').slice(1).toLowerCase())+'</span>'+
+      '<span class="cs-pill az">Sesi&oacute;n del '+esc(fechaSesionDisplay(x.fecha_sesion))+'</span>'+
+      (p&&p.ley_numero?'<span class="cs-pill az">Ley N&ordm; '+esc(p.ley_numero)+'</span>':'')+(x.od_nro?'<span class="cs-pill az">OD N&ordm; '+esc(x.od_nro)+'</span>':'')+'</div>';
+    h+='<div class="cs-fb"><dl class="cs-kv"><dt>Expediente</dt><dd>'+(urlExp?'<a class="cs-tag" href="'+esc(urlExp)+'" target="_blank" rel="noopener">'+esc(x.expediente)+'</a>':'<span class="cs-tag">'+esc(x.expediente)+'</span>')+'</dd>';
+    if(autores.length)h+='<dt>'+(autores.length>1?'Autores':'Autor/a')+'</dt><dd>'+esc(autores.join('; '))+'</dd>';
+    if(co.length)h+='<dt>Coautores</dt><dd>'+esc(co.join('; '))+'</dd>';
+    if(p&&lista(p.bloques).length)h+='<dt>Bloque</dt><dd>'+esc(lista(p.bloques).join(' · '))+'</dd>';
+    if(p&&lista(p.comisiones).length)h+='<dt>Comisiones</dt><dd>'+esc(lista(p.comisiones).join(' · '))+'</dd>';
+    if(p&&p.fecha)h+='<dt>Ingres&oacute;</dt><dd>'+esc(p.fecha)+'</dd>';
+    if(p&&p.fecha_dictamen)h+='<dt>Dictamen</dt><dd>'+esc(p.fecha_dictamen)+'</dd>';
+    if(x.od_nro)h+='<dt>Orden del D&iacute;a</dt><dd>OD N&ordm; '+esc(x.od_nro)+'</dd>';
+    h+='<dt>Sesi&oacute;n</dt><dd>'+esc(fechaSesionDisplay(x.fecha_sesion))+(x.nro_boletin?' &middot; Bolet&iacute;n '+esc(x.nro_boletin):'')+'</dd>';
+    if(p&&p.ley_numero)h+='<dt>Ley</dt><dd>N&ordm; '+esc(p.ley_numero)+(p.fecha_ley?' &middot; '+esc(p.fecha_ley):'')+'</dd>';
+    if(x.observaciones&&x.observaciones!=='-')h+='<dt>Observaciones</dt><dd>'+esc(x.observaciones)+'</dd>';
+    var otras=SA.filter(function(o){return o.expediente===x.expediente&&o.seccion!=='preferencia'&&String(o.fecha_sesion)!==String(x.fecha_sesion);}).sort(function(m,n){return String(n.fecha_sesion).localeCompare(String(m.fecha_sesion));});
+    if(otras.length)h+='<dt>Tambi&eacute;n se trat&oacute;</dt><dd>'+otras.map(function(o){return '<button type="button" class="cs-chip" data-od="'+esc(claveSa(o))+'">'+esc(fechaSesionDisplay(o.fecha_sesion))+(o.od_nro?' (OD '+esc(o.od_nro)+')':'')+'</button>';}).join(' ')+'</dd>';
+    h+='</dl>';
+    var vt='';try{vt=sancVotoResumen(x)}catch(e){}
+    if(vt)h+='<div><div class="cs-h4">C&oacute;mo se vot&oacute;</div>'+vt+'</div>';
+    h+='<div><div class="cs-h4">D&oacute;nde seguirlo</div><div class="cs-btns">'+(urlExp?'<a class="cs-btn" href="'+esc(urlExp)+'" target="_blank" rel="noopener">Ver '+esc(x.expediente)+' en el Senado</a>':'')+
+      '<button type="button" class="cs-btn" data-ir="sanciones">Ver en Sanciones HSN</button>'+(p?'<button type="button" class="cs-btn" data-ir="proyecto">Ver el proyecto</button>':'')+'</div></div></div>'+
+      '<div class="cs-fa"><span>Datos del Sistema Legislativo HSN (se actualizan dos veces por d&iacute;a)</span><span>Verific&aacute; en la fuente oficial</span></div>';
+    return h;
+  }
+
   /* ficha */
   function vacio(){
-    fichaBox.innerHTML='<div class="cs-vacio"><div class="ic">&#10022;</div><h3>La ficha se abre ac&aacute;</h3><p>Cuando una respuesta mencione una Orden del D&iacute;a, vas a ver su ficha con los datos del sistema.</p><div class="cs-ej">'+
-      ['¿Qué ODs hay pendientes?','¿Qué Orden del Día tiene el Súper RIGI?','Contame la OD 530/26'].map(function(t){return '<button type="button" data-q="'+esc(t)+'">'+esc(t)+'</button>';}).join('')+'</div></div>';
+    fichaBox.innerHTML='<div class="cs-vacio"><div class="ic">&#10022;</div><h3>La ficha se abre ac&aacute;</h3><p>Cuando una respuesta mencione una Orden del D&iacute;a o una sanci&oacute;n del Senado, vas a ver su ficha con los datos del sistema.</p><div class="cs-ej">'+
+      ['¿Qué ODs hay pendientes?','¿Qué Orden del Día tiene el Súper RIGI?','Contame la OD 530/26','¿Qué se aprobó en la última sesión?'].map(function(t){return '<button type="button" data-q="'+esc(t)+'">'+esc(t)+'</button>';}).join('')+'</div></div>';
   }
+  function etiqueta(k){return k.indexOf('OD:')===0?'OD '+k.slice(3):(k.indexOf('SA:')===0?k.slice(3).split('@')[0]:k);}
   function chips(){
     if(!vistas.length)return '';
-    return '<div class="cs-lista"><span>Fichas de la conversaci&oacute;n ('+vistas.length+'):</span>'+vistas.map(function(k){return '<button type="button" class="cs-chip'+(actual===k?' on':'')+'" data-od="'+esc(k)+'">OD '+esc(k)+'</button>';}).join('')+'</div>';
+    return '<div class="cs-lista"><span>Fichas de la conversaci&oacute;n ('+vistas.length+'):</span>'+vistas.map(function(k){return '<button type="button" class="cs-chip'+(actual===k?' on':'')+'" data-od="'+esc(k)+'">'+esc(etiqueta(k))+'</button>';}).join('')+'</div>';
   }
   function fichaHtml(a){
     var exps=(a.expedientes||[]);
@@ -75,10 +126,14 @@
     h+='</div></div></div><div class="cs-fa"><span>Datos del Sistema Legislativo HSN (se actualizan dos veces por d&iacute;a)</span><span>Verific&aacute; en la fuente oficial</span></div>';
     return h;
   }
+  function htmlDe(k){
+    if(k.indexOf('OD:')===0){var p=k.slice(3).split('/'),a=buscarOd(p[0],p[1]);return a?fichaHtml(a):'';}
+    var x=sancionDeClave(k);return x?fichaSancion(x):'';
+  }
   function abrir(k){
-    var p=k.split('/'),a=buscarOd(p[0],p[1]);if(!a)return;
+    var h=htmlDe(k);if(!h)return;
     actual=k;if(vistas.indexOf(k)<0)vistas.push(k);
-    fichaBox.innerHTML=fichaHtml(a);fichaBox.scrollTop=0;
+    fichaBox.innerHTML=htmlDe(k);fichaBox.scrollTop=0;
   }
   fichaBox.addEventListener('click',function(e){
     var t=e.target.closest?e.target.closest('button'):null;if(!t)return;
@@ -89,8 +144,11 @@
   /* ir a Ayuda Memoria / Extraordinarias ya filtrado en el asunto de la ficha */
   function disparar(el,tipo){try{el.dispatchEvent(new Event(tipo,{bubbles:true}));}catch(e){}}
   function irA(donde){
-    var a=actual?buscarOd.apply(null,actual.split('/')):null;
-    if(donde==='ayuda'){
+    var a=null;if(actual&&actual.indexOf('OD:')===0){var pp=actual.slice(3).split('/');a=buscarOd(pp[0],pp[1]);}
+    var sx=actual&&actual.indexOf('SA:')===0?sancionDeClave(actual):null;
+    if(donde==='sanciones'&&sx){irASanciones(sx.expediente);}
+    else if(donde==='proyecto'&&sx){irAExpediente(sx.expediente);}
+    else if(donde==='ayuda'){
       switchMain('ayuda');
       if(typeof setAmVista==='function'){try{setAmVista('principal')}catch(e){}}
       ['am-comision-select','am-autor-select','am-bloque-select'].forEach(function(id){var el=document.getElementById(id);if(el&&el.value){el.value='';disparar(el,'change');}});
@@ -119,18 +177,26 @@
     while((m=RE.exec(texto))){var a=buscarOd(m[1],m[2]);if(a){var k=claveOd(a);if(!v[k]){v[k]=1;out.push(k);}}}
     return out;
   }
+  var RE_EXP=/\b(S|PE|CD|OV|OVD|JGM|P)\s?-?\s?(\d{1,5})\s?\/\s?(\d{2,4})\b/gi;
+  function sancionesEn(texto){
+    var out=[],m,v={};RE_EXP.lastIndex=0;
+    while((m=RE_EXP.exec(texto))){
+      var e=m[1].toUpperCase()+'-'+parseInt(m[2],10)+'/'+m[3].slice(-2),x=buscarSancion(e);
+      if(x){var k=claveSa(x);if(!v[k]){v[k]=1;out.push(k);}}
+    }
+    return out;
+  }
   function revisar(nodo){
     if(!nodo||nodo.nodeType!==1||!nodo.classList||!nodo.classList.contains('gem-a')||nodo.classList.contains('gem-wait')||nodo.getAttribute('data-cs'))return;
-    var ods=odsEn(nodo.textContent||'');
+    var txt=nodo.textContent||'';
+    var refs=odsEn(txt).concat(sancionesEn(txt));
     nodo.setAttribute('data-cs','1');
-    if(!ods.length)return;
-    ods.forEach(function(k){if(vistas.indexOf(k)<0)vistas.push(k);});
+    if(!refs.length)return;
     var d=document.createElement('div');d.className='cs-vf';
-    d.innerHTML='<span>Ver ficha:</span>'+ods.slice(0,6).map(function(k){return '<button type="button" class="cs-chip" data-od="'+esc(k)+'">OD '+esc(k)+'</button>';}).join('');
+    d.innerHTML='<span>Ver ficha:</span>'+refs.slice(0,6).map(function(k){return '<button type="button" class="cs-chip" data-od="'+esc(k)+'">'+esc(etiqueta(k))+'</button>';}).join('')+(refs.length>6?'<span>(+'+(refs.length-6)+' m&aacute;s)</span>':'');
     nodo.appendChild(d);
     d.addEventListener('click',function(e){var t=e.target.closest('button');if(t&&t.hasAttribute('data-od'))abrir(t.getAttribute('data-od'));});
-    if(ods.length===1)abrir(ods[0]);
-    else if(actual)fichaBox.innerHTML=fichaHtml(buscarOd.apply(null,actual.split('/'))); /* refresca la lista de chips */
+    if(refs.length===1)abrir(refs[0]);
   }
   var obs=null;
   function vigilar(){
