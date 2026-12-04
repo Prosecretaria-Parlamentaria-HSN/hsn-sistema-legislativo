@@ -84,6 +84,37 @@
       '<div class="cs-fa"><span>Datos del Sistema Legislativo HSN (se actualizan dos veces por d&iacute;a)</span><span>Verific&aacute; en la fuente oficial</span></div>';
     return h;
   }
+  /* proyectos */
+  function prCodigo(p){return p.origen+'-'+p.nro+'/'+String(p.anio).slice(-2);}
+  function prDeClave(k){if(k.indexOf('PR:')!==0)return null;var e=parseExpNumero(k.slice(3));return e?proyectoDeExp(e):null;}
+  function fichaProyecto(p){
+    var cod=prCodigo(p),pills='';
+    var est=[];
+    if(p.sancionado)pills+='<span class="cs-pill vd">Sancionado'+(p.ley_numero?' &middot; Ley N&ordm; '+esc(p.ley_numero):'')+'</span>';
+    if(p.archivado)pills+='<span class="cs-pill">Archivado</span>';
+    if(p.caduca)pills+='<span class="cs-pill rj">Caducado</span>';
+    if(!p.sancionado&&!p.archivado&&!p.caduca)pills+='<span class="cs-pill">'+(p.od?'Con orden del d&iacute;a':'En tr&aacute;mite')+'</span>';
+    pills+='<span class="cs-pill az">'+esc(p.tipo_label||p.tipo||'')+'</span>';
+    var autores=lista(p.autores).map(nombreProp),co=lista(p.coautores).map(nombreProp);
+    var h=chips()+'<div class="cs-fh"><div class="cs-tp">PROYECTO &middot; '+esc(String(p.tipo_label||p.tipo||'').toUpperCase())+'</div><h3>'+esc(cod)+' &middot; '+esc(limpiarDesc(p.extracto)||cod)+'</h3>'+pills+'</div>'+
+      '<div class="cs-fb"><dl class="cs-kv"><dt>Expediente</dt><dd><a class="cs-tag" href="'+esc(p.url||'#')+'" target="_blank" rel="noopener">'+esc(cod)+'</a></dd>';
+    if(autores.length)h+='<dt>'+(autores.length>1?'Autores':'Autor/a')+'</dt><dd>'+esc(autores.join('; '))+'</dd>';
+    if(co.length)h+='<dt>Coautores</dt><dd>'+esc(co.join('; '))+'</dd>';
+    if(lista(p.bloques).length)h+='<dt>Bloque</dt><dd>'+esc(lista(p.bloques).join(' \u00b7 '))+'</dd>';
+    if(lista(p.provincias).length)h+='<dt>Provincia</dt><dd>'+esc(lista(p.provincias).join(' \u00b7 '))+'</dd>';
+    if(lista(p.comisiones).length)h+='<dt>Comisiones</dt><dd>'+esc(lista(p.comisiones).join(' \u00b7 '))+'</dd>';
+    if(p.fecha)h+='<dt>Ingres&oacute;</dt><dd>'+esc(p.fecha)+'</dd>';
+    if(p.fecha_dictamen)h+='<dt>Dictamen</dt><dd>'+esc(p.fecha_dictamen)+'</dd>';
+    if(p.od){var odA=buscarOd(p.od.nro_od,p.od.anio_od);h+='<dt>Orden del D&iacute;a</dt><dd>'+(odA?'<button type="button" class="cs-chip" data-od="'+esc(claveOd(odA))+'">OD '+esc(p.od.nro_od)+'/'+esc(p.od.anio_od)+'</button>':'OD '+esc(p.od.nro_od)+'/'+esc(p.od.anio_od))+'</dd>';}
+    h+='</dl>';
+    var tl=[];try{tl=String(gemLineaTiempoTxt(p)).split('\n').filter(function(l){return l.indexOf('- ')===0;}).map(function(l){return l.slice(2).replace(/\s*\([^)]*\)\.?$/,function(m){return /Ingres/.test(l)?'.':m;});});}catch(e){}
+    tl=tl.map(function(l){return l.replace(/^\(sin fecha exacta\)\s*/,'');}).filter(function(l,i,a){return a.indexOf(l)===i;});
+    if(tl.length)h+='<div><div class="cs-h4">Recorrido</div><ul class="cs-tl">'+tl.map(function(l){return '<li>'+esc(l)+'</li>';}).join('')+'</ul></div>';
+    var sa=buscarSancion(cod);
+    h+='<div><div class="cs-h4">D&oacute;nde seguirlo</div><div class="cs-btns">'+(p.url?'<a class="cs-btn" href="'+esc(p.url)+'" target="_blank" rel="noopener">Ver '+esc(cod)+' en el Senado</a>':'')+'<button type="button" class="cs-btn" data-ir="proyecto">Ver en Proyectos</button>'+(sa?'<button type="button" class="cs-btn" data-ir="sanciones">Ver en Sanciones HSN</button>':'')+'</div></div></div>'+
+      '<div class="cs-fa"><span>Datos del Sistema Legislativo HSN (se actualizan dos veces por d&iacute;a)</span><span>Verific&aacute; en la fuente oficial</span></div>';
+    return h;
+  }
   function nombreProp(n){try{return sancNombre(n)}catch(e){return n}}
   function lista(v){return Array.isArray(v)?v:(v?[v]:[])}
   function fichaSancion(x){
@@ -123,7 +154,7 @@
     fichaBox.innerHTML='<div class="cs-vacio"><div class="ic">&#10022;</div><h3>La ficha se abre ac&aacute;</h3><p>Cuando una respuesta mencione una Orden del D&iacute;a o una sanci&oacute;n del Senado, vas a ver su ficha con los datos del sistema.</p><div class="cs-ej">'+
       ['¿Qué ODs hay pendientes?','¿Qué Orden del Día tiene el Súper RIGI?','Contame la OD 530/26','¿Qué se aprobó en la última sesión?'].map(function(t){return '<button type="button" data-q="'+esc(t)+'">'+esc(t)+'</button>';}).join('')+'</div></div>';
   }
-  function etiqueta(k){return k.indexOf('OD:')===0?'OD '+k.slice(3):(k.indexOf('SA:')===0?k.slice(3).split('@')[0]:(k.indexOf('PL:')===0?k.slice(3):k));}
+  function etiqueta(k){return k.indexOf('OD:')===0?'OD '+k.slice(3):(k.indexOf('SA:')===0?k.slice(3).split('@')[0]:((k.indexOf('PL:')===0||k.indexOf('PR:')===0)?k.slice(3):k));}
   function chips(){
     if(!vistas.length)return '';
     return '<div class="cs-lista"><span>Fichas de la conversaci&oacute;n ('+vistas.length+'):</span>'+vistas.map(function(k){return '<button type="button" class="cs-chip'+(actual===k?' on':'')+'" data-od="'+esc(k)+'">'+esc(etiqueta(k))+'</button>';}).join('')+'</div>';
@@ -156,6 +187,7 @@
   function htmlDe(k){
     if(k.indexOf('OD:')===0){var p=k.slice(3).split('/'),a=buscarOd(p[0],p[1]);return a?fichaHtml(a):'';}
     if(k.indexOf('PL:')===0){var pl=plDeClave(k);return pl?fichaPliego(pl):'';}
+    if(k.indexOf('PR:')===0){var pr=prDeClave(k);return pr?fichaProyecto(pr):'';}
     var x=sancionDeClave(k);return x?fichaSancion(x):'';
   }
   function abrir(k){
@@ -174,11 +206,12 @@
   function irA(donde){
     var a=null;if(actual&&actual.indexOf('OD:')===0){var pp=actual.slice(3).split('/');a=buscarOd(pp[0],pp[1]);}
     var sx=actual&&actual.indexOf('SA:')===0?sancionDeClave(actual):null;
-    if(donde==='sanciones'&&actual&&actual.indexOf('PL:')===0){irASanciones(actual.slice(3));}
+    if(donde==='sanciones'&&actual&&(actual.indexOf('PL:')===0||actual.indexOf('PR:')===0)){irASanciones(actual.slice(3));}
     else if(donde==='sanciones'&&sx){irASanciones(sx.expediente);}
     else if(donde==='pliegos'&&actual&&actual.indexOf('PL:')===0){
       switchMain('pliegos');var pq=document.getElementById('pj-search');if(pq){pq.value=actual.slice(3);disparar(pq,'input');}
     }
+    else if(donde==='proyecto'&&actual&&actual.indexOf('PR:')===0){irAExpediente(actual.slice(3));}
     else if(donde==='proyecto'&&sx){irAExpediente(sx.expediente);}
     else if(donde==='ayuda'){
       switchMain('ayuda');
@@ -223,6 +256,7 @@
       var e=m[1].toUpperCase()+'-'+parseInt(m[2],10)+'/'+m[3].slice(-2),x=buscarSancion(e);
       if(buscarPliego(e)){var kp='PL:'+e;if(!v[kp]){v[kp]=1;out.push(kp);}continue;}
       if(x){var k=claveSa(x);if(!v[k]){v[k]=1;out.push(k);}}
+      else{var ee=parseExpNumero(e),pp=null;try{pp=ee?proyectoDeExp(ee):null}catch(er){}if(pp){var kr='PR:'+e;if(!v[kr]){v[kr]=1;out.push(kr);}}}
     }
     return out;
   }
