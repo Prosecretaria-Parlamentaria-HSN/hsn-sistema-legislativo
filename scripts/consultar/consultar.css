@@ -59,11 +59,11 @@ a.cs-tag:hover{background:#D3E3F6}
 .cs-int i{color:#55657A;font-weight:400}
 
 .cs-print-head{display:none}
+#cs-print-clone{display:none}
 @media print{
-  body.cs-print *{visibility:hidden!important}
-  body.cs-print #cs-ficha,body.cs-print #cs-ficha *{visibility:visible!important}
-  body.cs-print #cs-ficha{position:absolute!important;left:0;top:0;width:100%!important;height:auto!important;overflow:visible!important;border:0!important;box-shadow:none!important}
-  body.cs-print .cs-lista,body.cs-print .cs-acc,body.cs-print .cs-fa .cs-btn{display:none!important}
+  body.cs-print>*:not(#cs-print-clone){display:none!important}
+  body.cs-print{background:#fff!important}
+  body.cs-print #cs-print-clone{display:block!important;position:static!important;width:100%!important;height:auto!important;overflow:visible!important;border:0!important;box-shadow:none!important;background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   body.cs-print .cs-print-head{display:block!important;padding:0 0 10px;margin-bottom:10px;border-bottom:2px solid #0A3F7E;font-size:11px;color:#0A3F7E;line-height:1.5}
   body.cs-print .cs-card,body.cs-print .cs-tl li{break-inside:avoid}
   @page{margin:14mm}

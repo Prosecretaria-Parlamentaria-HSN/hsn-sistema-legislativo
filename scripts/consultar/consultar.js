@@ -316,8 +316,10 @@
     var dets=[].slice.call(fichaBox.querySelectorAll('details'));dets.forEach(function(x){x._abierto=x.open;x.open=true;});
     var tit=document.title,h3=fichaBox.querySelector('.cs-fh h3'),cod=fichaBox.querySelector('.cs-cod');
     document.title='Ficha '+(cod?cod.textContent:(h3?h3.textContent.slice(0,40):''))+' - HSN';
-    document.body.classList.add('cs-print');
-    function fin(){document.body.classList.remove('cs-print');document.title=tit;dets.forEach(function(x){x.open=!!x._abierto;});window.removeEventListener('afterprint',fin);}
+    var clon=document.createElement('div');clon.id='cs-print-clone';clon.className='cs-ficha';clon.innerHTML=fichaBox.innerHTML;
+    [].forEach.call(clon.querySelectorAll('.cs-lista,.cs-acc'),function(x){x.parentNode.removeChild(x);});
+    document.body.appendChild(clon);document.body.classList.add('cs-print');
+    function fin(){document.body.classList.remove('cs-print');if(clon.parentNode)clon.parentNode.removeChild(clon);document.title=tit;dets.forEach(function(x){x.open=!!x._abierto;});window.removeEventListener('afterprint',fin);}
     window.addEventListener('afterprint',fin);
     setTimeout(function(){try{window.print();}catch(e){fin();}},50);
   }
