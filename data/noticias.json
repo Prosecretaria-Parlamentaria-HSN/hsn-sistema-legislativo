@@ -1,5 +1,12 @@
 [
  {
+  "id": 24705,
+  "url": "https://www.senado.gob.ar/prensa/24705/noticias",
+  "fecha": "2026-12-04",
+  "titulo": "LA ORQUESTA DEL CONGRESO PRESENTA LA ÚLTIMA FUNCIÓN DE SU CICLO CORAL",
+  "comisiones": []
+ },
+ {
   "id": 24701,
   "url": "https://www.senado.gob.ar/prensa/24701/noticias",
   "fecha": "2026-12-03",
@@ -631,17 +638,6 @@
   "titulo": "CONTINÚA EL DEBATE POR LA REFORMA DE LA LEY DE SALUD MENTAL",
   "comisiones": [
    "LEGISLACION GENERAL",
-   "SALUD"
-  ]
- },
- {
-  "id": 24503,
-  "url": "https://www.senado.gob.ar/prensa/24503/noticias",
-  "fecha": "2026-10-15",
-  "titulo": "PASÓ A LA FIRMA EL DICTAMEN SOBRE LA ADHESIÓN DE LA ARGENTINA AL TRATADO DE COOPERACIÓN EN MATERIA DE PATENTES",
-  "comisiones": [
-   "INDUSTRIA Y COMERCIO",
-   "RELACIONES EXTERIORES Y CULTO",
    "SALUD"
   ]
  }
