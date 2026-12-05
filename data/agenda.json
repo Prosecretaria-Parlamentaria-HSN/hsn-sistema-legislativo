@@ -11795,6 +11795,176 @@
       "tipo": "senadores",
       "boletin_id": 2600165,
       "boletin_numero": "165/26"
+    },
+    {
+      "seccion": "senadores",
+      "dia": "JUEVES",
+      "fecha": "10/12",
+      "hora": "15:00",
+      "modalidad": "CUARTO INTERMEDIO",
+      "comisiones": [
+        "PRESUPUESTO Y HACIENDA"
+      ],
+      "salon": "AZUL",
+      "salon_completo": "SALÓN AZUL",
+      "temario": [
+        {
+          "numero": "",
+          "extracto": "PROYECTO DE LEY"
+        },
+        {
+          "numero": "CD-23/26",
+          "extracto": "PROYECTO DE LEY EN REVISIÓN DE PRESUPUESTO GENERAL DE LA ADMINISTRACIÓN NACIONAL PARA EL EJERCICIO FISCAL DEL AÑO 2027."
+        }
+      ],
+      "expositores": null,
+      "tipo": "senadores",
+      "boletin_id": 2600167,
+      "boletin_numero": "167/26"
+    },
+    {
+      "seccion": "senadores",
+      "dia": "JUEVES",
+      "fecha": "10/12",
+      "hora": "17:00",
+      "modalidad": "CUARTO INTERMEDIO",
+      "comisiones": [
+        "RELACIONES EXTERIORES Y CULTO"
+      ],
+      "salon": "ILLIA",
+      "salon_completo": "SALÓN ILLIA",
+      "temario": [
+        {
+          "numero": "",
+          "extracto": "PROYECTO DE LEY"
+        },
+        {
+          "numero": "PE-367/26",
+          "extracto": "MENSAJE N° 319/26 Y PROYECTO DE LEY DE FORTALECIMIENTO DE LA ALIANZA ESTRATÉGICA REPÚBLICA ARGENTINA - ESTADOS UNIDOS."
+        }
+      ],
+      "expositores": null,
+      "tipo": "senadores",
+      "boletin_id": 2600167,
+      "boletin_numero": "167/26"
+    },
+    {
+      "seccion": "senadores",
+      "dia": "VIERNES",
+      "fecha": "18/12",
+      "hora": "10:00",
+      "modalidad": "AUDIENCIA PÚBLICA",
+      "comisiones": [
+        "ACUERDOS"
+      ],
+      "salon": "AZUL",
+      "salon_completo": "SALÓN AZUL",
+      "temario": [
+        {
+          "numero": "PE-330/26",
+          "extracto": "MENSAJE N° 287/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA FEDERAL DE APELACIONES DE SAN MARTÍN, PROVINCIA DE BUENOS AIRES, SALA II, AL DR. GERMÁN MANUEL MOLDES."
+        },
+        {
+          "numero": "PE-331/26",
+          "extracto": "MENSAJE N° 288/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA DE CLORINDA, PROVINCIA DE FORMOSA, AL DR. RICARDO FABIÁN ROJAS."
+        },
+        {
+          "numero": "PE-332/26",
+          "extracto": "MENSAJE N° 289/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, VOCALÍA N° 9, AL DR. GABRIEL GONZALO REY."
+        },
+        {
+          "numero": "PE-333/26",
+          "extracto": "MENSAJE N° 290/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPITAL FEDERAL, SALA X, A LA DRA. MARÍA GABRIELA ALCOLUMBRE."
+        },
+        {
+          "numero": "PE-334/26",
+          "extracto": "MENSAJE N° 291/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZ DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO PENAL ECONÓMICO N° 10 DE LA CAPITAL FEDERAL, AL DR. MATÍAS ALEJANDRO LATINO."
+        },
+        {
+          "numero": "PE-335/26",
+          "extracto": "MENSAJE N° 292/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZA DE CÁMARA DEL TRIBUNAL ORAL EN LO PENAL ECONÓMICO N° 1 DE LA CAPITAL FEDERAL, A LA DRA. MARÍA VALERIA ROSITO PERALTA URQUIZA."
+        },
+        {
+          "numero": "PE-336/26",
+          "extracto": "MENSAJE N° 293/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 19 DE LA CAPITAL FEDERAL, AL DR. CARLOS FEDERICO COCIANCICH."
+        },
+        {
+          "numero": "PE-337/26",
+          "extracto": "MENSAJE N° 294/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZ PENAL FEDERAL DEL JUZGADO FEDERAL DE GARANTÍAS CON ASIENTO EN LA CIUDAD DE RECONQUISTA, PROVINCIA DE SANTA FE, AL DR. ARIEL DI GIURA KALTENEGGER."
+        },
+        {
+          "numero": "PE-338/26",
+          "extracto": "MENSAJE N° 295/26 QUE SOLICITA ACUERDO PARA DESIGNAR DEFENSOR PÚBLICO OFICIAL ANTE LA CÁMARA FEDERAL DE CASACIÓN PENAL, DEFENSORÍA N° 4, AL DR. FERNANDO BUJAN."
+        },
+        {
+          "numero": "PE-339/26",
+          "extracto": "MENSAJE N° 296/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZ DE CÁMARA DEL TRIBUNAL ORAL EN LO CRIMINAL FEDERAL N° 4 DE SAN MARTÍN, PROVINCIA DE BUENOS AIRES, AL DR. HERNÁN HUGO RE."
+        },
+        {
+          "numero": "PE-340/26",
+          "extracto": "MENSAJE N° 297/26 QUE SOLICITA ACUERDO PARA DESIGNAR DEFENSOR PÚBLICO OFICIAL FEDERAL CON JURISDICCIÓN EN EL DISTRITO FEDERAL DE ROSARIO, CON ASIENTO EN LA CIUDAD DE SAN LORENZO, PROVINCIA DE SANTA FE, AL DR. BRIAN EZEQUIEL GALLO."
+        },
+        {
+          "numero": "PE-342/26",
+          "extracto": "MENSAJE N° 299/26 QUE SOLICITA ACUERDO PARA DESIGNAR FISCAL DE LA PROCURADURÍA DE INVESTIGACIONES ADMINISTRATIVAS, AL DR. GASTÓN RODRIGO ETCHEBASTER."
+        },
+        {
+          "numero": "PE-343/26",
+          "extracto": "MENSAJE N° 300/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZ DEL TRIBUNAL FEDERAL DE JUICIO DE BAHÍA BLANCA, PROVINCIA DE BUENOS AIRES, AL DR. JUAN PABLO FERNÁNDEZ."
+        },
+        {
+          "numero": "PE-345/26",
+          "extracto": "MENSAJE N° 302/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA III, AL DR. IGNACIO MARTÍN REBAUDI BASAVILBASO."
+        },
+        {
+          "numero": "PE-346/26",
+          "extracto": "MENSAJE N° 303/26 QUE SOLICITA ACUERDO PARA DESIGNAR DEFENSOR PÚBLICO OFICIAL ANTE EL TRIBUNAL ORAL EN LO CRIMINAL FEDERAL DE SANTIAGO DEL ESTERO, PROVINCIA DE SANTIAGO DEL ESTERO, AL DR. MARIANO ROMERO."
+        },
+        {
+          "numero": "PE-347/26",
+          "extracto": "MENSAJE N° 304/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZA DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO COMERCIAL N° 26 DE LA CAPITAL FEDERAL, A LA DRA. VALERIA CRISTINA PEREYRA."
+        },
+        {
+          "numero": "PE-348/26",
+          "extracto": "MENSAJE N° 305/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CIVIL DE LA CAPITAL FEDERAL, SALA M, AL DR. FERNANDO JULIÁN OLTRA SANTA CRUZ."
+        },
+        {
+          "numero": "PE-349/26",
+          "extracto": "MENSAJE N° 306/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZA DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 2 DE LA PLATA, PROVINCIA DE BUENOS AIRES, A LA DRA. MIRTA GRACIELA MARTÍNEZ."
+        },
+        {
+          "numero": "PE-350/26",
+          "extracto": "MENSAJE N° 307/26 QUE SOLICITA ACUERDO PARA DESIGNAR JUEZ DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO CIVIL N° 72 DE LA CAPITAL FEDERAL, AL DR. GERMÁN DIEGO HIRALDE VEGA."
+        },
+        {
+          "numero": "PE-351/26",
+          "extracto": "MENSAJE N° 308/26 QUE SOLICITA ACUERDO PARA DESIGNAR DEFENSOR PÚBLICO OFICIAL ANTE LOS TRIBUNALES ORALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, DEFENSORÍA N° 4, AL DR. JAVIER ANÍBAL IBARRA."
+        },
+        {
+          "numero": "PE-352/26",
+          "extracto": "MENSAJE N° 309/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO COMERCIAL DE LA CAPITAL FEDERAL, SALA E, AL DR. GERARDO DAMIÁN SANTICCHIA."
+        },
+        {
+          "numero": "PE-353/26",
+          "extracto": "MENSAJE N° 310/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA ESPECIALIZADA EN DEFENSA DE LA COMPETENCIA, AL DR. HUMBERTO CARLOS GUARDIA MENDONCA."
+        },
+        {
+          "numero": "PE-354/26",
+          "extracto": "MENSAJE N° 311/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA ESPECIALIZADA EN DEFENSA DE LA COMPETENCIA, AL DR. SANTIAGO ROCA."
+        },
+        {
+          "numero": "PE-355/26",
+          "extracto": "MENSAJE N° 312/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA ESPECIALIZADA EN DEFENSA DE LA COMPETENCIA, A LA DRA. SILVIA BEATRIZ PFARHERR."
+        },
+        {
+          "numero": "PE-356/26",
+          "extracto": "MENSAJE N° 313/26 QUE SOLICITA ACUERDO PARA DESIGNAR VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO PENAL ECONÓMICO, SALA A, AL DR. RAFAEL FRANCISCO CAPUTO."
+        }
+      ],
+      "expositores": null,
+      "tipo": "senadores",
+      "boletin_id": 2600167,
+      "boletin_numero": "167/26"
     }
   ]
 }
