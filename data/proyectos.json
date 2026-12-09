@@ -192178,5 +192178,33 @@
     "caduca": false,
     "fecha_caduca": null,
     "_ultima_revision": "2026-12-02"
+  },
+  {
+    "nro": 26,
+    "anio": 2024,
+    "tipo": "PL",
+    "tipo_label": "Proyecto de Ley",
+    "extracto": "PROYECTO DE LEY EN REVISION DE PREVENCION DE LA LUDOPATIA Y REGULACION DE JUEGOS DE AZAR Y APUESTAS EN LINEA.",
+    "autores": [],
+    "coautores": [],
+    "bloques": [],
+    "provincias": [],
+    "comisiones": [
+      "DE SALUD",
+      "DE LEGISLACIÓN GENERAL",
+      "DE JUSTICIA Y ASUNTOS PENALES"
+    ],
+    "fecha": "29/11/2024",
+    "dae": "114/2024",
+    "origen": "CD",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/26.24/CD/PL",
+    "sancionado": true,
+    "ley_numero": "27834",
+    "fecha_ley": "26/11/2026",
+    "archivado": false,
+    "fecha_archivo": null,
+    "caduca": false,
+    "fecha_caduca": null,
+    "_ultima_revision": "2026-12-09"
   }
 ]
