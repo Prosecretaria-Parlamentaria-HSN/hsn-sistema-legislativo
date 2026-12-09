@@ -1,5 +1,12 @@
 [
  {
+  "id": 24706,
+  "url": "https://www.senado.gob.ar/prensa/24706/noticias",
+  "fecha": "2026-12-08",
+  "titulo": "EL CONGRESO SE ILUMINA POR EL DÍA DE LA INMACULADA CONCEPCIÓN DE MARÍA",
+  "comisiones": []
+ },
+ {
   "id": 24705,
   "url": "https://www.senado.gob.ar/prensa/24705/noticias",
   "fecha": "2026-12-04",
@@ -630,15 +637,5 @@
   "fecha": "2026-10-16",
   "titulo": "HOMENAJE A LOS TRIPULANTES DEL NEPTUNE 2-P-103 A 50 AÑOS DEL ACCIDENTE",
   "comisiones": []
- },
- {
-  "id": 24504,
-  "url": "https://www.senado.gob.ar/prensa/24504/noticias",
-  "fecha": "2026-10-15",
-  "titulo": "CONTINÚA EL DEBATE POR LA REFORMA DE LA LEY DE SALUD MENTAL",
-  "comisiones": [
-   "LEGISLACION GENERAL",
-   "SALUD"
-  ]
  }
 ]
