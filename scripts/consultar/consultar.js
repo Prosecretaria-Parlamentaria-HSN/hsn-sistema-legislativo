@@ -1,11 +1,11 @@
 /* ── Pestaña Consultar (versión de prueba) ─────────────────────────────────
-   Solo se activa con ?consultar=1 en el link. Sin el parámetro no hace nada.
+   Pestaña activa para todos (ya no requiere ?consultar=1).
    - Acopla el chat del asistente en la mitad izquierda.
    - La mitad derecha muestra la FICHA de lo que mencione la respuesta: una Orden del Día pendiente
      (datos de AYUDA_MEMORIA) o una sanción del Senado (datos de SANCIONES_DATA y VOTACIONES_DATA).
    La ficha la arma el código con los datos del sistema; no la genera la IA. */
 (function(){
-  var ON=false;try{ON=/[?&]consultar=1(?:&|$)/.test(location.search)}catch(e){}
+  var ON=true;
   var tab=document.getElementById('main-consultar');
   if(!ON||!tab)return;
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
@@ -419,7 +419,9 @@
     var a=e.target.closest&&e.target.closest('.gem-a a');if(!a||!ON)return;
     var h=a.getAttribute('href')||'';if(h.indexOf('senado.gob.ar')>=0)return;
     var k=sancionesEn(a.textContent)[0]||odsEn(a.textContent)[0];
-    e.preventDefault();if(k)abrir(k);
+    if(!k)return;
+    /* abrir la ficha en la mitad derecha; frenar el onclick del link (que llevaría a la pestaña Proyectos, OD, etc.) */
+    e.preventDefault();e.stopPropagation();abrir(k);
   },true);
   var obs=null;
   function vigilar(){
