@@ -1440,6 +1440,8 @@ function activateMain(id){
   document.querySelectorAll('.mtab-btn').forEach(function(b){b.classList.remove('active')});
   document.querySelectorAll('.mtab-content').forEach(function(c){c.classList.remove('active')});
   document.getElementById('main-'+id).classList.add('active');
+  /* el ícono del asistente flotante solo se ve en Inicio (si el sitio tiene Inicio) */
+  document.body.classList.toggle('fab-oculto',!!document.getElementById('main-inicio')&&id!=='inicio');
   var btnNav=document.querySelector('[data-main="'+id+'"]');
   btnNav.classList.add('active');
   /* con 7 pestañas la barra desborda en el celular: centrar la activa */
@@ -2266,7 +2268,7 @@ function semResumenHtml(G,q){
 /* ===== Asistente conversacional (Gemini) ===== */
 var GEM={base:'https://generativelanguage.googleapis.com/v1beta/',hist:[],ocupado:false,modelos:null};
 var GEM_PROXY='__GEM_PROXY__';
-var GEM_FC=(function(){try{return /[?&](?:fc|consultar)=1(?:&|$)/.test(location.search)}catch(e){return false}})();
+var GEM_FC=true;
 function gemLS(k,v){try{if(v===undefined)return localStorage.getItem(k)||'';if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){return '';}}
 function gemKey(){return GEM_PROXY?'proxy':gemLS('hsn_gem_key');}
 function gemStatsTexto(G){
@@ -2323,12 +2325,12 @@ function gemInitWidget(){
   +'.gem-fase{font-size:12.5px;background:linear-gradient(90deg,#5B6B80 0%,#2A7BD0 50%,#5B6B80 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gemsh 2s linear infinite}@keyframes gemsh{to{background-position:-200% 0}}'
   +'.gem-load{height:3px;border-radius:3px;margin-top:8px;background:linear-gradient(90deg,#0A3F7E,#2A7BD0,#1CC8B4,#2A7BD0,#0A3F7E);background-size:200% 100%;animation:gemsh 1.4s linear infinite}'
   +'.gem-beta{background:#FFF3DC;color:#7a4a00;font-size:11.5px;line-height:1.35;padding:7px 14px;border-bottom:1px solid #F0D9A8}.gem-beta b{font-weight:700}'
-  +'.gem-s{font-size:10.5px;color:#9AA3B0;padding:0 16px 10px;text-align:center}#gem-key{border:1px solid #D6E0EC!important;border-radius:10px;padding:8px 10px!important}@media (max-width:700px){.gem-fab{right:14px;bottom:84px}.gem-panel{right:8px;bottom:146px}}@media print{.gem-fab,.gem-panel{display:none!important}}.gem-head{cursor:move;touch-action:none}.gem-head button{cursor:pointer}.gem-rz{position:absolute;z-index:6;touch-action:none}.gem-rz-l,.gem-rz-r{top:14px;bottom:14px;width:8px;cursor:ew-resize}.gem-rz-l{left:0}.gem-rz-r{right:0}.gem-rz-t,.gem-rz-b{left:14px;right:14px;height:8px;cursor:ns-resize}.gem-rz-t{top:0}.gem-rz-b{bottom:0}.gem-rz-tl,.gem-rz-tr,.gem-rz-bl,.gem-rz-br{width:16px;height:16px}.gem-rz-tl{top:0;left:0;cursor:nwse-resize}.gem-rz-br{bottom:0;right:0;cursor:nwse-resize}.gem-rz-tr{top:0;right:0;cursor:nesw-resize}.gem-rz-bl{bottom:0;left:0;cursor:nesw-resize}@media (max-width:700px){.gem-rz{display:none}.gem-head{cursor:default}}.ficha-ai{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.ficha-ai-b{background:#fff;border:1.5px solid #2A7BD0;color:#0A3F7E;border-radius:999px;padding:7px 14px;font-size:13px;font-family:inherit;cursor:pointer}.ficha-ai-b:hover{background:#EAF3FD}';
+  +'.gem-s{font-size:10.5px;color:#9AA3B0;padding:0 16px 10px;text-align:center}#gem-key{border:1px solid #D6E0EC!important;border-radius:10px;padding:8px 10px!important}@media (max-width:700px){.gem-fab{right:14px;bottom:84px}.gem-panel{right:8px;bottom:146px}}@media print{.gem-fab,.gem-panel{display:none!important}}body.fab-oculto:not(.ficha-activa) #gem-fab,body.fab-oculto:not(.ficha-activa) #gem-panel:not(.gem-dock){display:none!important}.gem-head{cursor:move;touch-action:none}.gem-head button{cursor:pointer}.gem-rz{position:absolute;z-index:6;touch-action:none}.gem-rz-l,.gem-rz-r{top:14px;bottom:14px;width:8px;cursor:ew-resize}.gem-rz-l{left:0}.gem-rz-r{right:0}.gem-rz-t,.gem-rz-b{left:14px;right:14px;height:8px;cursor:ns-resize}.gem-rz-t{top:0}.gem-rz-b{bottom:0}.gem-rz-tl,.gem-rz-tr,.gem-rz-bl,.gem-rz-br{width:16px;height:16px}.gem-rz-tl{top:0;left:0;cursor:nwse-resize}.gem-rz-br{bottom:0;right:0;cursor:nwse-resize}.gem-rz-tr{top:0;right:0;cursor:nesw-resize}.gem-rz-bl{bottom:0;left:0;cursor:nesw-resize}@media (max-width:700px){.gem-rz{display:none}.gem-head{cursor:default}}.ficha-ai{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.ficha-ai-b{background:#fff;border:1.5px solid #2A7BD0;color:#0A3F7E;border-radius:999px;padding:7px 14px;font-size:13px;font-family:inherit;cursor:pointer}.ficha-ai-b:hover{background:#EAF3FD}';
   document.head.appendChild(st);
   var fab=document.createElement('button');fab.id='gem-fab';fab.type='button';fab.className='gem-fab no-print';fab.title='Preguntale al asistente';fab.setAttribute('aria-label','Abrir el asistente');fab.innerHTML='&#10022;';
   var pn=document.createElement('div');pn.id='gem-panel';pn.className='gem-panel no-print';
   pn.innerHTML='<div class="gem-head"><div class="gem-av">&#10022;</div><div class="gem-ht"><b>Asistente HSN</b><span>En l&iacute;nea</span></div><button type="button" id="gem-x" aria-label="Cerrar">&#8964;</button></div><div class="gem-beta" role="note">&#9888;&#65039; <b>Versi&oacute;n de prueba.</b> Verific&aacute; las respuestas con los expedientes y documentos citados antes de usarlas.</div><div id="gem-body"></div>';
-  if(GEM_FC&&GEM_PROXY){var bt=pn.querySelector('.gem-beta');if(bt)bt.innerHTML+=' <b>Modo herramientas (experimental) activado.</b>';}
+  
   document.body.appendChild(fab);document.body.appendChild(pn);
   function abrir(on){pn.classList.toggle('on',on);if(on){var q=document.getElementById('gem-q')||document.getElementById('gem-key');if(q)setTimeout(function(){q.focus()},50);var m=document.getElementById('gem-msgs');if(m)m.scrollTop=m.scrollHeight;}}
   fab.onclick=function(){abrir(!pn.classList.contains('on'))};
@@ -2717,9 +2719,13 @@ function gemLineaTiempoTxt(p){
   var E=[];
   function k(f){var m=String(f||'').split('/');return m.length===3?(+m[2])*10000+(+m[1])*100+(+m[0]):0;}
   if(p.fecha)E.push([k(p.fecha),p.fecha+': Ingresó al Senado ('+expNroOf(p)+').']);
-  if(p.comisiones&&p.comisiones.length)E.push([k(p.fecha)+0.1,'(sin fecha exacta) Giro a comisión: '+p.comisiones.join('; ')+'.']);
+  function cn(c){return String(c||'').replace(/^DE\s+/i,'de ').toLowerCase().replace(/(^|\s)([a-záéíóúüñ])/g,function(m,sp,ch){return sp+ch.toUpperCase()}).replace(/\b(De|Del|La|Las|Los|Y|E)\b/g,function(w){return w.toLowerCase()}).replace(/^de /,'de ');}
+  if(p.giros&&p.giros.length){p.giros.forEach(function(g,i){var nm=cn(g[0]);
+    if(g[1])E.push([k(g[1])+0.1+i/100,g[1]+': Ingresó a la comisión '+nm+'.']);else E.push([k(p.fecha)+0.1+i/100,'(sin fecha exacta) Giro a la comisión '+nm+'.']);
+    if(g[2])E.push([k(g[2])+0.2+i/100,g[2]+': Salió de la comisión '+nm+'.']);});}
+  else if(p.comisiones&&p.comisiones.length)E.push([k(p.fecha)+0.1,'(sin fecha exacta) Giro a comisión: '+p.comisiones.join('; ')+'.']);
   (p.reuniones||[]).forEach(function(r){E.push([k(r.fecha),r.fecha+': Tratado en reunión de la comisión '+r.comision+'.']);});
-  if(p.od){var fd='';(AYUDA_MEMORIA||[]).forEach(function(d){if(String(d.numero)===String(p.od.nro_od)&&String(d.periodo)===String(p.od.anio_od))fd=d.fechaDictamen||fd;});E.push([k(fd)||99999990,(fd||'(s/f)')+': Dictamen de comisión, Orden del Día '+p.od.nro_od+'/'+String(p.od.anio_od).slice(-2)+'.']);}
+  if(p.od){var fd=p.fecha_dictamen||'';(AYUDA_MEMORIA||[]).forEach(function(d){if(String(d.numero)===String(p.od.nro_od)&&String(d.periodo)===String(p.od.anio_od))fd=d.fechaDictamen||fd;});E.push([k(fd)||99999990,(fd||'(s/f)')+': Dictamen de comisión, Orden del Día '+p.od.nro_od+'/'+String(p.od.anio_od).slice(-2)+'.']);}
   if(p.sancionado)E.push([k(p.fecha_ley)||99999995,(p.fecha_ley||'(s/f)')+': Sancionado'+(p.ley_numero?' como Ley '+p.ley_numero:'')+'.']);
   if(p.archivado)E.push([k(p.fecha_archivo)||99999996,(p.fecha_archivo||'(s/f)')+': Archivado.']);
   if(p.caduca)E.push([k(p.fecha_caduca)||99999997,(p.fecha_caduca||'(s/f)')+': Caducado.']);
@@ -10310,7 +10316,7 @@ def main():
     # Campos de trazabilidad que usan sólo las páginas por bloque (repo Prosecretaria-
     # Parlamentaria-HSN): no se embeben acá para no agrandar el HTML principal.
     solo_bloques = {"autores_caratula", "bloques_caratula", "od_trazabilidad",
-                    "fecha_dictamen", "sanciones_trazabilidad", "firmantes_trazabilidad"}
+                    "sanciones_trazabilidad", "firmantes_trazabilidad"}
     proyectos = aplicar_bloque_actual(proyectos)
     datos_js = json.dumps([{k: v for k, v in p.items() if k not in solo_bloques} for p in proyectos],
                           ensure_ascii=False)
