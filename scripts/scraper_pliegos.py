@@ -162,9 +162,9 @@ PROVINCIAS_CANONICAS = {
 CARGO_KEYWORDS_JUDICIALES = ("JUEZ", "JUEZA", "FISCAL", "DEFENSOR", "DEFENSORA", "VOCAL",
                              "CAMARISTA", "CONJUEZ", "CONJUECES", "PROCURADOR", "PROCURADORA")
 DESIGNAR_RE = re.compile(
-    r'DESIGNAR\s+(.+?),?\s+(?:AL|A LA)\s+(?:DR\.|DRA\.|DOCTOR|DOCTORA)\s*([^.\n]+)\.?', re.IGNORECASE)
+    r'DESIGNAR\s+(.+?),?\s+(?:AL|A LA)\s+(?:DRA?\b\.?|DOCTORA?)\s*([^.\n]+)\.?', re.IGNORECASE)
 NOMBRAMIENTO_RE = re.compile(
-    r'NOMBRAMIENTO\s+(?:DEL|DE LA)\s+(.+?),?\s+(?:AL|A LA)\s+(?:DR\.|DRA\.|DOCTOR|DOCTORA)\s*([^.\n]+)\.?', re.IGNORECASE)
+    r'NOMBRAMIENTO\s+(?:DEL|DE LA)\s+(.+?),?\s+(?:AL|A LA)\s+(?:DRA?\b\.?|DOCTORA?)\s*([^.\n]+)\.?', re.IGNORECASE)
 CONJUECES_RE = re.compile(r'DESIGNAR\s+(CONJUECES\s+.+?)\.?\s*$', re.IGNORECASE | re.DOTALL)
 RANGO_RULES = [
     ("Corte Suprema", ["CORTE SUPREMA"]), ("Procurador/a General", ["PROCURADOR"]), ("Conjueces", ["CONJUECES"]),

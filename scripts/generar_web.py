@@ -10173,19 +10173,22 @@ def cargar_pliegos():
 
 
 def _marcar_audiencias(pliegos, agenda):
-    """Completa timeline.audiencia de cada pliego con la fecha de su audiencia pública ya realizada.
+    """Completa, a partir de la agenda de reuniones, dos datos de cada pliego:
+      - timeline.audiencia: fecha de su audiencia pública ya realizada (solo si está vacío).
+      - audiencia_programada: {fecha, hora, salon} de su próxima audiencia pública (la que muestra el badge
+        "Audiencia ..." en la tarjeta y en el detalle).
 
-    La fuente es la agenda de reuniones (la misma que muestra la pestaña Agenda, con las
-    correcciones de agenda_overrides.json): reuniones de la Comisión de Acuerdos con modalidad
-    "AUDIENCIA PÚBLICA", no suspendidas y con fecha/hora ya pasada, cuyo temario cita al pliego
-    (P.E-176/25). Solo completa lo que está vacío: nunca pisa la fecha que ya trae la planilla.
+    La fuente es la agenda (la misma que muestra la pestaña Agenda, con las correcciones de
+    agenda_overrides.json): reuniones de la Comisión de Acuerdos con modalidad "AUDIENCIA PÚBLICA"
+    (o con esa leyenda en el nombre de la comisión), no suspendidas, cuyo temario cita al pliego
+    (P.E-176/25). Nunca pisa la fecha que ya trae la planilla.
     """
     ahora = datetime.now(timezone(timedelta(hours=-3))).replace(tzinfo=None)
     por_exp = {}
     for r in agenda or []:
         if r.get("suspendida"):
             continue
-        if "AUDIENCIA" not in (r.get("modalidad") or "").upper():
+        if "AUDIENCIA" not in ((r.get("modalidad") or "") + " " + " ".join(r.get("comisiones") or [])).upper():
             continue
         if not any("ACUERDOS" in (c or "").upper() for c in (r.get("comisiones") or [])):
             continue
@@ -10193,21 +10196,33 @@ def _marcar_audiencias(pliegos, agenda):
             fecha = datetime.fromisoformat(r.get("fecha_iso") or "")
         except ValueError:
             continue
+        hora = (r.get("hora") or "").strip()
+        m = re.match(r"^(\d{1,2}):(\d{2})", hora)
+        if m:
+            fecha = fecha.replace(hour=int(m.group(1)), minute=int(m.group(2)))
         for t in r.get("temario") or []:
             k = _parse_exp_numero(t.get("numero"))
             if k and k[0] == "PE":
-                por_exp.setdefault("PE-%d/%02d" % (k[1], k[2] % 100), []).append(fecha)
-    marcados = 0
+                por_exp.setdefault("PE-%d/%02d" % (k[1], k[2] % 100), []).append((fecha, hora, r.get("salon") or ""))
+    marcados = programados = 0
+    hoy = ahora.replace(hour=0, minute=0, second=0, microsecond=0)
     for p in (pliegos or {}).get("pliegos", []):
-        pasadas = [f for f in por_exp.get(p.get("expediente"), []) if f <= ahora]
-        if not pasadas:
-            continue
+        items = por_exp.get(p.get("expediente"), [])
+        pasadas = [i for i in items if i[0] <= ahora]
+        futuras = sorted(i for i in items if i[0] > ahora and i[0] >= hoy)
         tl = p.setdefault("timeline", {})
-        if not tl.get("audiencia"):
-            tl["audiencia"] = max(pasadas).strftime("%d/%m/%Y")
+        if pasadas and not tl.get("audiencia"):
+            tl["audiencia"] = max(pasadas)[0].strftime("%d/%m/%Y")
             marcados += 1
+        if futuras and not p.get("audiencia_programada") and p.get("categoria") not in ("sancionado", "rechazado"):
+            f, hora, salon = futuras[0]
+            p["audiencia_programada"] = {"fecha": f.strftime("%d/%m/%Y"), "hora": hora or f.strftime("%H:%M"),
+                                         "salon": (salon or "a confirmar").title()}
+            programados += 1
     if marcados:
         print("  pliegos: %d con audiencia pública realizada según la agenda" % marcados)
+    if programados:
+        print("  pliegos: %d con audiencia pública programada según la agenda" % programados)
     return pliegos
 
 
