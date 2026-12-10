@@ -200,7 +200,7 @@
 
   /* ficha */
   function vacio(){
-    fichaBox.innerHTML='<div class="cs-vacio"><div class="ic">&#10022;</div><h3>La ficha se abre ac&aacute;</h3><p>Cuando una respuesta mencione una Orden del D&iacute;a o una sanci&oacute;n del Senado, vas a ver su ficha con los datos del sistema.</p><div class="cs-ej">'+
+    fichaBox.innerHTML='<div class="cs-vacio"><div class="ic">&#10022;</div><h3>La ficha se abre ac&aacute;</h3><p>Cuando una respuesta mencione un proyecto, una Orden del D&iacute;a, una sanci&oacute;n, una comisi&oacute;n o un pliego, vas a ver su ficha ac&aacute; con los datos del sistema.</p><div class="cs-ej">'+
       ['¿Qué ODs hay pendientes?','¿Qué Orden del Día tiene el Súper RIGI?','Contame la OD 530/26','¿Qué se aprobó en la última sesión?'].map(function(t){return '<button type="button" data-q="'+esc(t)+'">'+esc(t)+'</button>';}).join('')+'</div></div>';
   }
   function etiqueta(k){return k.indexOf('OD:')===0?'OD '+k.slice(3):(k.indexOf('SA:')===0?k.slice(3).split('@')[0]:((k.indexOf('PL:')===0||k.indexOf('PR:')===0)?k.slice(3):(k.indexOf('CO:')===0?nombreComCorto(k.slice(3)):k)));}
