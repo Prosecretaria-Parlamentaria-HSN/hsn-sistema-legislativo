@@ -19,8 +19,9 @@
   if(nav){
     var b=document.createElement('button');b.className='mtab-btn';b.setAttribute('data-main','consultar');b.setAttribute('data-ini','Co');b.title='Consultar';
     b.textContent='Consultar';b.onclick=function(){switchMain('consultar')};
-    var ref=nav.querySelector('[data-main="sesext"]');
-    if(ref&&ref.nextSibling)nav.insertBefore(b,ref.nextSibling);else nav.appendChild(b);
+    /* justo después de Inicio (si no hay Inicio, primero de todos) */
+    var ref=nav.querySelector('[data-main="inicio"]');
+    if(ref)nav.insertBefore(b,ref.nextSibling);else nav.insertBefore(b,nav.firstChild);
   }
 
   /* datos */
