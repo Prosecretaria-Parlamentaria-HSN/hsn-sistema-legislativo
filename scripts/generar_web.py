@@ -10165,6 +10165,10 @@ def _superponer_senado(data):
             print("  pliegos: %s pasa de %s a %s (según el Senado)" % (p.get("expediente"), antes, cat))
     if cambios:
         print("  pliegos: %d actualizados con datos del Senado (%s)" % (cambios, s.get("generado", "")))
+    # El encabezado "datos al ..." muestra la fecha más reciente entre la planilla y la última lectura del Senado
+    g = (s.get("generado") or "")[:10]
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", g) and g > (data.get("generado_al") or ""):
+        data["generado_al"] = g
     return data
 
 
