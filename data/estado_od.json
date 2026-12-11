@@ -2873,5 +2873,35 @@
     "estado": "PENDIENTE",
     "fecha": "26-11-2026",
     "expedientes_probados": 1
+  },
+  "576": {
+    "estado": "PENDIENTE",
+    "fecha": "10-12-2026",
+    "expedientes_probados": 1
+  },
+  "577": {
+    "estado": "PENDIENTE",
+    "fecha": "10-12-2026",
+    "expedientes_probados": 1
+  },
+  "578": {
+    "estado": "PENDIENTE",
+    "fecha": "10-12-2026",
+    "expedientes_probados": 1
+  },
+  "579": {
+    "estado": "PENDIENTE",
+    "fecha": "10-12-2026",
+    "expedientes_probados": 1
+  },
+  "580": {
+    "estado": "PENDIENTE",
+    "fecha": "10-12-2026",
+    "expedientes_probados": 1
+  },
+  "581": {
+    "estado": "PENDIENTE",
+    "fecha": "10-12-2026",
+    "expedientes_probados": 1
   }
 }
