@@ -1,5 +1,32 @@
 [
  {
+  "id": 24713,
+  "url": "https://www.senado.gob.ar/prensa/24713/noticias",
+  "fecha": "2026-12-10",
+  "titulo": "OBTUVO DICTAMEN EL PROYECTO SOBRE EL FORTALECIMIENTO DE LA ALIANZA CON EEUU",
+  "comisiones": [
+   "RELACIONES EXTERIORES Y CULTO"
+  ]
+ },
+ {
+  "id": 24711,
+  "url": "https://www.senado.gob.ar/prensa/24711/noticias",
+  "fecha": "2026-12-10",
+  "titulo": "LA COMISIÓN DE PRESUPUESTO Y HACIENDA FIRMÓ EL DICTAMEN DEL PRESUPUESTO 2027",
+  "comisiones": [
+   "PRESUPUESTO Y HACIENDA"
+  ]
+ },
+ {
+  "id": 24710,
+  "url": "https://www.senado.gob.ar/prensa/24710/noticias",
+  "fecha": "2026-12-10",
+  "titulo": "MUESTRA FOTOGRÁFICA “ENSEÑAR ANTÁRTIDA” EN EL 75.º ANIVERSARIO DEL INSTITUTO ANTÁRTICO ARGENTINO",
+  "comisiones": [
+   "AMBIENTE Y DESARROLLO SUSTENTABLE"
+  ]
+ },
+ {
   "id": 24706,
   "url": "https://www.senado.gob.ar/prensa/24706/noticias",
   "fecha": "2026-12-08",
@@ -611,31 +638,6 @@
   "url": "https://www.senado.gob.ar/prensa/24513/noticias",
   "fecha": "2026-10-19",
   "titulo": "LA ORQUESTA DEL CONGRESO PRESENTA COLORES DE BRASIL EN SU TEMPORADA OFICIAL",
-  "comisiones": []
- },
- {
-  "id": 24512,
-  "url": "https://www.senado.gob.ar/prensa/24512/noticias",
-  "fecha": "2026-10-19",
-  "titulo": "CONVERSATORIO: \"IMPACTO DE LA ERA DIGITAL EN LA SALUD MENTAL\"",
-  "comisiones": [
-   "SALUD"
-  ]
- },
- {
-  "id": 24511,
-  "url": "https://www.senado.gob.ar/prensa/24511/noticias",
-  "fecha": "2026-10-19",
-  "titulo": "TUCUMÁN BRILLA: INDUSTRIA, PRODUCCIÓN, TURISMO Y ARTE EN EL SENADO DE LA NACIÓN",
-  "comisiones": [
-   "TURISMO"
-  ]
- },
- {
-  "id": 24508,
-  "url": "https://www.senado.gob.ar/prensa/24508/noticias",
-  "fecha": "2026-10-16",
-  "titulo": "HOMENAJE A LOS TRIPULANTES DEL NEPTUNE 2-P-103 A 50 AÑOS DEL ACCIDENTE",
   "comisiones": []
  }
 ]

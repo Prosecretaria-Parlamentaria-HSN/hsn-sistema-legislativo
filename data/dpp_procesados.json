@@ -122,5 +122,11 @@
     "fecha": "24-11-2026",
     "tema": "DESIGNANDO REEMPLAZOS EN DIVERSAS COMISIONES UNICAMERALES",
     "status": "manual"
+  },
+  "85/26": {
+    "fecha": "10-12-2026",
+    "tema": "DESIGNANDO REEMPLAZOS EN DIVERSAS COMISIONES UNICAMERALES",
+    "articulos": 2,
+    "designaciones": 2
   }
 }

@@ -64,7 +64,8 @@
     "75/26": "13/10/2026",
     "74/26": "07/10/2026",
     "73/26": "29-09-2026",
-    "84/26": "25-11-2026"
+    "84/26": "25-11-2026",
+    "85/26": "10/12/2026"
   },
   "cambios": [
     {
@@ -4970,6 +4971,20 @@
       "comision": "De Población y Desarrollo Humano",
       "tipo": "replace",
       "senador": "LOSADA, CAROLINA",
+      "reemplaza": "JURI, Mariana"
+    },
+    {
+      "dpp": "85/26",
+      "comision": "De Legislación General",
+      "tipo": "replace",
+      "senador": "CARAMBIA, José María",
+      "reemplaza": "GADANO, Natalia Elena"
+    },
+    {
+      "dpp": "85/26",
+      "comision": "De Presupuesto y Hacienda",
+      "tipo": "replace",
+      "senador": "VISCHI, Eduardo Alejandro",
       "reemplaza": "JURI, Mariana"
     }
   ]

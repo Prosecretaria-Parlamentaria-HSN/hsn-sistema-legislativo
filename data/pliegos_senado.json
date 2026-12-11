@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10 15:59",
+ "generado": "2026-12-11 04:54",
  "pliegos": {
   "PE-103/26": {
    "archivo": "11/09/2026",
@@ -2267,7 +2267,12 @@
    "dado_cuenta": "29/10/2026",
    "dae": "31/26",
    "ingreso": "28/09/2026",
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "10/12/2026",
+    "numero": "578"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2276,7 +2281,12 @@
    "dado_cuenta": "29/10/2026",
    "dae": "31/26",
    "ingreso": "28/09/2026",
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "10/12/2026",
+    "numero": "579"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2299,7 +2309,12 @@
    "dado_cuenta": "29/10/2026",
    "dae": "31/26",
    "ingreso": "28/09/2026",
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "10/12/2026",
+    "numero": "580"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2308,7 +2323,12 @@
    "dado_cuenta": "29/10/2026",
    "dae": "31/26",
    "ingreso": "28/09/2026",
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "10/12/2026",
+    "numero": "581"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
