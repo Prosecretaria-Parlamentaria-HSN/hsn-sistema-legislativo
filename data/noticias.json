@@ -1,5 +1,15 @@
 [
  {
+  "id": 24716,
+  "url": "https://www.senado.gob.ar/prensa/24716/noticias",
+  "fecha": "2026-12-11",
+  "titulo": "EL SENADO ENTREGÓ LOS PREMIOS “DERECHOS HUMANOS 2026”",
+  "comisiones": [
+   "DEPORTE",
+   "SALUD"
+  ]
+ },
+ {
   "id": 24713,
   "url": "https://www.senado.gob.ar/prensa/24713/noticias",
   "fecha": "2026-12-10",
@@ -631,13 +641,6 @@
   "url": "https://www.senado.gob.ar/prensa/24515/noticias",
   "fecha": "2026-10-19",
   "titulo": "EL CONGRESO SE ILUMINÓ EN MEMORIA DE JULIO ARGENTINO ROCA",
-  "comisiones": []
- },
- {
-  "id": 24513,
-  "url": "https://www.senado.gob.ar/prensa/24513/noticias",
-  "fecha": "2026-10-19",
-  "titulo": "LA ORQUESTA DEL CONGRESO PRESENTA COLORES DE BRASIL EN SU TEMPORADA OFICIAL",
   "comisiones": []
  }
 ]
