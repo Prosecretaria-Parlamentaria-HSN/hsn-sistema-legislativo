@@ -1,5 +1,12 @@
 [
  {
+  "id": 24717,
+  "url": "https://www.senado.gob.ar/prensa/24717/noticias",
+  "fecha": "2026-12-13",
+  "titulo": "EL CONGRESO SE ILUMINA DE AZUL EN HOMENAJE A MANUEL DORREGO",
+  "comisiones": []
+ },
+ {
   "id": 24716,
   "url": "https://www.senado.gob.ar/prensa/24716/noticias",
   "fecha": "2026-12-11",
@@ -478,5 +485,162 @@
   "comisiones": [
    "EDUCACION Y CULTURA"
   ]
+ },
+ {
+  "id": 24561,
+  "url": "https://www.senado.gob.ar/prensa/24561/noticias",
+  "fecha": "2026-10-28",
+  "titulo": "LA COMISIÓN DE RELACIONES EXTERIORES ANALIZÓ TRES PROYECTOS DE ACUERDOS INTERNACIONALES",
+  "comisiones": [
+   "ACUERDOS",
+   "RELACIONES EXTERIORES Y CULTO"
+  ]
+ },
+ {
+  "id": 24558,
+  "url": "https://www.senado.gob.ar/prensa/24558/noticias",
+  "fecha": "2026-10-28",
+  "titulo": "SOBERANOS ESTRENA UN NUEVO CAPÍTULO CON LA HISTORIA DE ASTERIO WAGATA",
+  "comisiones": []
+ },
+ {
+  "id": 24557,
+  "url": "https://www.senado.gob.ar/prensa/24557/noticias",
+  "fecha": "2026-10-27",
+  "titulo": "REUNIÓN INFORMATIVA DE LA BANCA DE LA MUJER",
+  "comisiones": []
+ },
+ {
+  "id": 24554,
+  "url": "https://www.senado.gob.ar/prensa/24554/noticias",
+  "fecha": "2026-10-27",
+  "titulo": "SE REALIZÓ UNA AUDIENCIA PÚBLICA PARA EVALUAR LAS CANDIDATURAS AL COMITÉ PARA LA PREVENCIÓN DE LA TORTURA",
+  "comisiones": []
+ },
+ {
+  "id": 24553,
+  "url": "https://www.senado.gob.ar/prensa/24553/noticias",
+  "fecha": "2026-10-27",
+  "titulo": "JUJUY BRILLA EN EL SENADO",
+  "comisiones": []
+ },
+ {
+  "id": 24552,
+  "url": "https://www.senado.gob.ar/prensa/24552/noticias",
+  "fecha": "2026-10-26",
+  "titulo": "PRESENTACIÓN DEL LIBRO “¡SI, JURO!” Y ENTREGA DE MENCIONES DE HONOR GESTA DE MALVINAS",
+  "comisiones": []
+ },
+ {
+  "id": 24551,
+  "url": "https://www.senado.gob.ar/prensa/24551/noticias",
+  "fecha": "2026-10-26",
+  "titulo": "SENADO TV ESTRENÓ UN NUEVO CAPÍTULO DE “TEMPLOS” DEDICADO A LA IGLESIA DE SAN IGNACIO DE LOYOLA",
+  "comisiones": []
+ },
+ {
+  "id": 24550,
+  "url": "https://www.senado.gob.ar/prensa/24550/noticias",
+  "fecha": "2026-10-26",
+  "titulo": "CONVERSATORIO: PERSONAS MAYORES: CUIDADOS DIGNOS, DERECHOS Y AUTONOMÍA",
+  "comisiones": [
+   "SALUD"
+  ]
+ },
+ {
+  "id": 24547,
+  "url": "https://www.senado.gob.ar/prensa/24547/noticias",
+  "fecha": "2026-10-26",
+  "titulo": "“EL SENADO VA A LA ESCUELA” VISITÓ LA PROVINCIA DE SANTA FE",
+  "comisiones": []
+ },
+ {
+  "id": 24544,
+  "url": "https://www.senado.gob.ar/prensa/24544/noticias",
+  "fecha": "2026-10-24",
+  "titulo": "EL CONGRESO SE ILUMINÓ DE ROJO POR EL DÍA MUNDIAL DE LA LUCHA CONTRA LA POLIOMIELITIS",
+  "comisiones": [
+   "SALUD"
+  ]
+ },
+ {
+  "id": 24543,
+  "url": "https://www.senado.gob.ar/prensa/24543/noticias",
+  "fecha": "2026-10-23",
+  "titulo": "TUCUMÁN BRILLÓ EN EL SENADO DE LA NACIÓN",
+  "comisiones": []
+ },
+ {
+  "id": 24540,
+  "url": "https://www.senado.gob.ar/prensa/24540/noticias",
+  "fecha": "2026-10-22",
+  "titulo": "CONVERSATORIO: “IMPACTO DE LA ERA DIGITAL EN LA SALUD MENTAL”",
+  "comisiones": [
+   "SALUD"
+  ]
+ },
+ {
+  "id": 24533,
+  "url": "https://www.senado.gob.ar/prensa/24533/noticias",
+  "fecha": "2026-10-21",
+  "titulo": "PRESENTARON PROYECTOS PARA EL CIERRE DE MINAS",
+  "comisiones": [
+   "AMBIENTE Y DESARROLLO SUSTENTABLE",
+   "MINERIA ENERGIA Y COMBUSTIBLES"
+  ]
+ },
+ {
+  "id": 24532,
+  "url": "https://www.senado.gob.ar/prensa/24532/noticias",
+  "fecha": "2026-10-21",
+  "titulo": "SE TRATARON PROYECTOS SOBRE PROTECCIÓN DE LA NIÑEZ Y CREACIÓN DE UN REGISTRO DE DEUDORES ALIMENTARIOS",
+  "comisiones": [
+   "LEGISLACION GENERAL",
+   "POBLACION Y DESARROLLO HUMANO"
+  ]
+ },
+ {
+  "id": 24529,
+  "url": "https://www.senado.gob.ar/prensa/24529/noticias",
+  "fecha": "2026-10-21",
+  "titulo": "LA COMISIÓN DE RELACIONES EXTERIORES TRATÓ CUATRO ACUERDOS INTERNACIONALES",
+  "comisiones": [
+   "ACUERDOS",
+   "RELACIONES EXTERIORES Y CULTO"
+  ]
+ },
+ {
+  "id": 24522,
+  "url": "https://www.senado.gob.ar/prensa/24522/noticias",
+  "fecha": "2026-10-20",
+  "titulo": "OCTUBRE ROSA: EL PALACIO LEGISLATIVO SE ILUMINÓ PARA CONCIENTIZAR SOBRE EL CÁNCER DE MAMA",
+  "comisiones": [
+   "SALUD"
+  ]
+ },
+ {
+  "id": 24519,
+  "url": "https://www.senado.gob.ar/prensa/24519/noticias",
+  "fecha": "2026-10-20",
+  "titulo": "REUNIÓN INFORMATIVA DE LA COMISIÓN DE COPARTICIPACIÓN FEDERAL DE IMPUESTOS",
+  "comisiones": [
+   "COPARTICIPACION FEDERAL DE IMPUESTOS"
+  ]
+ },
+ {
+  "id": 24517,
+  "url": "https://www.senado.gob.ar/prensa/24517/noticias",
+  "fecha": "2026-10-20",
+  "titulo": "SE REALIZÓ UNA JORNADA DE CONCIENTIZACIÓN SOBRE EL CÁNCER DE MAMA",
+  "comisiones": [
+   "SALUD"
+  ]
+ },
+ {
+  "id": 24516,
+  "url": "https://www.senado.gob.ar/prensa/24516/noticias",
+  "fecha": "2026-10-20",
+  "titulo": "SENADO TV RECORRE TUCUMÁN EN UNA NUEVA EMISIÓN DE “FIESTAS FEDERALES”",
+  "comisiones": []
  }
 ]
