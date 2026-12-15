@@ -1,5 +1,12 @@
 [
  {
+  "id": 24719,
+  "url": "https://www.senado.gob.ar/prensa/24719/noticias",
+  "fecha": "2026-12-14",
+  "titulo": "LA ORQUESTA DEL CONGRESO PRESENTA TIEMPO DE CELEBRAR EN SU TEMPORADA OFICIAL",
+  "comisiones": []
+ },
+ {
   "id": 24717,
   "url": "https://www.senado.gob.ar/prensa/24717/noticias",
   "fecha": "2026-12-13",
@@ -635,12 +642,5 @@
   "comisiones": [
    "SALUD"
   ]
- },
- {
-  "id": 24516,
-  "url": "https://www.senado.gob.ar/prensa/24516/noticias",
-  "fecha": "2026-10-20",
-  "titulo": "SENADO TV RECORRE TUCUMÁN EN UNA NUEVA EMISIÓN DE “FIESTAS FEDERALES”",
-  "comisiones": []
  }
 ]
