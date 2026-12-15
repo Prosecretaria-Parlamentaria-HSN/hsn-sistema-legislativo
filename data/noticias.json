@@ -1,5 +1,12 @@
 [
  {
+  "id": 24722,
+  "url": "https://www.senado.gob.ar/prensa/24722/noticias",
+  "fecha": "2026-12-15",
+  "titulo": "EL SENADO RECONOCIÓ A JÓVENES DEPORTISTAS DE PATINAJE ARTÍSTICO",
+  "comisiones": []
+ },
+ {
   "id": 24721,
   "url": "https://www.senado.gob.ar/prensa/24721/noticias",
   "fecha": "2026-12-15",
@@ -630,15 +637,6 @@
   "titulo": "OCTUBRE ROSA: EL PALACIO LEGISLATIVO SE ILUMINÓ PARA CONCIENTIZAR SOBRE EL CÁNCER DE MAMA",
   "comisiones": [
    "SALUD"
-  ]
- },
- {
-  "id": 24519,
-  "url": "https://www.senado.gob.ar/prensa/24519/noticias",
-  "fecha": "2026-10-20",
-  "titulo": "REUNIÓN INFORMATIVA DE LA COMISIÓN DE COPARTICIPACIÓN FEDERAL DE IMPUESTOS",
-  "comisiones": [
-   "COPARTICIPACION FEDERAL DE IMPUESTOS"
   ]
  }
 ]
