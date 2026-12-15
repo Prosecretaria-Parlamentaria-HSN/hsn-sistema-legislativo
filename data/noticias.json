@@ -1,5 +1,12 @@
 [
  {
+  "id": 24721,
+  "url": "https://www.senado.gob.ar/prensa/24721/noticias",
+  "fecha": "2026-12-15",
+  "titulo": "NAVIDAD PATRIA",
+  "comisiones": []
+ },
+ {
   "id": 24719,
   "url": "https://www.senado.gob.ar/prensa/24719/noticias",
   "fecha": "2026-12-14",
@@ -632,15 +639,6 @@
   "titulo": "REUNIÓN INFORMATIVA DE LA COMISIÓN DE COPARTICIPACIÓN FEDERAL DE IMPUESTOS",
   "comisiones": [
    "COPARTICIPACION FEDERAL DE IMPUESTOS"
-  ]
- },
- {
-  "id": 24517,
-  "url": "https://www.senado.gob.ar/prensa/24517/noticias",
-  "fecha": "2026-10-20",
-  "titulo": "SE REALIZÓ UNA JORNADA DE CONCIENTIZACIÓN SOBRE EL CÁNCER DE MAMA",
-  "comisiones": [
-   "SALUD"
   ]
  }
 ]
