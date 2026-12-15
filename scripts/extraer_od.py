@@ -72,7 +72,9 @@ def leer_od(ruta):
     else:
         out["avisos"].append("no se encontró el número de OD")
 
-    mp = re.search(r"SESIONES\s+ORDINARIAS\s+DE\s+(\d{4})", t, re.I)
+    # «SESIONES ORDINARIAS DE 2026»; desde diciembre puede decir «SESIONES EXTRAORDINARIAS DE 2026»,
+    # «SESIONES DE PRÓRROGA DE 2026», etc.: se acepta cualquier tipo de sesiones.
+    mp = re.search(r"SESIONES\s+(?:[^\W\d_]+\s+){0,3}?DE\s+(20\d\d)", t, re.I)
     if mp:
         out["periodo"] = int(mp.group(1))
 
@@ -81,6 +83,9 @@ def leer_od(ruta):
         f = re.search(RE_FECHA, t[m.end():m.end() + 200], re.I)
         if f:
             out["fecha_od"] = _fecha(f)
+
+    if out["periodo"] is None and out["fecha_od"]:
+        out["periodo"] = int(out["fecha_od"][-4:])   # último recurso: el año de la fecha de la OD
 
     # Sumario: entre «SUMARIO» y «DICTAMEN DE COMISIÓN»
     try:

@@ -264,6 +264,15 @@ def leer_pdfs(rutas, od_idx, proy_idx):
     for ruta in rutas:
         try:
             r = leer_od(ruta)
+            # Si el PDF cambió de formato y no se lee el número o el año, se usa el nombre del archivo
+            # («2026_0576_N.pdf»), que lo arma este mismo script con los datos de data/od.json.
+            mn = re.match(r"(\d{4})_(\d{4})_([NA])\.pdf$", os.path.basename(ruta))
+            if mn:
+                if r["periodo"] is None:
+                    r["periodo"] = int(mn.group(1))
+                if r["numero"] is None:
+                    r["numero"] = int(mn.group(2))
+                    r["tipo"] = "ANEXO" if mn.group(3) == "A" else "NORMAL"
             if r["numero"] is None or r["periodo"] is None:
                 problemas.append((os.path.basename(ruta), "no se pudo leer el número o el año de la OD"))
                 continue
