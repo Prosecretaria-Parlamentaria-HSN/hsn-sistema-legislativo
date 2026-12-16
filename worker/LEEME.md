@@ -10,7 +10,7 @@ Recibe los reportes que los usuarios envían con el botón **"Reportar respuesta
 - La página sabe adónde enviar por `data/asistente_config.json` → `"reportes": "https://hsn-reportes.<cuenta>.workers.dev"`. Si ese dato no está, el botón no aparece.
 
 ## Aviso al celular (opcional)
-Si en Cloudflare existe el secreto `NTFY_TOPIC`, cada reporte nuevo manda un aviso a la app gratuita **ntfy** (ntfy.sh) con el texto "Nuevo reporte #N". El aviso **no incluye** la pregunta, la respuesta ni el comentario. `NTFY_TOPIC` es un nombre inventado, largo y difícil de adivinar (funciona como contraseña del canal); quien quiera recibir los avisos instala la app y se suscribe a ese nombre. Si el secreto no está, no se envía ningún aviso y todo lo demás funciona igual.
+Si en Cloudflare existe el secreto `NTFY_TOPIC`, cada reporte nuevo manda un aviso a la app gratuita **ntfy** (ntfy.sh) con el texto "Nuevo reporte #N". El aviso **no incluye** la pregunta, la respuesta ni el comentario. `NTFY_TOPIC` es un nombre inventado, largo y difícil de adivinar (funciona como contraseña del canal); quien quiera recibir los avisos instala la app y se suscribe a ese nombre. Si el secreto no está, no se envía ningún aviso y todo lo demás funciona igual. Cada reporte anota en la lista si el aviso salió o falló (por ejemplo, `aviso al celular: enviado` o `falló (HTTP 429)`); el aviso se reintenta hasta 3 veces.
 
 ## Cómo leer los reportes
 Abrir en el navegador: `https://hsn-reportes.<cuenta>.workers.dev/?clave=EL_CODIGO`

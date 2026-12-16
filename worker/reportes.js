@@ -56,15 +56,30 @@ function iguales(a, b) {
   return d === 0;
 }
 
-// Aviso al celular (app ntfy). Solo viaja "Nuevo reporte #N": nunca el contenido. Si falla, el reporte igual queda guardado.
-async function avisar(topic, id) {
+// Aviso al celular (app ntfy). Solo viaja "Nuevo reporte #N": nunca el contenido.
+// Reintenta hasta 3 veces y deja anotado en el reporte si el aviso salió o falló (campo "aviso").
+// Si el aviso falla, el reporte igual queda guardado.
+async function avisar(env, id) {
+  let estado = "";
+  for (let i = 0; i < 3; i++) {
+    try {
+      const r = await fetch("https://ntfy.sh/" + encodeURIComponent(env.NTFY_TOPIC), {
+        method: "POST",
+        headers: { "Title": "Asistente HSN", "Tags": "triangular_flag_on_post" },
+        body: "Nuevo reporte #" + id + " del asistente. Abrí tu lista de reportes para verlo.",
+      });
+      if (r.ok) { estado = "enviado"; break; }
+      estado = "falló (HTTP " + r.status + ")";
+    } catch (e) {
+      estado = "falló (" + ((e && e.message) || e) + ")";
+    }
+    if (i < 2) await new Promise((res) => setTimeout(res, 1500));
+  }
   try {
-    await fetch("https://ntfy.sh/" + encodeURIComponent(topic), {
-      method: "POST",
-      headers: { "Title": "Asistente HSN", "Tags": "triangular_flag_on_post" },
-      body: "Nuevo reporte #" + id + " del asistente. Abrí tu lista de reportes para verlo.",
-    });
-  } catch (e) { /* sin aviso, pero el reporte ya se guardó */ }
+    const lista = await leerLista(env);
+    const x = lista.find((r) => r.id === id);
+    if (x) { x.aviso = estado; await env.REPORTES.put("lista", JSON.stringify(lista)); }
+  } catch (e) { /* sin anotar */ }
 }
 
 async function leerLista(env) {
@@ -80,7 +95,7 @@ async function leerLista(env) {
 function paginaHtml(lista) {
   const filas = lista.map((r) => `
     <article>
-      <div class="meta">#${esc(r.id)} · ${esc(r.fecha)} · ${esc(r.pagina)}</div>
+      <div class="meta">#${esc(r.id)} · ${esc(r.fecha)} · ${esc(r.pagina)}${r.aviso ? " · aviso al celular: " + esc(r.aviso) : ""}</div>
       <h3>Pregunta</h3><p>${esc(r.pregunta)}</p>
       <h3>Respuesta del asistente</h3><p class="resp">${esc(r.respuesta)}</p>
       <h3>Comentario de quien reportó</h3><p class="com">${esc(r.comentario) || "<i>(sin comentario)</i>"}</p>
@@ -150,7 +165,7 @@ export default {
     lista.unshift(rep);
     await env.REPORTES.put("lista", JSON.stringify(lista.slice(0, MAX_REPORTES)));
     await env.REPORTES.put(kIp, String(usados + 1), { expirationTtl: 172800 });
-    if (env.NTFY_TOPIC && ctx && ctx.waitUntil) ctx.waitUntil(avisar(env.NTFY_TOPIC, rep.id));
+    if (env.NTFY_TOPIC && ctx && ctx.waitUntil) ctx.waitUntil(avisar(env, rep.id));
     return json({ ok: true, id: rep.id }, 200, h);
   },
 };
