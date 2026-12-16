@@ -2268,6 +2268,7 @@ function semResumenHtml(G,q){
 /* ===== Asistente conversacional (Gemini) ===== */
 var GEM={base:'https://generativelanguage.googleapis.com/v1beta/',hist:[],ocupado:false,modelos:null};
 var GEM_PROXY='__GEM_PROXY__';
+var GEM_REPORTES='__GEM_REPORTES__';
 var GEM_FC=true;
 function gemLS(k,v){try{if(v===undefined)return localStorage.getItem(k)||'';if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){return '';}}
 function gemKey(){return GEM_PROXY?'proxy':gemLS('hsn_gem_key');}
@@ -2318,6 +2319,7 @@ function gemInitWidget(){
   +'.gem-uso{padding:4px 16px 6px;font-size:11px;color:#8A94A3;border-bottom:1px solid #EEF1F5}.gem-uso .bar{height:3px;background:#EEF1F5;border-radius:3px;overflow:hidden;margin-bottom:3px}.gem-uso .bar i{display:block;height:100%;background:#2A7BD0;border-radius:3px;transition:width .4s}.gem-uso.warn .bar i{background:#D98A00}.gem-uso.full .bar i{background:#C0392B}.gem-uso.warn,.gem-uso.full{color:#1B2638}'
   +'#gem-body{flex:1;display:flex;flex-direction:column;min-height:0;padding:0}#gem-body2{padding:0!important}.gem-msgs{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:14px 16px 8px}'
   +'.gem-b{font-size:14px;line-height:1.5;max-width:88%;padding:10px 14px}.gem-u{background:linear-gradient(135deg,#0A3F7E,#2A7BD0);color:#fff;border-radius:18px 18px 4px 18px;align-self:flex-end}.gem-a{background:#EEF2F8;border-radius:18px 18px 18px 4px;align-self:flex-start}.gem-err{background:#FDECEA;color:#B42318;border-radius:14px;align-self:flex-start}.gem-a a{color:#0A3F7E;font-weight:600}.gem-src{margin-top:8px;padding-top:6px;border-top:1px solid #DCE4EF;font-size:11.5px;color:#5B6B80}'
+  +'.gem-rep{margin-top:2px;text-align:right;line-height:1;font-size:17px}.gem-rep a{color:#5B6B80!important;font-weight:400!important;text-decoration:none;opacity:.7;padding:2px 4px;display:inline-block}.gem-rep a:hover{opacity:1;color:#B42318!important}.gem-rep-f{text-align:left;background:#fff;border:1px solid #DCE4EF;border-radius:10px;padding:8px 10px}.gem-rep-t{font-size:11.5px;color:#5B6B80;margin-bottom:6px}.gem-rep-f textarea{width:100%;box-sizing:border-box;border:1px solid #C8D3E2;border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;resize:vertical}.gem-rep-b{display:flex;gap:8px;margin-top:6px}.gem-rep-b button{border:none;border-radius:8px;padding:6px 12px;font-size:12.5px;cursor:pointer;background:#0A3F7E;color:#fff}.gem-rep-b button:disabled{opacity:.6;cursor:default}.gem-rep-b .gem-rep-x{background:#E4EAF3;color:#14233A}.gem-rep-e{font-size:11.5px;color:#B42318;margin-top:4px}.gem-rep-ok{font-size:12px;color:#1B7F4B}'
   +'.gem-sug{display:flex;flex-direction:column;gap:7px;align-self:flex-end;align-items:flex-end}.gem-sug button{background:#fff;border:1.5px solid #2A7BD0;color:#0A3F7E;border-radius:999px;padding:7px 14px;font-size:13px;font-family:inherit;cursor:pointer}.gem-sug button:hover{background:#EAF3FD}'
   +'.gem-row{display:flex;gap:8px;align-items:center;padding:10px 12px;border-top:1px solid #EEF1F5;margin:0}.gem-row input{flex:1;min-width:0;border:none;outline:none;background:none;padding:8px 4px;font-family:inherit;font-size:14px;color:#1B2638}.gem-row button{flex:none;width:40px;height:40px;background:linear-gradient(135deg,#0A3F7E,#2A7BD0);color:#fff;border:none;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}.gem-row button svg{width:18px;height:18px;fill:#fff}.gem-row button:disabled{opacity:.5;cursor:wait}'
   +''
@@ -2932,6 +2934,41 @@ async function gemRunFC(q,wid){
   }
   throw new Error('No pude completar la consulta. Probá reformularla.');
 }
+/* ===== Reportar una respuesta imprecisa (se guarda en un Worker propio, de forma privada) ===== */
+function gemRepHtml(ix){
+  if(!GEM_REPORTES)return '';
+  return '<div class="gem-rep" id="gem-rep-'+ix+'"><a href="#" onclick="return gemRepAbrir('+ix+')" title="Reportar respuesta imprecisa" aria-label="Reportar respuesta imprecisa">&#9873;</a></div>';
+}
+function gemRepAbrir(ix){
+  var box=document.getElementById('gem-rep-'+ix);if(!box)return false;
+  box.innerHTML='<div class="gem-rep-f"><div class="gem-rep-t">Se enviar&aacute;n tu pregunta, la respuesta y tu comentario al equipo. No se guarda ning&uacute;n dato personal.</div>'
+   +'<textarea id="gem-rep-c-'+ix+'" maxlength="1000" rows="3" placeholder="Contanos brevemente qu&eacute; estuvo mal (opcional)"></textarea>'
+   +'<div class="gem-rep-b"><button type="button" onclick="return gemRepEnviar('+ix+')">Enviar reporte</button><button type="button" class="gem-rep-x" onclick="return gemRepCancelar('+ix+')">Cancelar</button></div><div class="gem-rep-e" id="gem-rep-e-'+ix+'"></div></div>';
+  var t=document.getElementById('gem-rep-c-'+ix);if(t)t.focus();
+  return false;
+}
+function gemRepCancelar(ix){
+  var box=document.getElementById('gem-rep-'+ix);if(box)box.outerHTML=gemRepHtml(ix);
+  return false;
+}
+async function gemRepEnviar(ix){
+  var box=document.getElementById('gem-rep-'+ix),h=GEM.hist[ix];if(!box||!h)return false;
+  var c=document.getElementById('gem-rep-c-'+ix),er=document.getElementById('gem-rep-e-'+ix);
+  var btn=box.querySelector('.gem-rep-b button');if(btn)btn.disabled=true;
+  if(er)er.textContent='Enviando…';
+  try{
+    var ac=new AbortController(),tt=setTimeout(function(){ac.abort()},15000);
+    var r;try{r=await fetch(GEM_REPORTES.replace(/[/]+$/,'')+'/reporte',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({pregunta:h.q||'',respuesta:h.a||'',comentario:c?c.value:'',pagina:location.origin+location.pathname}),signal:ac.signal});}
+    finally{clearTimeout(tt);}
+    if(!r.ok){var m='';try{m=(await r.json()).error}catch(e){}throw new Error(m||('Error '+r.status));}
+    box.innerHTML='<div class="gem-rep-ok">&iexcl;Gracias! Tu reporte fue enviado.</div>';
+  }catch(e){
+    if(er)er.textContent='No se pudo enviar: '+((e&&e.name==='AbortError')?'tardó demasiado':(e&&e.message)||e)+'. Probá de nuevo.';
+    if(btn)btn.disabled=false;
+  }
+  return false;
+}
 async function gemEnviar(ev){
   if(ev)ev.preventDefault();
   if(GEM.ocupado)return false;
@@ -2952,7 +2989,7 @@ async function gemEnviar(ev){
   try{
     if(GEM_FC&&GEM_PROXY){
       var tF=await gemRunFC(q,wid);
-      var ahF='<div class="gem-b gem-a">'+gemFormato(tF)+gemFuentesCitadas(tF)+'</div>';
+      var ahF='<div class="gem-b gem-a">'+gemFormato(tF)+gemFuentesCitadas(tF)+gemRepHtml(GEM.hist.length)+'</div>';
       document.getElementById(wid).outerHTML=ahF;
       GEM.hist.push({html:uh+ahF,q:q,a:tF});
       return false;
@@ -3010,7 +3047,7 @@ async function gemEnviar(ev){
     var txt=((d.candidates||[])[0]&&((d.candidates[0].content||{}).parts||[]).map(function(x){return x.text||''}).join(''))||'';
     if(((d.candidates||[])[0]||{}).finishReason==='MAX_TOKENS'){txt=txt.replace(/\n[^\n]*$/,'')+'\n\n(La respuesta se cortó por su extensión. Acotá la consulta, por ejemplo por año o tipo de proyecto, para ver el resto.)';}
     if(!txt)throw new Error('El modelo no devolvió texto'+((d.promptFeedback||{}).blockReason?' ('+d.promptFeedback.blockReason+')':'')+'.');
-    var ah='<div class="gem-b gem-a">'+gemFormato(txt)+gemFuentesCitadas(txt)+'</div>';
+    var ah='<div class="gem-b gem-a">'+gemFormato(txt)+gemFuentesCitadas(txt)+gemRepHtml(GEM.hist.length)+'</div>';
     document.getElementById(wid).outerHTML=ah;
     GEM.hist.push({html:uh+ah,q:q,a:txt});
   }catch(e){
@@ -9629,6 +9666,17 @@ def _proxy_asistente():
     return url if re.fullmatch(r"https://[A-Za-z0-9.\-_/:]+", url) else ""
 
 
+def _reportes_asistente():
+    """URL del Worker que recibe los reportes de respuestas imprecisas del asistente.
+    Se lee de la variable GEM_REPORTES_URL o de data/asistente_config.json {"reportes": "https://..."}.
+    Si no hay ninguna, el botón "Reportar" no aparece."""
+    url = os.environ.get("GEM_REPORTES_URL", "").strip()
+    if not url:
+        cfg = _cargar("asistente_config.json", {})
+        url = str(cfg.get("reportes", "")).strip() if isinstance(cfg, dict) else ""
+    return url if re.fullmatch(r"https://[A-Za-z0-9.\-_/:]+", url) else ""
+
+
 def construir_bloque_totales():
     """Cantidad de senadores vigentes por bloque, según data/senadores.json."""
     senadores = _cargar("senadores.json", {})
@@ -10424,6 +10472,7 @@ def main():
     )
 
     html = html.replace("__GEM_PROXY__", proxy_asistente)
+    html = html.replace("__GEM_REPORTES__", _reportes_asistente())
     if proxy_asistente:
         print(f"  asistente: usando proxy {proxy_asistente}")
 
