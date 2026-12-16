@@ -1,0 +1,20 @@
+# Worker de reportes del asistente
+
+Recibe los reportes que los usuarios envían con el botón **"Reportar respuesta imprecisa"** del asistente y los guarda **de forma privada** en Cloudflare (no en este repo, que es público). Se guardan: la pregunta, la respuesta del asistente, el comentario y la fecha. **No se guarda ningún dato personal** (para limitar abusos solo se usa un código irreconocible por persona y por día, que se borra solo).
+
+## Cómo está armado
+- Código: `worker/reportes.js` (se pega en el editor del Worker de Cloudflare; el Worker **no** se actualiza solo desde GitHub).
+- Cuenta de Cloudflare: la misma del Worker del asistente (`hsn-asistente`).
+- Almacenamiento: un KV llamado `hsn-reportes`, conectado al Worker con el nombre de variable `REPORTES`.
+- Código de lectura: secreto `REPORTES_CLAVE` (se define en Cloudflare; **nunca** va en el repo ni en un chat).
+- La página sabe adónde enviar por `data/asistente_config.json` → `"reportes": "https://hsn-reportes.<cuenta>.workers.dev"`. Si ese dato no está, el botón no aparece.
+
+## Cómo leer los reportes
+Abrir en el navegador: `https://hsn-reportes.<cuenta>.workers.dev/?clave=EL_CODIGO`
+(para bajarlos en JSON, agregar `&formato=json`). Se conservan los últimos 500.
+
+## Límites
+10 reportes por persona por día y 200 por día en total. Solo acepta pedidos desde `https://prosecretaria-parlamentaria-hsn.github.io`.
+
+## Traspaso
+Si cambia quien administra el sistema: dar acceso a la cuenta de Cloudflare (o recrear el Worker y el KV con estos pasos en otra cuenta), cambiar el secreto `REPORTES_CLAVE` y actualizar la URL en `data/asistente_config.json`.
