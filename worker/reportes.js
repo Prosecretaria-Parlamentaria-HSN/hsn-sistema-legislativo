@@ -4,6 +4,8 @@
 // Configuración en Cloudflare (ver worker/LEEME.md):
 //   - Binding KV:   REPORTES        (un namespace de KV)
 //   - Secreto:      REPORTES_CLAVE  (código para leer los reportes; NUNCA va en el repo ni en el chat)
+//   - Secreto (opcional): NTFY_TOPIC  (nombre secreto del canal de ntfy.sh para avisar al celular cuando
+//                         llega un reporte; el aviso NO incluye la pregunta ni la respuesta, solo el número)
 //
 // Rutas:
 //   POST /reporte            guarda un reporte (lo llama el botón "Reportar" de la página)
@@ -54,6 +56,17 @@ function iguales(a, b) {
   return d === 0;
 }
 
+// Aviso al celular (app ntfy). Solo viaja "Nuevo reporte #N": nunca el contenido. Si falla, el reporte igual queda guardado.
+async function avisar(topic, id) {
+  try {
+    await fetch("https://ntfy.sh/" + encodeURIComponent(topic), {
+      method: "POST",
+      headers: { "Title": "Asistente HSN", "Tags": "triangular_flag_on_post" },
+      body: "Nuevo reporte #" + id + " del asistente. Abrí tu lista de reportes para verlo.",
+    });
+  } catch (e) { /* sin aviso, pero el reporte ya se guardó */ }
+}
+
 async function leerLista(env) {
   try {
     const t = await env.REPORTES.get("lista");
@@ -83,7 +96,7 @@ h3{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#5B6B80;ma
 }
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const origen = req.headers.get("Origin") || "";
     const permitido = ORIGENES.includes(origen);
@@ -137,6 +150,7 @@ export default {
     lista.unshift(rep);
     await env.REPORTES.put("lista", JSON.stringify(lista.slice(0, MAX_REPORTES)));
     await env.REPORTES.put(kIp, String(usados + 1), { expirationTtl: 172800 });
+    if (env.NTFY_TOPIC && ctx && ctx.waitUntil) ctx.waitUntil(avisar(env.NTFY_TOPIC, rep.id));
     return json({ ok: true, id: rep.id }, 200, h);
   },
 };
