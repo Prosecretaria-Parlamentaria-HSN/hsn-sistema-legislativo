@@ -17,6 +17,7 @@ const MAX_REPORTES = 500;          // se guardan los últimos 500
 const MAX_POR_IP_DIA = 10;         // límite por persona por día
 const MAX_POR_DIA = 200;           // límite general por día (corta inundaciones)
 const LIM = { pregunta: 1000, respuesta: 8000, comentario: 1500, pagina: 300 };
+const VERSION = "2026-12-16 c (aviso con límite de 5 s)";   // se muestra al pie de la lista
 
 function cors(origen) {
   return {
@@ -62,16 +63,21 @@ function iguales(a, b) {
 async function avisar(env, id) {
   let estado = "";
   for (let i = 0; i < 3; i++) {
+    const ac = new AbortController();
+    const corte = setTimeout(() => ac.abort(), 5000);   // si ntfy no responde en 5 s, se corta ese intento
     try {
       const r = await fetch("https://ntfy.sh/" + encodeURIComponent(env.NTFY_TOPIC), {
         method: "POST",
         headers: { "Title": "Asistente HSN", "Tags": "triangular_flag_on_post" },
         body: "Nuevo reporte #" + id + " del asistente. Abrí tu lista de reportes para verlo.",
+        signal: ac.signal,
       });
       if (r.ok) { estado = "enviado"; break; }
       estado = "falló (HTTP " + r.status + ")";
     } catch (e) {
-      estado = "falló (" + ((e && e.message) || e) + ")";
+      estado = (e && e.name === "AbortError") ? "falló (ntfy no respondió en 5 segundos)" : "falló (" + ((e && e.message) || e) + ")";
+    } finally {
+      clearTimeout(corte);
     }
     if (i < 2) await new Promise((res) => setTimeout(res, 1500));
   }
@@ -107,7 +113,7 @@ function paginaHtml(lista) {
 h1{font-size:22px;color:#0A3F7E}article{background:#fff;border:1px solid #DCE4EF;border-radius:12px;padding:14px 16px;margin:14px 0}
 h3{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#5B6B80;margin:12px 0 2px}p{margin:0;white-space:pre-wrap;line-height:1.5}
 .meta{font-size:12px;color:#5B6B80}.resp{background:#EEF2F8;padding:8px 10px;border-radius:8px}.com{background:#FFF7E0;padding:8px 10px;border-radius:8px}</style></head>
-<body><h1>Reportes del asistente (${lista.length})</h1>${filas || "<p>Todavía no hay reportes.</p>"}</body></html>`;
+<body><h1>Reportes del asistente (${lista.length})</h1>${filas || "<p>Todavía no hay reportes.</p>"}<p class="meta">Versión del Worker: ${esc(VERSION)}</p></body></html>`;
 }
 
 export default {
