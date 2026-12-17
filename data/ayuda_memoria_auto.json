@@ -1,5 +1,40 @@
 [
   {
+    "numero": "582",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal de la Capital Federal, Sala II, doctor Alejandro Jorge Nobili. (PE-300/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-300/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/300.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "16/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51954/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Carlos M. Espínola",
+      "Enzo P. Fullone",
+      "Mariana Juri",
+      "Juan C. Godoy",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Flavia G. Royón"
+    ]
+  },
+  {
     "numero": "581",
     "periodo": 2026,
     "origen": "Poder Ejecutivo",
