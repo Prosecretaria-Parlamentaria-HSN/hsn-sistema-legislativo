@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17 17:27",
+ "generado": "2026-12-18 15:04",
  "pliegos": {
   "PE-103/26": {
    "archivo": "11/09/2026",
@@ -2274,12 +2274,12 @@
    "ingreso": "28/09/2026",
    "od": {
     "anio": "2026",
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10/12/2026",
     "numero": "578"
    },
-   "sancion": "",
-   "sancion_fecha": null
+   "sancion": "aprobada",
+   "sancion_fecha": "17/12/2026"
   },
   "PE-309/26": {
    "archivo": null,
@@ -2288,12 +2288,12 @@
    "ingreso": "28/09/2026",
    "od": {
     "anio": "2026",
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10/12/2026",
     "numero": "579"
    },
-   "sancion": "",
-   "sancion_fecha": null
+   "sancion": "aprobada",
+   "sancion_fecha": "17/12/2026"
   },
   "PE-31/26": {
    "archivo": "16/06/2026",
@@ -2316,12 +2316,12 @@
    "ingreso": "28/09/2026",
    "od": {
     "anio": "2026",
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10/12/2026",
     "numero": "580"
    },
-   "sancion": "",
-   "sancion_fecha": null
+   "sancion": "aprobada",
+   "sancion_fecha": "17/12/2026"
   },
   "PE-311/26": {
    "archivo": null,
@@ -2330,12 +2330,12 @@
    "ingreso": "28/09/2026",
    "od": {
     "anio": "2026",
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10/12/2026",
     "numero": "581"
    },
-   "sancion": "",
-   "sancion_fecha": null
+   "sancion": "aprobada",
+   "sancion_fecha": "17/12/2026"
   },
   "PE-312/26": {
    "archivo": null,
