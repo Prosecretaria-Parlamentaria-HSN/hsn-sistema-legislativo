@@ -670,7 +670,7 @@
     "expedientes_probados": 1
   },
   "135": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "17-06-2026",
     "expedientes_probados": 1
   },
@@ -2645,7 +2645,7 @@
     "expedientes_probados": 1
   },
   "530": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA CON MODIF",
     "fecha": "20-11-2026",
     "expedientes_probados": 1
   },
@@ -2880,33 +2880,168 @@
     "expedientes_probados": 1
   },
   "577": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA CON MODIF",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "578": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "579": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "580": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "581": {
-    "estado": "PENDIENTE",
+    "estado": "APROBADA",
     "fecha": "10-12-2026",
     "expedientes_probados": 1
   },
   "582": {
     "estado": "PENDIENTE",
     "fecha": "16-12-2026",
+    "expedientes_probados": 1
+  },
+  "583": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "584": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "585": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "586": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "587": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "588": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "589": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "590": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "591": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "592": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "593": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "594": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "595": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "596": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "597": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "598": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "599": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "600": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "601": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "602": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "603": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "604": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "605": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "606": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "607": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "608": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
+    "expedientes_probados": 1
+  },
+  "609": {
+    "estado": "PENDIENTE",
+    "fecha": "18-12-2026",
     "expedientes_probados": 1
   }
 }

@@ -1,5 +1,827 @@
 [
   {
+    "numero": "609",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2144/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2144.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51981/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Honorable Senado de la Nación"
+    ]
+  },
+  {
+    "numero": "606",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2141/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2141.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51978/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Honorable Senado de la Nación"
+    ]
+  },
+  {
+    "numero": "605",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2140/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2140.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51977/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Honorable Senado de la Nación"
+    ]
+  },
+  {
+    "numero": "604",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Penal Económico, Sala A, al doctor Rafael Francisco Caputo. (PE-356/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-356/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/356.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51976/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "603",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal de la Capital Federal, Sala Especializada en Defensa de la Competencia, al doctor Santiago Roca. (PE-354/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-354/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/354.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51975/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "602",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Comercial de la Capital Federal, Sala E, al doctor Gerardo Damián Santicchia. (PE-352/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-352/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/352.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51974/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "601",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Defensor Público Oficial ante los Tribunales Orales en lo Criminal y Correccional de la Capital Federal, Defensoría Nº 4, al doctor Javier Aníbal Ibarra. (PE-351/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-351/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/351.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51973/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "600",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez del Juzgado Nacional de Primera Instancia en lo Civil Nº 72 de la Capital Federal al doctor Germán Diego Hiralde Vega. (PE-350/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-350/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/350.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51972/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "599",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Jueza del Juzgado Federal de Primera Instancia Nº 2 de La Plata, provincia de Buenos Aires, a la doctora Mirta Graciela Martínez. (PE-349/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-349/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/349.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51971/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "598",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje remitido por el Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Civil de la Capital Federal, Sala M, al doctor Fernando Julián Oltra Santa Cruz. (PE-348/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-348/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/348.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51970/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "597",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Jueza del Juzgado Nacional de Primera Instancia en lo Comercial Nº 26 de la Capital Federal a la doctora Valeria Cristina Pereyra. (PE-347/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-347/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/347.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51969/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "596",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Defensor Público Oficial ante el Tribunal Oral en lo Criminal Federal de Santiago del Estero, provincia de Santiago del Estero, al doctor Mariano Romero. (PE-346/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-346/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/346.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51968/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "595",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Civil y Comercial Federal de la Capital Federal, Sala III, al doctor Ignacio Martín Rebaudi Basavilbaso. (PE-345/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-345/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/345.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51967/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "594",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez del Tribunal Federal de Juicio de Bahía Blanca, provincia de Buenos Aires, al doctor Juan Pablo Fernández. (PE-343/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-343/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/343.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51966/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "593",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje remitido por el Poder Ejecutivo Nacional, solicitando acuerdo para designar Fiscal de la Procuraduría de Investigaciones Administrativas al doctor Gastón Rodrigo Etchebaster. (PE-342/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-342/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/342.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51965/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "592",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje remitido por el Poder Ejecutivo Nacional, solicitando acuerdo para designar Defensor Público Oficial Federal con jurisdicción en el Distrito Federal de Rosario, con asiento en la ciudad de San Lorenzo, provincia de Santa Fe, al doctor Brian Ezequiel Gallo. (PE-340/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-340/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/340.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51964/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "591",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje remitido por el Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez de Cámara del Tribunal Oral en lo Criminal Federal Nº 4 de San Martín, provincia de Buenos Aires, al doctor Hernán Hugo Re. (PE-339/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-339/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/339.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51963/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "590",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Defensor Público Oficial ante la Cámara Federal de Casación Penal, Defensoría Nº 4, al doctor Fernando Buján. (PE-338/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-338/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/338.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51962/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez"
+    ]
+  },
+  {
+    "numero": "589",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez Penal Federal del Juzgado Federal de Garantías con asiento en la ciudad de Reconquista, provincia de Santa Fe, al doctor Ariel Di Giura Kaltenegger. (PE-337/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-337/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/337.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51961/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "588",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez de Cámara del Tribunal Oral en lo Criminal y Correccional Nº 19 de la Capital Federal, al doctor Carlos Federico Cociancich. (PE-336/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-336/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/336.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51960/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "587",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Jueza de Cámara del Tribunal Oral en lo Penal Económico Nº 1 de la Capital Federal, a la doctora María Valeria Rosito Peralta Urquiza. (PE-335/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-335/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/335.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51959/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "586",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez del Juzgado Nacional de Primera Instancia en lo Penal Económico Nº 10 de la Capital Federal, al doctor Matías Alejandro Latino. (PE-334/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-334/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/334.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51958/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Carlos M. Espínola",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "585",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones del Trabajo de la Capital Federal, Sala X, a la doctora María Gabriela Alcolumbre. (PE-333/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-333/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/333.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51957/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "584",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Nacional de Apelaciones en lo Criminal y Correccional de la Capital Federal, Vocalía Nº 9, al doctor Gabriel Gonzalo Rey. (PE-332/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-332/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/332.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51956/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Carlos M. Espínola",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
+    "numero": "583",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Acuerdo",
+    "autor": null,
+    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Vocal de la Cámara Federal de Apelaciones de San Martín, provincia de Buenos Aires, Sala II, al doctor Germán Manuel Moldes. (PE-330/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-330/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/330.26/PE/AC"
+      }
+    ],
+    "comisionCabecera": "Acuerdos",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51955/downloadOrdenDia",
+    "comisiones": [
+      "Acuerdos",
+      "DE ACUERDOS"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Enzo P. Fullone",
+      "Maximiliano Abad",
+      "Sandra M. Mendoza",
+      "Carlos O. Arce",
+      "Patricia Bullrich",
+      "Agustín P. Coto",
+      "Carlos M. Espínola",
+      "Juan C. Godoy",
+      "Mariana Juri",
+      "Carolina Losada",
+      "Nadia J. Márquez",
+      "Jesús F. Rejal"
+    ]
+  },
+  {
     "numero": "582",
     "periodo": 2026,
     "origen": "Poder Ejecutivo",
@@ -32,198 +854,6 @@
       "Carolina Losada",
       "Nadia J. Márquez",
       "Flavia G. Royón"
-    ]
-  },
-  {
-    "numero": "581",
-    "periodo": 2026,
-    "origen": "Poder Ejecutivo",
-    "categoria": "Acuerdo",
-    "autor": null,
-    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Jueza de Cámara del Tribunal Oral en lo Criminal y Correccional Nº 22 de la Capital Federal a la doctora Laura Belloqui. (PE-311/26)",
-    "expedientes": [
-      {
-        "codigo": "PE-311/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/311.26/PE/AC"
-      }
-    ],
-    "comisionCabecera": "Acuerdos",
-    "fechaDictamen": "10/12/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51952/downloadOrdenDia",
-    "comisiones": [
-      "Acuerdos",
-      "DE ACUERDOS"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Maximiliano Abad",
-      "Sandra M. Mendoza",
-      "Carlos O. Arce",
-      "Patricia Bullrich",
-      "Agustín P. Coto",
-      "Carlos M. Espínola",
-      "Enzo P. Fullone",
-      "Juan C. Godoy",
-      "Enrique M. Goerling Lara",
-      "Mariana Juri",
-      "Nadia J. Márquez",
-      "Flavia G. Royón"
-    ]
-  },
-  {
-    "numero": "580",
-    "periodo": 2026,
-    "origen": "Poder Ejecutivo",
-    "categoria": "Acuerdo",
-    "autor": null,
-    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez del Juzgado Federal de Primera Instancia Nº 1 de Corrientes, provincia de Corrientes, al doctor Juan Carlos Vallejos. (PE-310/26)",
-    "expedientes": [
-      {
-        "codigo": "PE-310/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/310.26/PE/AC"
-      }
-    ],
-    "comisionCabecera": "Acuerdos",
-    "fechaDictamen": "10/12/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51951/downloadOrdenDia",
-    "comisiones": [
-      "Acuerdos",
-      "DE ACUERDOS"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Maximiliano Abad",
-      "Sandra M. Mendoza",
-      "Carlos O. Arce",
-      "Patricia Bullrich",
-      "Agustín P. Coto",
-      "Carlos M. Espínola",
-      "Enzo P. Fullone",
-      "Juan C. Godoy",
-      "Enrique M. Goerling Lara",
-      "Mariana Juri",
-      "Nadia J. Márquez",
-      "Jesús F. Rejal",
-      "Flavia G. Royón"
-    ]
-  },
-  {
-    "numero": "579",
-    "periodo": 2026,
-    "origen": "Poder Ejecutivo",
-    "categoria": "Acuerdo",
-    "autor": null,
-    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Defensora Pública Oficial ante los Juzgados y Cámara Nacional de Apelaciones en lo Civil, Comercial y del Trabajo de la Capital Federal, Defensoría Nº 4, a la doctora Analía Isabel Cascone. (PE-309/26)",
-    "expedientes": [
-      {
-        "codigo": "PE-309/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/309.26/PE/AC"
-      }
-    ],
-    "comisionCabecera": "Acuerdos",
-    "fechaDictamen": "10/12/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51950/downloadOrdenDia",
-    "comisiones": [
-      "Acuerdos",
-      "DE ACUERDOS"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Maximiliano Abad",
-      "Sandra M. Mendoza",
-      "Carlos O. Arce",
-      "Patricia Bullrich",
-      "Agustín P. Coto",
-      "Carlos M. Espínola",
-      "Enzo P. Fullone",
-      "Juan C. Godoy",
-      "Enrique M. Goerling Lara",
-      "Mariana Juri",
-      "Nadia J. Márquez",
-      "Flavia G. Royón"
-    ]
-  },
-  {
-    "numero": "578",
-    "periodo": 2026,
-    "origen": "Poder Ejecutivo",
-    "categoria": "Acuerdo",
-    "autor": null,
-    "descripcion": "Dictamen en el mensaje del Poder Ejecutivo Nacional, solicitando acuerdo para designar Juez del Juzgado Federal de Primera Instancia Nº 1 de San Juan, provincia de San Juan, al doctor Gonzalo Luis Gassull. (PE-308/26)",
-    "expedientes": [
-      {
-        "codigo": "PE-308/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/308.26/PE/AC"
-      }
-    ],
-    "comisionCabecera": "Acuerdos",
-    "fechaDictamen": "10/12/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51949/downloadOrdenDia",
-    "comisiones": [
-      "Acuerdos",
-      "DE ACUERDOS"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Maximiliano Abad",
-      "Sandra M. Mendoza",
-      "Carlos O. Arce",
-      "Patricia Bullrich",
-      "Agustín P. Coto",
-      "Carlos M. Espínola",
-      "Enzo P. Fullone",
-      "Juan C. Godoy",
-      "Enrique M. Goerling Lara",
-      "Mariana Juri",
-      "Nadia J. Márquez",
-      "Flavia G. Royón"
-    ]
-  },
-  {
-    "numero": "577",
-    "periodo": 2026,
-    "origen": "Cámara de Diputados",
-    "categoria": "Proyecto de Ley",
-    "autor": null,
-    "descripcion": "Dictamen en el proyecto de ley venido en revisión sobre Presupuesto General de la Administración Nacional para el Ejercicio Fiscal del año 2027. (CD-23/26)",
-    "expedientes": [
-      {
-        "codigo": "CD-23/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/23.26/CD/PL"
-      }
-    ],
-    "comisionCabecera": "Presupuesto y Hacienda",
-    "fechaDictamen": "10/12/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51948/downloadOrdenDia",
-    "comisiones": [
-      "Presupuesto y Hacienda",
-      "DE PRESUPUESTO Y HACIENDA"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Agustín A. Monteverde",
-      "Silvana L. Schneider",
-      "Ezequiel Atauche",
-      "Bruno A. Olivera Lucero",
-      "Bartolomé E. Abdala",
-      "Patricia Bullrich",
-      "Andrea M. Cristina"
-    ],
-    "disidencias": [
-      {
-        "tipo": "parcial",
-        "firmantes": [
-          "Eduardo A. Vischi"
-        ]
-      },
-      {
-        "tipo": "sin aclarar",
-        "firmantes": [
-          "Flavio S. Fama",
-          "Alejandra M. Vigo",
-          "Guillermo E. Andrada"
-        ]
-      }
     ]
   },
   {
@@ -492,51 +1122,6 @@
       "María C. Giménez Navarro",
       "Cándida C. López",
       "Fernando A. Salino"
-    ]
-  },
-  {
-    "numero": "530",
-    "periodo": 2026,
-    "origen": "Cámara de Diputados",
-    "categoria": "Proyecto de Ley",
-    "autor": null,
-    "descripcion": "Dictamen en el proyecto de ley venido en revisión sobre Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias – Súper RIGI. (CD-6/26)",
-    "expedientes": [
-      {
-        "codigo": "CD-6/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/6.26/CD/PL"
-      }
-    ],
-    "comisionCabecera": "Presupuesto y Hacienda",
-    "fechaDictamen": "20/11/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51877/downloadOrdenDia",
-    "comisiones": [
-      "Presupuesto y Hacienda",
-      "DE PRESUPUESTO Y HACIENDA",
-      "DE ECONOMÍA NACIONAL E INVERSIÓN",
-      "DE LEGISLACIÓN GENERAL"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Agustín A. Monteverde",
-      "Enrique M. Goerling Lara",
-      "Nadia J. Márquez",
-      "Silvana L. Schneider",
-      "Bartolomé E. Abdala",
-      "Gonzalo Guzmán Coraita",
-      "Ezequiel Atauche",
-      "Ivanna M. Arrascaeta",
-      "Patricia Bullrich",
-      "Bruno Olivera Lucero",
-      "Carmen Álvarez Rivero",
-      "María E. Orozco",
-      "Flavio S. Fama",
-      "Guillermo E. Andrada",
-      "Maximiliano Abad",
-      "Rodolfo A. Suárez",
-      "Carlos M. Espínola",
-      "María V. Huala",
-      "Sandra M. Mendoza"
     ]
   },
   {
@@ -1170,82 +1755,6 @@
       "Anabel Fernández Sagasti",
       "María T. M. González",
       "Fernando A. Salino"
-    ]
-  },
-  {
-    "numero": "135",
-    "periodo": 2026,
-    "origen": "Cámara de Diputados",
-    "categoria": "Proyecto de Ley",
-    "autor": null,
-    "descripcion": "Dictamen en el proyecto de ley venido en revisión que deroga la legislación obsoleta - “Ley de Hojarasca”. (CD-1/26)",
-    "expedientes": [
-      {
-        "codigo": "CD-1/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1.26/CD/PL"
-      }
-    ],
-    "comisionCabecera": "Asuntos Constitucionales",
-    "fechaDictamen": "17/06/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51664/downloadOrdenDia",
-    "comisiones": [
-      "Asuntos Constitucionales",
-      "DE ASUNTOS CONSTITUCIONALES",
-      "DE LEGISLACIÓN GENERAL"
-    ],
-    "tipoOD": "ANEXO",
-    "firmantesMayoria": [
-      "María C. Moisés",
-      "Sandra M. Mendoza"
-    ]
-  },
-  {
-    "numero": "135",
-    "periodo": 2026,
-    "origen": "Cámara de Diputados",
-    "categoria": "Proyecto de Ley",
-    "autor": null,
-    "descripcion": "Dictamen en el proyecto de ley venido en revisión que deroga la legislación obsoleta - “Ley de Hojarasca”. (CD-1/26)",
-    "expedientes": [
-      {
-        "codigo": "CD-1/26",
-        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/1.26/CD/PL"
-      }
-    ],
-    "comisionCabecera": "Asuntos Constitucionales",
-    "fechaDictamen": "17/06/2026",
-    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51414/downloadOrdenDia",
-    "comisiones": [
-      "Asuntos Constitucionales",
-      "DE ASUNTOS CONSTITUCIONALES",
-      "DE LEGISLACIÓN GENERAL"
-    ],
-    "tipoOD": "NORMAL",
-    "firmantesMayoria": [
-      "Agustín P. Coto",
-      "Nadia J. Marquéz",
-      "Carmen Álvarez Rivero",
-      "Bartolomé E. Abdala",
-      "Juan C. Pagotto",
-      "Patricia Bullrich",
-      "Mariana Juri",
-      "Eduardo H. Galaretto",
-      "Enrique M. Goerling Lara"
-    ],
-    "disidencias": [
-      {
-        "tipo": "sin aclarar",
-        "firmantes": [
-          "Carlos M. Espínola"
-        ]
-      },
-      {
-        "tipo": "parcial",
-        "firmantes": [
-          "Flavio S. Fama",
-          "Eduardo A. Vischi"
-        ]
-      }
     ]
   },
   {

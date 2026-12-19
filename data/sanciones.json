@@ -9565,5 +9565,68 @@
     "seccion": "decreto_res_com_dec",
     "fecha_sesion": "2026-11-26",
     "nro_boletin": "13/26"
+  },
+  {
+    "expediente": "PE-308/26",
+    "od_nro": 578,
+    "resultado": "APROBADO",
+    "observaciones": "Se comunica al Poder Ejecutivo Nacional.",
+    "seccion": "acuerdo",
+    "fecha_sesion": "2026-12-17",
+    "nro_boletin": "14/26"
+  },
+  {
+    "expediente": "PE-309/26",
+    "od_nro": 579,
+    "resultado": "APROBADO",
+    "observaciones": "Se comunica al Poder Ejecutivo Nacional.",
+    "seccion": "acuerdo",
+    "fecha_sesion": "2026-12-17",
+    "nro_boletin": "14/26"
+  },
+  {
+    "expediente": "PE-310/26",
+    "od_nro": 580,
+    "resultado": "APROBADO",
+    "observaciones": "Se comunica al Poder Ejecutivo Nacional.",
+    "seccion": "acuerdo",
+    "fecha_sesion": "2026-12-17",
+    "nro_boletin": "14/26"
+  },
+  {
+    "expediente": "PE-311/26",
+    "od_nro": 581,
+    "resultado": "APROBADO",
+    "observaciones": "Se comunica al Poder Ejecutivo Nacional.",
+    "seccion": "acuerdo",
+    "fecha_sesion": "2026-12-17",
+    "nro_boletin": "14/26"
+  },
+  {
+    "expediente": "CD-23/26",
+    "od_nro": 577,
+    "resultado": "APROBADO con modificaciones",
+    "observaciones": "Vuelve a la H. Cámara de Diputados.",
+    "seccion": "ley",
+    "fecha_sesion": "2026-12-17",
+    "nro_boletin": "14/26"
+  },
+  {
+    "expediente": "CD-6/26",
+    "od_nro": 530,
+    "resultado": "APROBADO con modificaciones",
+    "observaciones": "Vuelve a la H. Cámara de Diputados.",
+    "seccion": "ley",
+    "fecha_sesion": "2026-12-17",
+    "nro_boletin": "14/26"
+  },
+  {
+    "expediente": "CD-1/26",
+    "od_nro": 135,
+    "resultado": "APROBADO",
+    "observaciones": "Ley.",
+    "seccion": "ley",
+    "fecha_sesion": "2026-12-17",
+    "nro_boletin": "14/26"
   }
 ]
