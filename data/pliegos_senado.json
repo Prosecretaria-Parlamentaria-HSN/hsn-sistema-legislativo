@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 17:02",
+ "generado": "2026-12-19 16:12",
  "pliegos": {
   "PE-103/26": {
    "archivo": "11/09/2026",
@@ -2387,7 +2387,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/330.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "583"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2421,7 +2426,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/332.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "584"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2438,7 +2448,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/333.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "585"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2455,7 +2470,12 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/334.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "586"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2472,7 +2492,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/335.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "587"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2489,7 +2514,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/336.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "588"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2506,7 +2536,12 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/337.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "589"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2523,7 +2558,12 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/338.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "590"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2540,7 +2580,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/339.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "591"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2571,7 +2616,12 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/340.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "592"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2605,7 +2655,12 @@
     "rango": "Fiscal",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/342.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "593"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2622,7 +2677,12 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/343.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "594"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2656,7 +2716,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/345.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "595"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2673,7 +2738,12 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/346.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "596"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2690,7 +2760,12 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/347.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "597"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2707,7 +2782,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/348.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "598"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2724,7 +2804,12 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/349.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "599"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2755,7 +2840,12 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/350.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "600"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2772,7 +2862,12 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/351.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "601"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2789,7 +2884,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/352.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "602"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2823,7 +2923,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/354.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "603"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2857,7 +2962,12 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/356.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "604"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
