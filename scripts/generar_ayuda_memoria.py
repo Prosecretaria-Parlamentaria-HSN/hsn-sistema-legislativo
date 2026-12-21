@@ -96,6 +96,20 @@ def nombre_pdf(od):
     return f"{od['anio_od']}_{od['nro_od']:04d}_{od['tipo_od']}.pdf"
 
 
+def pdf_completo(ruta):
+    """True si el archivo existe y parece un PDF entero (empieza con %PDF y termina con %%EOF).
+    Un PDF cortado o que en realidad era una página de error se vuelve a bajar."""
+    try:
+        with open(ruta, "rb") as f:
+            if f.read(5) != b"%PDF-":
+                return False
+            f.seek(0, os.SEEK_END)
+            f.seek(max(0, f.tell() - 2048))
+            return b"%%EOF" in f.read()
+    except OSError:
+        return False
+
+
 def descargar(numeros, carpeta, anio):
     """Baja a `carpeta` los PDF de las OD pedidas (normal y anexo) que todavía no estén."""
     import requests
@@ -103,15 +117,26 @@ def descargar(numeros, carpeta, anio):
     pedidas = [o for o in cargar("od.json", []) if o["anio_od"] == anio and o["nro_od"] in numeros and o.get("url_pdf")]
     if not pedidas:
         print("AVISO: ninguna de esas OD está en data/od.json con enlace al PDF")
-    nuevas = [od for od in pedidas if not os.path.exists(os.path.join(carpeta, nombre_pdf(od)))]
+    nuevas = [od for od in pedidas if not pdf_completo(os.path.join(carpeta, nombre_pdf(od)))]
     print(f"{len(pedidas)} PDF pedidos, {len(pedidas) - len(nuevas)} ya estaban, se bajan {len(nuevas)}")
     fallidas = []
     for i, od in enumerate(nuevas, 1):
         destino = os.path.join(carpeta, nombre_pdf(od))
-        try:
-            r = requests.get(od["url_pdf"], headers=HEADERS, timeout=60)
-            r.raise_for_status()
-        except Exception as err:  # una que falla no frena a las demás
+        r, err = None, None
+        for intento in range(3):  # hay PDF de más de 15 MB: se da más tiempo y se reintenta
+            try:
+                r = requests.get(od["url_pdf"], headers=HEADERS, timeout=180)
+                r.raise_for_status()
+                esperado = r.headers.get("Content-Length")
+                if esperado and esperado.isdigit() and len(r.content) != int(esperado):
+                    raise ValueError("descarga cortada (%d de %s bytes)" % (len(r.content), esperado))
+                if not (r.content[:5] == b"%PDF-" and b"%%EOF" in r.content[-2048:]):
+                    raise ValueError("lo bajado no es un PDF completo")
+                break
+            except Exception as e:
+                r, err = None, e
+                time.sleep(3)
+        if r is None:  # una que falla no frena a las demás
             fallidas.append((nombre_pdf(od), str(err)[:80]))
             continue
         with open(destino, "wb") as f:
