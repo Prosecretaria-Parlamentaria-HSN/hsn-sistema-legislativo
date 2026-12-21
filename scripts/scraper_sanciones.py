@@ -366,6 +366,9 @@ def parsear_boletin_texto(pdf_bytes, nro_boletin, fecha_sesion):
         elif seccion == "preferencia" and (RE_SOLICITANTE.match(linea) or RE_EXP_INICIO.match(linea)):
             # "Apellido: S-123/26, ..." o, sin apellido, "S-123/26, proyecto de ..."
             entrada = {"od": None, "texto": linea}
+        elif seccion == "ley" and RE_EXP_INICIO.match(linea):
+            # Proyectos tratados sin orden del día (p. ej. tratados sobre tablas): "S-2140/26: Senado de la Nación: proyecto de ley ..."
+            entrada = {"od": None, "texto": linea}
         elif seccion == "decreto_res_com_dec" and not linea.endswith(":"):
             # "Varios señores senadores: Proyecto de resolución que ... (S-1911/26)" + "APROBADO S/T."
             entrada = {"od": None, "texto": linea}
