@@ -108,7 +108,18 @@ def leer_od(ruta):
         out["sumario"] = re.sub(r"\s+", " ", " ".join(bloque[corte:])).strip()
         out["minoria"] = "MINOR" in " ".join(lineas[j:j + 3]).upper()
     except StopIteration:
-        out["avisos"].append("no se encontró el sumario")
+        # OD de la Cámara «constituida en comisión» (sin tabla de sumario): el texto dice
+        # «El Honorable Senado de la Nación constituido en comisión en la Sesión del … ha considerado y
+        # dictaminado el proyecto de ley … (S-2149/26 - Ref: PE-367/26 - OD 576/26).»
+        mc = re.search(r"ha\s+considerado\s+y\s+dictaminado\s+(?:el|la|los|las)?\s*(.+?\([^)]*\d+/\d{2}[^)]*\))",
+                       re.sub(r"\s+", " ", t), re.I | re.S)
+        if mc:
+            cuerpo = re.sub(r"\s+-\s+Ref:.*?\)\s*$", ")", mc.group(1).strip())
+            out["sumario"] = "Dictamen en " + ("el " if not re.match(r"(el|la|los|las)\b", cuerpo, re.I) else "") + cuerpo
+            out["comision"] = "Honorable Senado constituido en comisión"
+            out["comisiones_texto"] = None   # no es una lista «COMISIÓN DE …»: la cabecera alcanza
+        else:
+            out["avisos"].append("no se encontró el sumario")
 
     # Fecha del dictamen y firmantes: «Sala de la comisión, <fecha>.» y las líneas que siguen
     try:
