@@ -1,5 +1,107 @@
 [
   {
+    "numero": "614",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2149/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2149.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51986/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": []
+  },
+  {
+    "numero": "613",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2148/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2148.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51985/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": []
+  },
+  {
+    "numero": "612",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2147/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2147.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51984/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": []
+  },
+  {
+    "numero": "611",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2146/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2146.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51983/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": []
+  },
+  {
+    "numero": "610",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": null,
+    "expedientes": [
+      {
+        "codigo": "S-2145/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2145.26/S/PL"
+      }
+    ],
+    "comisionCabecera": null,
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51982/downloadOrdenDia",
+    "comisiones": [],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Honorable Senado de la Nación"
+    ]
+  },
+  {
     "numero": "609",
     "periodo": 2026,
     "origen": "Senado",
