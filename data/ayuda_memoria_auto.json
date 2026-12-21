@@ -136,6 +136,54 @@
     ]
   },
   {
+    "numero": "608",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en el proyecto de ley del Convenio sobre la Distribución de Señales Portadoras de Programas Transmitidas por Satélite, adoptado en Bruselas, Reino de Bélgica, el 21 de mayo de 1974. (S-2143/26)",
+    "expedientes": [
+      {
+        "codigo": "S-2143/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2143.26/S/PL"
+      }
+    ],
+    "comisionCabecera": "Honorable Senado Constituido en Comisión",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51980/downloadOrdenDia",
+    "comisiones": [
+      "Honorable Senado Constituido en Comisión"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Honorable Senado de la Nación"
+    ]
+  },
+  {
+    "numero": "607",
+    "periodo": 2026,
+    "origen": "Senado",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en el proyecto de ley del Protocolo concerniente al Arreglo de Madrid relativo al Registro Internacional de Marcas, adoptado en Madrid, Reino de España, el 27 de junio de 1989 y modificado el 3 de octubre de 2006 y el 12 de noviembre de 2007. (S-2142/26)",
+    "expedientes": [
+      {
+        "codigo": "S-2142/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/2142.26/S/PL"
+      }
+    ],
+    "comisionCabecera": "Honorable Senado Constituido en Comisión",
+    "fechaDictamen": "18/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/51979/downloadOrdenDia",
+    "comisiones": [
+      "Honorable Senado Constituido en Comisión"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "Honorable Senado de la Nación"
+    ]
+  },
+  {
     "numero": "606",
     "periodo": 2026,
     "origen": "Senado",
