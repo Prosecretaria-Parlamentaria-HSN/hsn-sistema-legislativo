@@ -1,5 +1,302 @@
 [
   {
+    "numero": "639",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 1128/26, que sustituye el artículo 1º del Decreto Nº 49/25 – Vehículos híbridos y eléctricos. (PE-318/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-318/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/318.26/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52010/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "638",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 566/26, que reduce derechos de exportación a diversos productos industriales. (PE-238/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-238/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/238.26/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52009/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "636",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 305/26, que modifica el Anexo V del Decreto Nº 557 del 25 de octubre de 2023 – Productos de Tabaco Calentado. (PE-174/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-174/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/174.26/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52008/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "635",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 59/26, sobre alícuotas del D.E. que grava la exportación de aceites crudos de petróleo provenientes de yacimientos convencionales. (PE-187/25)",
+    "expedientes": [
+      {
+        "codigo": "PE-187/25",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/187.25/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52007/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "634",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 44/26, que sustituye el Anexo I y artículos del Decreto Nº 49/25 – Vehículos Eléctricos. (PE-180/25)",
+    "expedientes": [
+      {
+        "codigo": "PE-180/25",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/180.25/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52006/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "633",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 930/25, que sustituye en el artículo 3º del Decreto 726 del 7 de octubre de 2025, la fecha de vigencia, respecto a alícuota del Derecho de Exportación de Aluminio. (PE-169/25)",
+    "expedientes": [
+      {
+        "codigo": "PE-169/25",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/169.25/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52005/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "632",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 877/25, que fija la alícuota del Derecho de Exportación para las mercaderías comprendidas en las posiciones arancelarias de la N.C.M. (granos). (PE-162/25)",
+    "expedientes": [
+      {
+        "codigo": "PE-162/25",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/162.25/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52004/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "631",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 811/25, que fija la alícuota del D.E. para mercaderías comprendidas en las posiciones arancelarias de la N.C.M. – Aceites y Lubricantes. (PE-155/25)",
+    "expedientes": [
+      {
+        "codigo": "PE-155/25",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/155.25/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52003/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
+    "numero": "630",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 781/25, sobre posiciones arancelarias de la Nomenclatura Común del Mercosur (N.C.M.) – Juguetes. (PE-150/25)",
+    "expedientes": [
+      {
+        "codigo": "PE-150/25",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/150.25/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "22/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52002/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
     "numero": "629",
     "periodo": 2026,
     "origen": "Poder Ejecutivo",
