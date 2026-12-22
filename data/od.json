@@ -23972,5 +23972,245 @@
     ],
     "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51982/downloadOrdenDia",
     "fecha": null
+  },
+  {
+    "nro_od": 629,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 355,
+        "anio": 2026,
+        "tipo": "AC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/355.26/PE/AC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/52001/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 628,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 353,
+        "anio": 2026,
+        "tipo": "AC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/353.26/PE/AC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/52000/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 627,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 104,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/104.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51999/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 626,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 134,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/134.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51998/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 625,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 143,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/143.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51997/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 624,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 37,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/37.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51996/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 623,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 77,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/77.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51995/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 622,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 164,
+        "anio": 2024,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/164.24/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51994/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 621,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 168,
+        "anio": 2024,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/168.24/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51993/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 620,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 75,
+        "anio": 2024,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/75.24/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51992/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 619,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 206,
+        "anio": 2023,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/206.23/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51991/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 618,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 21,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/21.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51990/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 617,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 102,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/102.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51989/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 616,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 30,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/30.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51988/downloadOrdenDia",
+    "fecha": null
+  },
+  {
+    "nro_od": 615,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 133,
+        "anio": 2025,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/133.25/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/51987/downloadOrdenDia",
+    "fecha": null
   }
 ]
