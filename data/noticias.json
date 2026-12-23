@@ -1,5 +1,19 @@
 [
  {
+  "id": 24752,
+  "url": "https://www.senado.gob.ar/prensa/24752/noticias",
+  "fecha": "2026-12-23",
+  "titulo": "LA SAGRADA FAMILIA SE ENCUENTRA EN LAS ESCALINATAS DEL CONGRESO DE LA NACIÓN POR LA NAVIDAD 2026",
+  "comisiones": []
+ },
+ {
+  "id": 24749,
+  "url": "https://www.senado.gob.ar/prensa/24749/noticias",
+  "fecha": "2026-12-23",
+  "titulo": "VISITÁ EL CONGRESO DE LA NACIÓN EN VACACIONES DE VERANO",
+  "comisiones": []
+ },
+ {
   "id": 24734,
   "url": "https://www.senado.gob.ar/prensa/24734/noticias",
   "fecha": "2026-12-18",
@@ -615,24 +629,5 @@
   "fecha": "2026-10-23",
   "titulo": "TUCUMÁN BRILLÓ EN EL SENADO DE LA NACIÓN",
   "comisiones": []
- },
- {
-  "id": 24540,
-  "url": "https://www.senado.gob.ar/prensa/24540/noticias",
-  "fecha": "2026-10-22",
-  "titulo": "CONVERSATORIO: “IMPACTO DE LA ERA DIGITAL EN LA SALUD MENTAL”",
-  "comisiones": [
-   "SALUD"
-  ]
- },
- {
-  "id": 24533,
-  "url": "https://www.senado.gob.ar/prensa/24533/noticias",
-  "fecha": "2026-10-21",
-  "titulo": "PRESENTARON PROYECTOS PARA EL CIERRE DE MINAS",
-  "comisiones": [
-   "AMBIENTE Y DESARROLLO SUSTENTABLE",
-   "MINERIA ENERGIA Y COMBUSTIBLES"
-  ]
  }
 ]
