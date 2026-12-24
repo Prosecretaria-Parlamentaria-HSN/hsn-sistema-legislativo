@@ -1,5 +1,12 @@
 [
  {
+  "id": 24754,
+  "url": "https://www.senado.gob.ar/prensa/24754/noticias",
+  "fecha": "2026-12-23",
+  "titulo": "SENADO TV RECORRIÓ LA FIESTA NACIONAL DEL SOL EN SAN JUAN",
+  "comisiones": []
+ },
+ {
   "id": 24752,
   "url": "https://www.senado.gob.ar/prensa/24752/noticias",
   "fecha": "2026-12-23",
@@ -622,12 +629,5 @@
   "comisiones": [
    "SALUD"
   ]
- },
- {
-  "id": 24543,
-  "url": "https://www.senado.gob.ar/prensa/24543/noticias",
-  "fecha": "2026-10-23",
-  "titulo": "TUCUMÁN BRILLÓ EN EL SENADO DE LA NACIÓN",
-  "comisiones": []
  }
 ]
