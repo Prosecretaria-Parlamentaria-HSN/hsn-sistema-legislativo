@@ -24356,5 +24356,21 @@
     ],
     "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/52002/downloadOrdenDia",
     "fecha": null
+  },
+  {
+    "nro_od": 637,
+    "anio_od": 2026,
+    "tipo_od": "N",
+    "expedientes": [
+      {
+        "nro": 201,
+        "anio": 2026,
+        "tipo": "DC",
+        "origen": "PE",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/201.26/PE/DC"
+      }
+    ],
+    "url_pdf": "https://www.senado.gob.ar/parlamentario/parlamentaria/52011/downloadOrdenDia",
+    "fecha": null
   }
 ]

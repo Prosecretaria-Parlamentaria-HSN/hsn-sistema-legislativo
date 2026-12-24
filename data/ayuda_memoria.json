@@ -66,6 +66,39 @@
     ]
   },
   {
+    "numero": "637",
+    "periodo": 2026,
+    "origen": "Poder Ejecutivo",
+    "categoria": "Proyecto de Ley",
+    "autor": null,
+    "descripcion": "Dictamen en la consideración del Decreto de Facultades Delegadas 423/26, por el cual se fijan las alícuotas del Derecho de Exportación (D.E.), para las mercaderías comprendidas en las posiciones arancelarias de la Nomenclatura Común del Mercosur (N.C.M.). (PE- 201/26)",
+    "expedientes": [
+      {
+        "codigo": "PE-201/26",
+        "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/201.26/PE/DC"
+      }
+    ],
+    "comisionCabecera": "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+    "fechaDictamen": "21/12/2026",
+    "odLink": "https://www.senado.gob.ar/parlamentario/parlamentaria/52011/downloadOrdenDia",
+    "comisiones": [
+      "Comisión Bicameral Permanente de Trámite Legislativo (ley 26.122)",
+      "BICAMERAL PERMANENTE DE TRÁMITE LEGISLATIVO (LEY 26.122)"
+    ],
+    "tipoOD": "NORMAL",
+    "firmantesMayoria": [
+      "María B. Monte de Oca",
+      "Patricia Bullrich",
+      "Flavia G. Royón",
+      "Daniel R. Kroneberger",
+      "Lisandro Almirón",
+      "Marcos Patiño Brizuela",
+      "Juan Pablo Montenegro",
+      "Nicolás Mayoraz",
+      "Luis Petri"
+    ]
+  },
+  {
     "numero": "636",
     "periodo": 2026,
     "origen": "Poder Ejecutivo",
