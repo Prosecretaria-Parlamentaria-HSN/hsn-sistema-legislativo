@@ -1,5 +1,12 @@
 [
  {
+  "id": 24755,
+  "url": "https://www.senado.gob.ar/prensa/24755/noticias",
+  "fecha": "2026-12-24",
+  "titulo": "EL CONGRESO DE LA NACIÓN SE ILUMINA DE AZUL POR LA NAVIDAD",
+  "comisiones": []
+ },
+ {
   "id": 24754,
   "url": "https://www.senado.gob.ar/prensa/24754/noticias",
   "fecha": "2026-12-23",
@@ -620,14 +627,5 @@
   "fecha": "2026-10-26",
   "titulo": "“EL SENADO VA A LA ESCUELA” VISITÓ LA PROVINCIA DE SANTA FE",
   "comisiones": []
- },
- {
-  "id": 24544,
-  "url": "https://www.senado.gob.ar/prensa/24544/noticias",
-  "fecha": "2026-10-24",
-  "titulo": "EL CONGRESO SE ILUMINÓ DE ROJO POR EL DÍA MUNDIAL DE LA LUCHA CONTRA LA POLIOMIELITIS",
-  "comisiones": [
-   "SALUD"
-  ]
  }
 ]
