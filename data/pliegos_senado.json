@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27 17:54",
+ "generado": "2026-12-28 21:49",
  "pliegos": {
   "PE-103/26": {
    "archivo": "11/09/2026",
@@ -2787,6 +2787,28 @@
     "estado": "PENDIENTE",
     "fecha": "18/12/2026",
     "numero": "598"
+   },
+   "sancion": "",
+   "sancion_fecha": null
+  },
+  "PE-349/26": {
+   "archivo": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
+   "nuevo": {
+    "candidato": "MIRTA GRACIELA MARTINEZ",
+    "cargo": "JUEZA DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 2 DE LA PLATA, PROVINCIA DE BUENOS AIRES",
+    "fuero": "Otros",
+    "provincia": "Buenos Aires",
+    "rango": "Juez/a (primera instancia)",
+    "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/349.26/PE/AC"
+   },
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "599"
    },
    "sancion": "",
    "sancion_fecha": null
