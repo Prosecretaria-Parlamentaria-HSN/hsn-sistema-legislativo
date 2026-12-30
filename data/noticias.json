@@ -1,5 +1,12 @@
 [
  {
+  "id": 24761,
+  "url": "https://www.senado.gob.ar/prensa/24761/noticias",
+  "fecha": "2026-12-29",
+  "titulo": "TEMPLOS RECORRE LA CATEDRAL PRIMADA Y LOS ESPACIOS DE ENCUENTRO RELIGIOSO DE SANTIAGO DEL ESTERO",
+  "comisiones": []
+ },
+ {
   "id": 24755,
   "url": "https://www.senado.gob.ar/prensa/24755/noticias",
   "fecha": "2026-12-24",
@@ -620,12 +627,5 @@
   "comisiones": [
    "SALUD"
   ]
- },
- {
-  "id": 24547,
-  "url": "https://www.senado.gob.ar/prensa/24547/noticias",
-  "fecha": "2026-10-26",
-  "titulo": "“EL SENADO VA A LA ESCUELA” VISITÓ LA PROVINCIA DE SANTA FE",
-  "comisiones": []
  }
 ]
