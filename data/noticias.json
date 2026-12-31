@@ -1,5 +1,12 @@
 [
  {
+  "id": 24764,
+  "url": "https://www.senado.gob.ar/prensa/24764/noticias",
+  "fecha": "2026-12-30",
+  "titulo": "CULTURA EN MOVIMIENTO” REPASÓ LA NOCHE DE LOS MUSEOS Y NAVIDAD PATRIA",
+  "comisiones": []
+ },
+ {
   "id": 24761,
   "url": "https://www.senado.gob.ar/prensa/24761/noticias",
   "fecha": "2026-12-29",
@@ -618,14 +625,5 @@
   "fecha": "2026-10-26",
   "titulo": "SENADO TV ESTRENÓ UN NUEVO CAPÍTULO DE “TEMPLOS” DEDICADO A LA IGLESIA DE SAN IGNACIO DE LOYOLA",
   "comisiones": []
- },
- {
-  "id": 24550,
-  "url": "https://www.senado.gob.ar/prensa/24550/noticias",
-  "fecha": "2026-10-26",
-  "titulo": "CONVERSATORIO: PERSONAS MAYORES: CUIDADOS DIGNOS, DERECHOS Y AUTONOMÍA",
-  "comisiones": [
-   "SALUD"
-  ]
  }
 ]
