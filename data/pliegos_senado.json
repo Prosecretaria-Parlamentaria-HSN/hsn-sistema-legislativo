@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 19:11",
+ "generado": "2027-01-02 17:41",
  "pliegos": {
   "PE-103/26": {
    "archivo": "11/09/2026",
@@ -311,9 +311,9 @@
   },
   "PE-124/24": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "20/02/2025",
+   "dae": "16/24",
+   "ingreso": "14/11/2024",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
@@ -390,9 +390,9 @@
   },
   "PE-129/24": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "24/04/2025",
+   "dae": "16/24",
+   "ingreso": "22/11/2024",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
@@ -945,12 +945,17 @@
   },
   "PE-176/25": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
+   "dado_cuenta": "18/03/2026",
+   "dae": "9/25",
+   "ingreso": "04/02/2026",
+   "od": {
+    "anio": "2026",
+    "estado": "APROBADA",
+    "fecha": "16/04/2026",
+    "numero": "17"
+   },
+   "sancion": "aprobada",
+   "sancion_fecha": "14/05/2026"
   },
   "PE-18/26": {
    "archivo": "16/06/2026",
@@ -1080,9 +1085,9 @@
   },
   "PE-192/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "04/06/2026",
+   "dae": "20/26",
+   "ingreso": "27/05/2026",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
@@ -1215,9 +1220,9 @@
   },
   "PE-208/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "16/07/2026",
+   "dae": "23/26",
+   "ingreso": "25/06/2026",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
@@ -1364,9 +1369,9 @@
   },
   "PE-218/23": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "14/03/2024",
+   "dae": "15/23",
+   "ingreso": "31/01/2024",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
@@ -1807,9 +1812,9 @@
   },
   "PE-261/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "27/08/2026",
+   "dae": "26/26",
+   "ingreso": "03/08/2026",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
@@ -2194,10 +2199,15 @@
   },
   "PE-300/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
-   "od": null,
+   "dado_cuenta": "17/09/2026",
+   "dae": "30/26",
+   "ingreso": "11/09/2026",
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "16/12/2026",
+    "numero": "582"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2273,12 +2283,17 @@
   },
   "PE-309/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
+   "dado_cuenta": "29/10/2026",
+   "dae": "31/26",
+   "ingreso": "28/09/2026",
+   "od": {
+    "anio": "2026",
+    "estado": "APROBADA",
+    "fecha": "10/12/2026",
+    "numero": "579"
+   },
+   "sancion": "aprobada",
+   "sancion_fecha": "17/12/2026"
   },
   "PE-31/26": {
    "archivo": "16/06/2026",
@@ -2296,27 +2311,37 @@
   },
   "PE-310/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
+   "dado_cuenta": "29/10/2026",
+   "dae": "31/26",
+   "ingreso": "28/09/2026",
+   "od": {
+    "anio": "2026",
+    "estado": "APROBADA",
+    "fecha": "10/12/2026",
+    "numero": "580"
+   },
+   "sancion": "aprobada",
+   "sancion_fecha": "17/12/2026"
   },
   "PE-311/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
+   "dado_cuenta": "29/10/2026",
+   "dae": "31/26",
+   "ingreso": "28/09/2026",
+   "od": {
+    "anio": "2026",
+    "estado": "APROBADA",
+    "fecha": "10/12/2026",
+    "numero": "581"
+   },
+   "sancion": "aprobada",
+   "sancion_fecha": "17/12/2026"
   },
   "PE-312/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "29/10/2026",
+   "dae": "31/26",
+   "ingreso": "28/09/2026",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
@@ -2351,9 +2376,9 @@
   },
   "PE-330/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "GERMÁN MANUEL MOLDES",
     "cargo": "VOCAL DE LA CÁMARA FEDERAL DE APELACIONES DE SAN MARTÍN, PROVINCIA DE BUENOS AIRES, SALA II",
@@ -2362,15 +2387,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/330.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "583"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-331/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "RICARDO FABIÁN ROJAS",
     "cargo": "JUEZ DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA DE CLORINDA, PROVINCIA DE FORMOSA",
@@ -2385,9 +2415,9 @@
   },
   "PE-332/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "GABRIEL GONZALO REY",
     "cargo": "VOCAL DE LA CÁMARA NACIONAL DE APELACIONES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, VOCALÍA N° 9",
@@ -2396,15 +2426,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/332.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "584"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-333/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "MARIA GABRIELA ALCOLUMBRE",
     "cargo": "VOCAL DE LA CÁMARA NACIONAL DE APELACIONES DEL TRABAJO DE LA CAPITAL FEDERAL, SALA X",
@@ -2413,15 +2448,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/333.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "585"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-334/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "MATIAS ALEJANDRO LATINO",
     "cargo": "JUEZ DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO PENAL ECONOMICO N° 10 DE LA CAPITAL FEDERAL",
@@ -2430,15 +2470,20 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/334.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "586"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-335/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "MARIA VALERIA ROSITO PERALTA URQUIZA",
     "cargo": "JUEZA DE CAMARA DEL TRIBUNAL ORAL EN LO PENAL ECONOMICO N° 1 DE LA CAPITAL FEDERAL",
@@ -2447,15 +2492,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/335.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "587"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-336/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "CARLOS FEDERICO COCIANCICH",
     "cargo": "JUEZ DE CAMARA DEL TRIBUNAL ORAL EN LO CRIMINAL Y CORRECCIONAL N° 19 DE LA CAPITAL FEDERAL",
@@ -2464,15 +2514,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/336.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "588"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-337/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "ARIEL DI GIURA KALTENEGGER",
     "cargo": "JUEZ PENAL FEDERAL DEL JUZGADO FEDERAL DE GARANTIAS CON ASIENTO EN LA CDAD. DE RECONQUISTA, PROV. DE SANTA FE",
@@ -2481,15 +2536,20 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/337.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "589"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-338/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "FERNANDO BUJAN",
     "cargo": "DEFENSOR PUBLICO OFICIAL ANTE LA CAMARA FEDERAL DE CASACION PENAL, DEFENSORIA N° 4",
@@ -2498,15 +2558,20 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/338.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "590"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-339/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "HERNAN HUGO RE",
     "cargo": "JUEZ DE CAMARA DEL TRIBUNAL ORAL EN LO CRIMINAL FEDERAL N° 4 DE SAN MARTIN, PROV. DE BUENOS AIRES",
@@ -2515,24 +2580,34 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/339.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "591"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-34/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
+   "dado_cuenta": "09/04/2026",
+   "dae": "4/26",
+   "ingreso": "30/03/2026",
+   "od": {
+    "anio": "2026",
+    "estado": "APROBADA",
+    "fecha": "15/05/2026",
+    "numero": "88"
+   },
+   "sancion": "aprobada",
+   "sancion_fecha": "04/06/2026"
   },
   "PE-340/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "BRIAN EZEQUIEL GALLO",
     "cargo": "DEFENSOR PUBLICO OFICIAL FEDERAL CON JURISDICCION EN EL DISTRITO FEDERAL DE ROSARIO, CON ASIENTO EN LA CDAD. DE SAN LORENZO, PROV. DE SANTA FE",
@@ -2541,15 +2616,20 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/340.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "592"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-341/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "GABRIEL ADRIAN JAIME",
     "cargo": "DEFENSOR PUBLICO OFICIAL ANTE EL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 2 DE CATAMARCA, PROV. DE CATAMARCA",
@@ -2564,9 +2644,9 @@
   },
   "PE-342/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "GASTON RODRIGO ETCHEBASTER",
     "cargo": "FISCAL DE LA PROCURADURIA DE INVESTIGACIONES ADMINISTRATIVAS",
@@ -2575,15 +2655,20 @@
     "rango": "Fiscal",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/342.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "593"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-343/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "JUAN PABLO FERNANDEZ",
     "cargo": "JUEZ DEL TRIBUNAL FEDERAL DE JUICIO DE BAHIA BLANCA, PROV. DE BUENOS AIRES",
@@ -2592,15 +2677,20 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/343.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "594"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-344/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "ADRIAN ESTEBAN MACERI",
     "cargo": "DEFENSOR PUBLICO OFICIAL FEDERAL DEL INTERIOR DEL PAIS, CON ASIENTO EN LA CDAD. DE GOYA, PROV. DE CORRIENTES",
@@ -2615,9 +2705,9 @@
   },
   "PE-345/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "IGNACIO MARTIN REBAUDI BASAVILBASO",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA III",
@@ -2626,15 +2716,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/345.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "595"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-346/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "29/10/2026",
    "nuevo": {
     "candidato": "MARIANO ROMERO",
     "cargo": "DEFENSOR PUBLICO OFICIAL ANTE EL TRIBUNAL ORAL EN LO CRIMINAL FEDERAL DE SANTIAGO DEL ESTERO, PROV. DE SANTIAGO DEL ESTERO",
@@ -2643,15 +2738,20 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/346.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "596"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-347/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "VALERIA CRISTINA PEREYRA",
     "cargo": "JUEZA DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO COMERCIAL N° 26 DE LA CAPITAL FEDERAL",
@@ -2660,15 +2760,20 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/347.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "597"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-348/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "FERNANDO JULIAN OLTRA SANTA CRUZ",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE APELACIONES EN LO CIVIL DE LA CAPITAL FEDERAL, SALA M",
@@ -2677,15 +2782,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/348.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "598"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-349/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "MIRTA GRACIELA MARTINEZ",
     "cargo": "JUEZA DEL JUZGADO FEDERAL DE PRIMERA INSTANCIA N° 2 DE LA PLATA, PROVINCIA DE BUENOS AIRES",
@@ -2694,7 +2804,12 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/349.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "599"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
@@ -2714,9 +2829,9 @@
   },
   "PE-350/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "GERMAN DIEGO HIRALDE VEGA",
     "cargo": "JUEZ DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO CIVIL N° 72 DE LA CAPITAL FEDERAL",
@@ -2725,15 +2840,20 @@
     "rango": "Juez/a (primera instancia)",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/350.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "600"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-351/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "JAVIER ANIBAL IBARRA",
     "cargo": "DEFENSOR PUBLICO OFICIAL ANTE LOS TRIBUNALES ORALES EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, DEFENSORIA N° 4",
@@ -2742,15 +2862,20 @@
     "rango": "Defensor/a",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/351.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "601"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-352/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "GERARDO DAMIAN SANTICCHIA",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE APELACIONES EN LO COMERCIAL DE LA CAPITAL FEDERAL, SALA E",
@@ -2759,15 +2884,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/352.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "602"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-353/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "HUMBERTO CARLOS GUARDIA MENDONCA",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA ESPECIALIZADA EN DEFENSA DE LA COMPETENCIA",
@@ -2776,15 +2906,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/353.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "21/12/2026",
+    "numero": "628"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-354/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "SANTIAGO ROCA",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA ESPECIALIZADA EN DEFENSA DE LA COMPETENCIA",
@@ -2793,15 +2928,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/354.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "603"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-355/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "SILVIA BEATRIZ PFARHERR",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE APELACIONES EN LO CIVIL Y COMERCIAL FEDERAL DE LA CAPITAL FEDERAL, SALA ESPECIALIZADA EN DEFENSA DE LA COMPETENCIA",
@@ -2810,15 +2950,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/355.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "21/12/2026",
+    "numero": "629"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-356/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "33/26",
+   "ingreso": "30/10/2026",
    "nuevo": {
     "candidato": "RAFAEL FRANCISCO CAPUTO",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE APELACIONES EN LO PENAL ECONOMICO, SALA A",
@@ -2827,15 +2972,20 @@
     "rango": "Camarista / Vocal de Cámara",
     "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/356.26/PE/AC"
    },
-   "od": null,
+   "od": {
+    "anio": "2026",
+    "estado": "PENDIENTE",
+    "fecha": "18/12/2026",
+    "numero": "604"
+   },
    "sancion": "",
    "sancion_fecha": null
   },
   "PE-359/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "34/26",
+   "ingreso": "03/11/2026",
    "nuevo": {
     "candidato": "DANIEL EDUARDO RAFECAS",
     "cargo": "VOCAL DE LA CAMARA NACIONAL DE CASACION EN LO CRIMINAL Y CORRECCIONAL DE LA CAPITAL FEDERAL, VOCALIA N° 7",
@@ -2864,9 +3014,9 @@
   },
   "PE-362/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "19/11/2026",
+   "dae": "35/26",
+   "ingreso": "12/11/2026",
    "nuevo": {
     "candidato": "HORACIO ALEJANDRO LIBERTI",
     "cargo": "JUEZ DEL JUZGADO NACIONAL DE PRIMERA INSTANCIA EN LO CIVIL N°33 DE LA CAPITAL FEDERAL",
@@ -3553,12 +3703,17 @@
   },
   "PE-84/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
-   "od": null,
-   "sancion": "",
-   "sancion_fecha": null
+   "dado_cuenta": "09/04/2026",
+   "dae": "8/26",
+   "ingreso": "07/04/2026",
+   "od": {
+    "anio": "2026",
+    "estado": "APROBADA",
+    "fecha": "14/05/2026",
+    "numero": "87"
+   },
+   "sancion": "aprobada",
+   "sancion_fecha": "04/06/2026"
   },
   "PE-85/26": {
    "archivo": "16/06/2026",
@@ -3618,9 +3773,9 @@
   },
   "PE-89/26": {
    "archivo": null,
-   "dado_cuenta": null,
-   "dae": "",
-   "ingreso": null,
+   "dado_cuenta": "09/04/2026",
+   "dae": "10/26",
+   "ingreso": "09/04/2026",
    "od": null,
    "sancion": "",
    "sancion_fecha": null
